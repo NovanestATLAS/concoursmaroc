@@ -180,6 +180,15 @@ function footer(lang, link, site, footerLinks) {
  *   noAds (no AdSense or Monetag script: AdSense allows no ads on pages without content),
  *   noMonetag (no Monetag script on this page; see monetag.mjs for the pages always without)
  * } */
+
+/* Pages that never load the AdSense script, whatever page.noAds says. AdSense
+ * policy forbids ads on screens without publisher content or used for
+ * navigation, and auto ads cannot be kept away from answer buttons: contact,
+ * legal, privacy, about and sources pages, the app download page, the
+ * practice engine and the timed simulator, and the guides / tools / QCM hubs
+ * (lists of links). Rejected for "Low value content" on 28 Nov 2026. */
+const NO_ADSENSE = /^(ar\/)?(?:(?:entrainement|application|contact|confidentialite|mentions-legales|a-propos|sources|outils\/simulateur-qcm)\/|(?:guides|outils|qcm)\/index\.html$)/;
+
 export function layout(site, page, footerLinks) {
   const lang = page.lang || 'fr';
   const root = page.absolute ? basePath(site) : rootOf(sitePath(page.path));
@@ -205,7 +214,7 @@ export function layout(site, page, footerLinks) {
     ? raw(`<script>try{if(localStorage.getItem('cm.lang')==='fr')location.replace('fr/'+location.search+location.hash)}catch(e){}</script>\n`) : '';
 
   const ga = site.ga4 ? raw(`<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(site.ga4)}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${esc(site.ga4)}');</script>`) : '';
-  const ads = site.adsenseClient && !page.noAds ? raw(`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(site.adsenseClient)}" crossorigin="anonymous"></script>`) : '';
+  const ads = site.adsenseClient && !page.noAds && !NO_ADSENSE.test(page.path || '') ? raw(`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(site.adsenseClient)}" crossorigin="anonymous"></script>`) : '';
 
   return `<!DOCTYPE html>
 ${html`<html lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" data-root="${root}" data-lang="${lang}">
