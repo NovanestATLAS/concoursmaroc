@@ -11,10 +11,12 @@
  * 2026-11-28 : listes des admis à l'écrit publiées le 25 novembre (124 971
  * candidats, sept par place au lieu de six), écrit tenu le 28 novembre
  * (Hespress FR, 25 et 28 novembre) ; candidatures des cadres spécialistes
- * closes le 25 novembre. */
+ * closes le 25 novembre.
+ * 2026-11-29 : listes des convoqués aux épreuves pratiques d'EPS publiées par
+ * académie à partir du 28 novembre (liens par AREF relayés par Alwadifa-Maroc). */
 export default {
   id: 'enseignants-aref',
-  updated: '2026-11-28',
+  updated: '2026-11-29',
   order: 61,
   group: 'enseignement',
   level: 'bac3',
@@ -48,6 +50,7 @@ export default {
     { label: 'Portail national du Maroc — ouverture des candidatures (session de novembre 2025)', url: 'https://www.maroc.ma/fr/actualites/acces-au-cycle-de-qualification-des-cadres-enseignants-ouverture-des-candidatures-pour-la-session-de' },
   ],
   sources: [
+    { title: 'Alwadifa-Maroc — Listes des candidats convoqués aux épreuves pratiques d’éducation physique et sportive, par académie (liens relayés, 28 novembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/23909', date: '2026-11-28' },
     { title: 'Hespress FR — Concours de l’enseignement : coup d’envoi des écrits le samedi 28 novembre 2026 pour près de 125 000 candidats', url: 'https://fr.hespress.com/498264-concours-enseignement-benabdallah-promet-transparence-et-egalite-des-chances-pour-pres-de-125-000-candidats.html', date: '2026-11-28' },
     { title: 'Hespress FR — Le ministère publie les listes des candidats admis à l’écrit : 124 971 candidats, sept candidats par place au lieu de six (25 novembre 2026)', url: 'https://fr.hespress.com/497922-le-men-publie-les-listes-des-candidats-admis-aux-concours-dacces-au-cycle-de-qualification-des-cadres-denseignement.html', date: '2026-11-25' },
     { title: 'Hespress — 301 000 candidatures aux concours de l’enseignement : 301 373 au vendredi 20 novembre 2026, répartition par âge (communiqué du ministère, 22 novembre 2026)', url: 'https://www.hespress.com/301-%D8%A3%D9%84%D9%81-%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-1843739.html', date: '2026-11-22' },
@@ -144,7 +147,7 @@ export default {
           ['Candidature', 'Du 5 au 19 novembre 2026, 16 h 30, sur wolouj.men.gov.ma'],
           ['Convoqués à l’écrit', '124 971 candidats, listes publiées le 25 novembre (prévues à partir du 24)'],
           ['Écrit', 'Samedi 28 novembre 2026'],
-          ['Pratique (EPS)', 'Du 1er au 4 décembre (éducation physique et sportive seulement)'],
+          ['Pratique (EPS)', 'Du 1er au 4 décembre (éducation physique et sportive seulement) ; listes des convoqués publiées par académie depuis le 28 novembre'],
           ['Résultats écrit', '9 décembre'],
           ['Oral', 'Du 14 au 23 décembre'],
           ['Résultats finaux', 'À partir du 29 décembre (inscription en CRMEF du 31 décembre au 2 janvier, début de la formation le 4 janvier 2027)'],
@@ -272,7 +275,7 @@ export default {
           ['الترشيح', 'من 5 إلى 19 نونبر 2026، الساعة 16:30، عبر wolouj.men.gov.ma'],
           ['لوائح المدعوين', '124971 مترشحا، نُشرت اللوائح يوم 25 نونبر (كانت مقررة ابتداءً من 24 نونبر)'],
           ['الاختبار الكتابي', 'السبت 28 نونبر 2026'],
-          ['الاختبار التطبيقي', 'من 1 إلى 4 دجنبر (التربية البدنية والرياضية فقط)'],
+          ['الاختبار التطبيقي', 'من 1 إلى 4 دجنبر (التربية البدنية والرياضية فقط)؛ لوائح المدعوين تُنشر حسب الأكاديميات منذ 28 نونبر'],
           ['نتائج الكتابي', '9 دجنبر'],
           ['الاختبار الشفوي', 'من 14 إلى 23 دجنبر'],
           ['النتائج النهائية', 'ابتداءً من 29 دجنبر (التسجيل بالمراكز من 31 دجنبر إلى 2 يناير، وانطلاق التكوين يوم 4 يناير 2027)'],

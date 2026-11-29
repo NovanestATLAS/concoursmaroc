@@ -4,8 +4,24 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-11-28
- * (DGAPR: registration closed on 26 November at 16:30; no provisional list,
+ * stays correct without rebuilding. Last checked against sources: 2026-11-29
+ * (new: DGAPR provisional lists of the three November exams published on
+ * 28 November, a day after the date of the avis; candidates missing from
+ * them may ask for clarification by e-mail (recrutement@dgapr.gov.ma) until
+ * 30 November at 14:00 (DGAPR notice reproduced by Alwadifa-Maroc, whose
+ * links point to PDFs on dgapr.gov.ma; dgapr.gov.ma itself still could not
+ * be read from the sandbox); final list (convocation) still announced from
+ * 30 November, written exam 6 December in Marrakech and Fès, no new avis and
+ * no 2027 avis for male surveillants adjoints. CRMEF teachers: lists of the
+ * candidates convoked to the EPS practical tests (1-4 December) published by
+ * academy from 28 November, plus additional written-exam lists after
+ * complaints; written results still expected on 9 December. Unchanged: DGSN
+ * commissaires principaux written exam 29 November, no 22 November results
+ * yet; CRMEF cadres spécialistes convoked list 30 November, written exam
+ * 5 December; Forces Auxiliaires 20 November - 16 December; bac 2027 free
+ * candidates until 4 December, no extension relayed; no new Protection civile
+ * avis for agents de secours or officers).
+ * Earlier check, 2026-11-28 (DGAPR: registration closed on 26 November at 16:30; no provisional list,
  * extension, date change or new avis relayed yet, so the page now gives the
  * next steps of the avis: provisional list from 27 November, final list
  * (convocation) from 30 November, written exam 6 December in Marrakech and
@@ -61,6 +77,9 @@ export const CALENDAR = [
   { id: 'dgapr-2026-nov-insc', concours: 'dgapr', type: 'inscription', start: '2026-11-12', date: '2026-11-26', confidence: 'officiel', added: '2026-11-18',
     fr: 'Administration pénitentiaire (DGAPR) : 348 postes (120 surveillantes adjointes avec le bac, 200 surveillants chefs, 28 médecins), inscription sur dgapr.gov.ma jusqu’à 16 h 30', ar: 'إدارة السجون: 348 منصبًا (120 مراقبة مساعدة بالبكالوريا، 200 مراقب رئيس، 28 طبيبًا)، التسجيل عبر dgapr.gov.ma إلى غاية الساعة 16:30',
     source: { label: 'emploi-public.ma — Surveillant pénitentiaire chef de 2e grade, 200 postes (C 44690/26)', url: 'https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cc2bd7ff-97cf-4de3-9665-4e7c05c3c825' } },
+  { id: 'dgapr-2026-nov-listes', concours: 'dgapr', type: 'deadline', date: '2026-11-30', confidence: 'annonce', added: '2026-11-29',
+    fr: 'Administration pénitentiaire (DGAPR) : listes provisoires publiées le 28 novembre ; candidats absents de la liste, demande de précisions par e-mail (recrutement@dgapr.gov.ma) jusqu’à 14 h', ar: 'إدارة السجون: نُشرت اللوائح الأولية يوم 28 نونبر؛ طلبات التوضيح لمن لم يرد اسمه فيها عبر البريد الإلكتروني (recrutement@dgapr.gov.ma) إلى غاية الساعة 14:00',
+    source: { label: 'Alwadifa-Maroc — Annonce de la DGAPR reproduite : listes provisoires des trois concours (28 novembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/23907' } },
   { id: 'dgapr-2026-dec-ecrit', concours: 'dgapr', type: 'ecrit', date: '2026-12-06', confidence: 'officiel', added: '2026-11-18',
     fr: 'Administration pénitentiaire (DGAPR) : écrit des trois concours à Marrakech et Fès (liste définitive, valant convocation, à partir du 30 novembre)', ar: 'إدارة السجون: الاختبار الكتابي للمباريات الثلاث بمراكش وفاس (اللائحة النهائية، بمثابة استدعاء، ابتداءً من 30 نونبر)',
     source: { label: 'emploi-public.ma — Surveillant pénitentiaire chef de 2e grade, 200 postes (C 44690/26)', url: 'https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cc2bd7ff-97cf-4de3-9665-4e7c05c3c825' } },

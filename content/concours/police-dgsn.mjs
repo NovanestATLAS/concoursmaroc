@@ -1,6 +1,6 @@
 export default {
   id: 'police-dgsn',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   order: 80,
   group: 'securite',
   level: 'bac',
@@ -35,7 +35,7 @@ export default {
     title: 'Concours police DGSN 2026-2027 : conditions et épreuves',
     description: "Concours police DGSN 2026 : après l’écrit du 22 novembre, commissaires principaux le 29 novembre, puis résultats, sport et oral. Âge, taille et épreuves.",
     keywords: ['concours police', 'concours dgsn', 'gardien de la paix maroc', 'inspecteur de police', 'concours dgsn gov ma', 'مباراة الأمن الوطني'],
-    intro: "La **DGSN** recrute chaque année plusieurs milliers de policiers par concours : **gardiens de la paix** (niveau **bac**), **inspecteurs**, **officiers de police**, **officiers de paix** et **commissaires** (diplômes supérieurs). Pour 2026, **8 427 postes** ont été annoncés. L'écrit était fixé au **dimanche 22 novembre 2026** (date de l'avis des officiers de police sur emploi-public.ma) ; celui des **commissaires principaux** a lieu le **dimanche 29 novembre**. Viennent ensuite les **résultats de l'écrit**, puis les **épreuves sportives** et l'**oral**, publiés sur concours.dgsn.gov.ma : leurs dates ne sont pas encore annoncées.",
+    intro: "La **DGSN** recrute chaque année plusieurs milliers de policiers par concours : **gardiens de la paix** (niveau **bac**), **inspecteurs**, **officiers de police**, **officiers de paix** et **commissaires** (diplômes supérieurs). Pour 2026, **8 427 postes** ont été annoncés. L'écrit était fixé au **dimanche 22 novembre 2026** (date de l'avis des officiers de police sur emploi-public.ma) ; celui des **commissaires principaux** était fixé au **dimanche 29 novembre**. Viennent ensuite les **résultats de l'écrit**, puis les **épreuves sportives** et l'**oral**, publiés sur concours.dgsn.gov.ma : leurs dates ne sont pas encore annoncées.",
     facts: [['Postes 2026', '8 427 (dont 4 890 gardiens de la paix)'], ['Gardien de la paix', 'Baccalauréat'], ['Âge', '21 à 30 ans (commissaires : 21 à 35)'], ['Taille gardiens', '1,73 m (hommes) · 1,67 m (femmes)'], ['Écrits 2026', '22 novembre ; 29 novembre pour les commissaires principaux'], ['Prochaine étape', 'Résultats de l’écrit sur concours.dgsn.gov.ma, puis sport et oral (dates non annoncées)']],
     sections: [
       { id: 'grades', h: 'Grades et conditions (session 2026, selon les informations relayées)', blocks: [
@@ -48,7 +48,7 @@ export default {
     ],
     faq: [
       { q: 'Quel diplôme pour devenir gardien de la paix ?', a: 'Le baccalauréat, avec un âge de 21 à 30 ans et une taille minimale de 1,73 m (hommes) ou 1,67 m (femmes), selon les informations relayées pour 2026.' },
-      { q: 'Quand ont lieu les écrits du concours police 2026 ?', a: "L'écrit était fixé au dimanche 22 novembre 2026 (avis des officiers de police sur emploi-public.ma) ; celui des commissaires principaux a lieu le dimanche 29 novembre 2026. Les inscriptions ont fermé le 23 septembre 2026 à 16 h 30. Les convocations sont sur concours.dgsn.gov.ma." },
+      { q: 'Quand ont lieu les écrits du concours police 2026 ?', a: "L'écrit était fixé au dimanche 22 novembre 2026 (avis des officiers de police sur emploi-public.ma) ; celui des commissaires principaux était fixé au dimanche 29 novembre 2026. Les inscriptions ont fermé le 23 septembre 2026 à 16 h 30. Les convocations sont sur concours.dgsn.gov.ma." },
       { q: 'Quand sortent les résultats de l’écrit du concours police 2026 ?', a: "Aucune date n'est annoncée. Les résultats de l'écrit, puis les convocations aux épreuves sportives et à l'oral, sont publiés sur concours.dgsn.gov.ma. Seuls les admissibles passent le sport, la visite médicale et l'entretien." },
     ],
   },
@@ -58,7 +58,7 @@ export default {
     title: 'مباراة الأمن الوطني 2026: موعد التسجيل والكتابي',
     description: 'مباراة الأمن الوطني 2026: بعد كتابي 22 نونبر، كتابي العمداء الممتازين يوم 29 نونبر، ثم النتائج والرياضة والشفوي عبر concours.dgsn.gov.ma. السن والقامة.',
     keywords: ['مباراة الأمن الوطني', 'مباراة الأمن الوطني 2026', 'موعد التسجيل في مباراة الأمن الوطني', 'حارس الأمن', 'مفتش الشرطة'],
-    intro: 'توظف **المديرية العامة للأمن الوطني (DGSN)** كل سنة آلاف الشرطيين عبر مباريات: **حراس الأمن** (مستوى **البكالوريا**)، **المفتشون**، **ضباط الشرطة**، **ضباط الأمن** و**العمداء** (الشهادات العليا). ولسنة 2026 أُعلن عن **8427 منصبًا**. وكان الاختبار الكتابي مقررًا يوم **الأحد 22 نونبر 2026** (حسب إعلان ضباط الشرطة على بوابة التشغيل العمومي)، فيما يُجرى كتابي **العمداء الممتازين** يوم **الأحد 29 نونبر**. وتأتي بعد ذلك **نتائج الاختبار الكتابي**، ثم **الاختبارات الرياضية** و**الشفوي**، وتُنشر على concours.dgsn.gov.ma، ولم تُعلن تواريخها بعد.',
+    intro: 'توظف **المديرية العامة للأمن الوطني (DGSN)** كل سنة آلاف الشرطيين عبر مباريات: **حراس الأمن** (مستوى **البكالوريا**)، **المفتشون**، **ضباط الشرطة**، **ضباط الأمن** و**العمداء** (الشهادات العليا). ولسنة 2026 أُعلن عن **8427 منصبًا**. وكان الاختبار الكتابي مقررًا يوم **الأحد 22 نونبر 2026** (حسب إعلان ضباط الشرطة على بوابة التشغيل العمومي)، وكان كتابي **العمداء الممتازين** مقررًا يوم **الأحد 29 نونبر**. وتأتي بعد ذلك **نتائج الاختبار الكتابي**، ثم **الاختبارات الرياضية** و**الشفوي**، وتُنشر على concours.dgsn.gov.ma، ولم تُعلن تواريخها بعد.',
     facts: [['المناصب 2026', '8427 (منها 4890 حارس أمن)'], ['حارس الأمن', 'البكالوريا'], ['السن', 'من 21 إلى 30 سنة (العمداء: من 21 إلى 35)'], ['قامة حراس الأمن', '1.73 م (الذكور) · 1.67 م (الإناث)'], ['الكتابي 2026', '22 نونبر؛ 29 نونبر بالنسبة للعمداء الممتازين'], ['المرحلة المقبلة', 'نتائج الكتابي على concours.dgsn.gov.ma، ثم الرياضة والشفوي (لم تُعلن التواريخ)']],
     sections: [
       { id: 'grades', h: 'الرتب والشروط (دورة 2026، حسب المعطيات المتداولة)', blocks: [
@@ -72,7 +72,7 @@ export default {
     faq: [
       { q: 'ما هي الشهادة المطلوبة لتصبح حارس أمن؟', a: 'البكالوريا، مع سن يتراوح بين 21 و30 سنة وقامة دنيا تبلغ 1.73 م (الذكور) أو 1.67 م (الإناث)، حسب المعطيات المتداولة لسنة 2026.' },
       { q: 'متى موعد التسجيل في مباراة الأمن الوطني 2026؟', a: 'جرى التسجيل لدورة 2026 عبر concours.dgsn.gov.ma من 7 شتنبر إلى غاية 23 شتنبر 2026 على الساعة 16:30 حسب إعلان ضباط الشرطة على بوابة التشغيل العمومي، وهو مغلق الآن. تُعلن مباريات الدورة المقبلة على البوابة نفسها، ونضيف تاريخها إلى أجندة المباريات فور الإعلان عنه.' },
-      { q: 'متى تُجرى الاختبارات الكتابية لمباراة الشرطة 2026؟', a: 'كان الاختبار الكتابي مقررًا يوم الأحد 22 نونبر 2026 (حسب إعلان ضباط الشرطة على بوابة التشغيل العمومي)، ويُجرى كتابي العمداء الممتازين يوم الأحد 29 نونبر 2026. والاستدعاءات متاحة على concours.dgsn.gov.ma.' },
+      { q: 'متى تُجرى الاختبارات الكتابية لمباراة الشرطة 2026؟', a: 'كان الاختبار الكتابي مقررًا يوم الأحد 22 نونبر 2026 (حسب إعلان ضباط الشرطة على بوابة التشغيل العمومي)، وكان كتابي العمداء الممتازين مقررًا يوم الأحد 29 نونبر 2026. والاستدعاءات متاحة على concours.dgsn.gov.ma.' },
       { q: 'متى تصدر نتائج الاختبار الكتابي لمباراة الأمن الوطني 2026؟', a: 'لم يُعلن أي تاريخ بعد. تُنشر نتائج الكتابي، ثم الاستدعاءات للاختبارات الرياضية والشفوي، على concours.dgsn.gov.ma. ولا يجتاز الرياضة والفحص الطبي والمقابلة إلا الناجحون في الكتابي.' },
     ],
   },
