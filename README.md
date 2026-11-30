@@ -124,12 +124,15 @@ l'application elle-même) mènent à la fiche Google Play :
 | Bouton « Télécharger l'app » de l'en-tête (premier lien du menu sur téléphone) | `header` |
 | Bandeau Android au-dessus de l'en-tête (téléphones Android, fermé 14 jours par ×) | `banner` |
 | Accueil : pastille « Nouveau » du hero (60 jours après `since`), bouton du hero, bandeau avec capture et code QR, question de la FAQ | `accueil-hero`, `accueil-bandeau` |
-| Fiches concours : carte à droite du titre (ordinateur, avec code QR), ligne sous « Entraînez-vous maintenant », carte après « En bref » (téléphone) | `fiche-entete`, `fiche-entrainement`, `fiche-contenu` |
-| Guides, outils, calendrier (« Ne ratez plus aucune date »), annuaire des concours, pages QCM (après la 10e question) | `guide-entete`, `guide-contenu`, `outil-entete`, `outil-…`, `calendrier`, `annuaire`, `qcm` |
+| Fiches concours : une carte après le contenu (après « En bref » et le quiz, avant la FAQ ; code QR sur ordinateur) | `fiche-contenu` |
+| Guides et outils : une carte après le contenu (code QR sur ordinateur) ; calendrier (« Ne ratez plus aucune date », après les prochaines échéances), annuaire des concours, pages QCM (après la 10e question) | `guide-contenu`, `outil-…`, `calendrier`, `annuaire`, `qcm` |
 | Entraînement : bandeau sous l'entraînement et carte sur l'écran de résultats | `entrainement`, `resultats` |
 | Page `application/` (présentation, captures, code QR, FAQ) et pied de page | `page-application`, `page-application-bas`, `footer` |
 | Code QR (`src/img/app/qr-google-play.svg`) | `qr-code` (`utm_medium=qr`) |
 
+- Aucune carte de l'application dans l'en-tête des fiches, guides et outils (décision du 30 novembre 2026, pour l'examen
+  AdSense) : le contenu vient d'abord ; une seule carte par page, après le contenu, plus le bouton de l'en-tête et le
+  pied de page. Le bandeau Android ne s'affiche qu'à partir de la 3e page vue (`cm.pv`).
 - Chaque lien porte `referrer=utm_source=maroc-concour.com&utm_medium=website&utm_campaign=…&utm_content=fr|ar` :
   les installations par campagne se lisent dans la Play Console (rapports d'acquisition).
 - Google Analytics 4 reçoit l'événement **`app_store_click`** (`placement`, `page_lang`) à chaque clic.

@@ -8,7 +8,7 @@ import { renderBlocks, makeText } from '../blocks.mjs';
 import { t, formatDate } from '../strings.mjs';
 import { GROUPS, BAC, BAC_SHORT, SUBJECTS, LEVELS, DEFAULT_LEVEL } from '../../../content/taxonomy.mjs';
 import { CALENDAR } from '../../../content/calendar.mjs';
-import { appLive, asideCard, inlineCard, APP_TXT } from '../app-funnel.mjs';
+import { inlineCard, APP_TXT } from '../app-funnel.mjs';
 
 export function guidePath(c, lang) {
   return `${lang === 'ar' ? 'ar/' : ''}concours/${c.id}/`;
@@ -188,7 +188,7 @@ ${c.practice ? html`<div class="cta-box no-print"><h3>${x.practiceAside}</h3><p>
   ]);
   const body = html`${breadcrumb(lang, link, crumbs)}
 <article class="container" data-track="concours" data-track-title="${d.short}">
-<header class="page-head${appLive(site) ? ' with-app' : ''}">
+<header class="page-head">
 <span class="eyebrow">${(GROUPS.find((g) => g.id === c.group) || {})[lang] || ''} · ${levelLabel(c, lang)}</span>
 <h1>${d.title}</h1>
 <p class="lead">${T(d.intro)}</p>
@@ -198,7 +198,6 @@ ${c.practice ? html`<div class="cta-box no-print"><h3>${x.practiceAside}</h3><p>
 ${waShare(lang, `${site.siteUrl}/${guidePath(c, lang)}`, d.title, 'fiche')}
 ${alertButton(site, lang, c.id, d.short, 'btn sm ghost')}</p>
 ${d.facts && d.facts.length ? html`<div class="facts">${d.facts.map(([k, v]) => html`<div class="fact"><div class="f-lab">${k}</div><div class="f-val">${T(v)}</div></div>`)}</div>` : ''}
-${asideCard(site, lang, link, { campaign: 'fiche-entete', h: APP_TXT[lang].ficheH(d.short), p: APP_TXT[lang].ficheP, cls: 'head-app' })}
 </header>
 <div class="layout">
 <div class="prose">
@@ -206,7 +205,7 @@ ${asideCard(site, lang, link, { campaign: 'fiche-entete', h: APP_TXT[lang].fiche
 ${sections.map((s) => html`<section id="${s.id}"><h2>${s.h}</h2>${renderBlocks(s.blocks, ctx)}</section>`)}
 ${briefSection(c, lang, link, banks, site)}
 ${quiz}
-${inlineCard(site, lang, link, { campaign: 'fiche-contenu', h: APP_TXT[lang].ficheH(d.short), p: APP_TXT[lang].ficheP, mobileOnly: true, qr: false })}
+${inlineCard(site, lang, link, { campaign: 'fiche-contenu', h: APP_TXT[lang].ficheH(d.short), p: APP_TXT[lang].ficheP })}
 ${d.faq && d.faq.length ? html`<section id="faq" class="faq"><h2>${t(lang, 'faq')}</h2>${d.faq.map((f) => html`<details><summary>${f.q}</summary><div class="faq-a"><p>${T(f.a)}</p></div></details>`)}</section>` : ''}
 <section id="sources"><h2>${t(lang, 'sources')}</h2>
 <p class="muted"><small>${x.sourcesIntro}</small></p>

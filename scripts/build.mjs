@@ -23,7 +23,9 @@ import { buildToolsPages } from './lib/pages/tools.mjs';
 import { buildPracticePage } from './lib/pages/practice.mjs';
 import { buildQcmPages } from './lib/pages/qcm.mjs';
 import { buildGuidesPages } from './lib/pages/guides.mjs';
-import { buildStaticPages } from './lib/pages/static.mjs';
+import { buildStaticPages, UPDATED_SLOT } from './lib/pages/static.mjs';
+import { html, raw } from './lib/html.mjs';
+import { t, formatDate } from './lib/strings.mjs';
 import { buildAppLanding } from './lib/pages/app-landing.mjs';
 import { loadQuestionBanks } from './lib/questions.mjs';
 import { checkBanks } from './lib/math.mjs';
@@ -133,10 +135,13 @@ async function main() {
   // changed content gets the editorial date (site.updated).
   const lastmod = {};
   for (const p of pages) {
-    const h = crypto.createHash('sha1').update(`${p.title}\n${p.description}\n${String(p.body)}`).digest('hex').slice(0, 16);
+    const body = String(p.body);
+    const h = crypto.createHash('sha1').update(`${p.title}\n${p.description}\n${body.replace(UPDATED_SLOT, '')}`).digest('hex').slice(0, 16);
     const prev = prevLastmod[p.path];
     p.updated = prev && prev.h === h ? prev.d : (p.updated || site.updated);
     lastmod[p.path] = { h, d: p.updated };
+    // Legal pages show the date of their last real change (static.mjs UPDATED_SLOT).
+    if (body.includes(UPDATED_SLOT)) p.body = raw(body.replace(UPDATED_SLOT, String(html`<p class="updated"><span>${t(p.lang, 'updated')} ${formatDate(p.updated, p.lang)}</span></p>`)));
   }
   write(LASTMOD_FILE, JSON.stringify(lastmod, null, 0));
 

@@ -51,8 +51,6 @@ export const APP_TXT = {
     genericP: 'Les fiches, les QCM corrigés et les examens blancs dans une application gratuite qui fonctionne sans internet.',
     ficheH: (s) => `Révisez ${s} sur votre téléphone`,
     ficheP: 'Cette fiche, les QCM corrigés et l’examen blanc dans l’application gratuite, même sans connexion.',
-    practiceLine: 'Aussi dans l’application Android, sans connexion :',
-    practiceLink: 'télécharger sur Google Play',
     calH: 'Ne ratez plus aucune date',
     calP: 'Activez les alertes concours dans l’application Android gratuite : une notification quand des inscriptions ouvrent ou qu’une date approche.',
     trainH: 'Le même entraînement, dans votre poche',
@@ -93,8 +91,6 @@ export const APP_TXT = {
     genericP: 'البطاقات والأسئلة المصححة والامتحانات التجريبية في تطبيق مجاني يعمل بدون إنترنت.',
     ficheH: (s) => `راجع ${s} على هاتفك`,
     ficheP: 'هذه البطاقة والأسئلة المصححة والامتحان التجريبي في التطبيق المجاني، حتى بدون اتصال.',
-    practiceLine: 'متوفر أيضًا في تطبيق أندرويد، بدون إنترنت:',
-    practiceLink: 'التحميل من Google Play',
     calH: 'لا تفوّت أي موعد',
     calP: 'فعّل تنبيهات المباريات في تطبيق أندرويد المجاني: إشعار عند فتح التسجيل أو اقتراب موعد.',
     trainH: 'نفس التمرين، في جيبك',
@@ -186,20 +182,6 @@ export function footerStore(site, lang) {
 
 /* ------------------------------------------------------------- blocks */
 
-/* Side card (desktop): icon, text, QR code, button. With cls 'head-app' it
-   sits in the right column of the page header (.page-head.with-app), in view
-   as soon as the page opens. */
-export function asideCard(site, lang, link, { campaign, h, p, cls = '' }) {
-  if (!appLive(site)) return '';
-  const x = X(lang);
-  return html`<div class="app-card aside-app play-only no-print only-desktop${cls ? ` ${cls}` : ''}">
-<div class="ac-top">${appIcon(link, lang, 48)}<p class="ac-title">${h || x.genericH}</p></div>
-<p>${p || x.genericP}</p>
-<div class="ac-qr">${qrImg(link, lang, 112)}<small>${x.qrShort}</small></div>
-${storeButton(site, lang, campaign, { cls: 'btn sm block' })}
-</div>`;
-}
-
 /* Card inside the content: icon, text, button (and the QR code on wide screens). */
 export function inlineCard(site, lang, link, { campaign, h, p, mobileOnly = false, qr = true }) {
   if (!appLive(site)) return '';
@@ -210,13 +192,6 @@ ${appIcon(link, lang, 56)}
 <div class="btn-row">${storeButton(site, lang, campaign, { cls: 'btn sm' })}<a class="ia-more" href="${link((lang === 'ar' ? 'ar/' : '') + 'application/')}">${x.discover}</a></div></div>
 ${qr ? html`<div class="ia-qr only-desktop">${qrImg(link, lang, 96)}</div>` : ''}
 </aside>`;
-}
-
-/* One line under the "practice" box of a concours page. */
-export function practiceLine(site, lang) {
-  if (!appLive(site)) return '';
-  const x = X(lang);
-  return html`<p class="practice-app play-only">${icon('phone')} <span>${x.practiceLine} ${storeLink(site, lang, 'fiche-entrainement', 'pa-link', x.practiceLink)}</span></p>`;
 }
 
 /* Home page: pill above the title of the hero. */

@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { html, inline } from '../html.mjs';
+import { html, inline, raw } from '../html.mjs';
 import { icon } from '../icons.mjs';
 import { linker, breadcrumb, breadcrumbLd, basePath, publisherLd, sitePath, linkMode } from '../layout.mjs';
 import { t, formatDate } from '../strings.mjs';
@@ -12,6 +12,11 @@ import { monetagEnabled } from '../monetag.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 
+/* Placeholder for the "last updated" line of the legal pages. build.mjs leaves
+   it out of the page hash and replaces it with the date of the page's last real
+   change (docs/lastmod.json), so the date only moves when the text does. */
+export const UPDATED_SLOT = '<!--cm:updated-->';
+
 function simplePage(site, lang, slug, title, description, blocks, extra = {}) {
   const pfx = lang === 'ar' ? 'ar/' : '';
   const p = `${pfx}${slug}/index.html`;
@@ -20,7 +25,7 @@ function simplePage(site, lang, slug, title, description, blocks, extra = {}) {
   return {
     path: p, lang, title, description, alternate: `${lang === 'ar' ? '' : 'ar/'}${slug}/`, updated: extra.updated,
     jsonld: [breadcrumbLd(site, crumbs), ...(extra.jsonld || [])], noSearch: extra.noSearch, scripts: extra.scripts, section: extra.section,
-    body: html`${breadcrumb(lang, link, crumbs)}<div class="container narrow" style="padding-bottom:40px"><header class="page-head"><h1>${extra.h1 || title}</h1>${extra.lead ? html`<p class="lead">${extra.lead}</p>` : ''}</header>
+    body: html`${breadcrumb(lang, link, crumbs)}<div class="container narrow" style="padding-bottom:40px"><header class="page-head"><h1>${extra.h1 || title}</h1>${extra.lead ? html`<p class="lead">${extra.lead}</p>` : ''}${extra.showUpdated ? raw(UPDATED_SLOT) : ''}</header>
 ${blocks(link, pfx)}</div>`,
   };
 }
@@ -119,7 +124,7 @@ ${H2('Hébergement')}${P("Le site est hébergé par Cloudflare Pages (Cloudflare
 ${site.contactKey ? html`${H2('Formulaire de contact')}${P("Lorsque vous écrivez avec le [formulaire de contact](" + link(pfx + 'contact/') + "), votre message (et, si vous les indiquez, votre nom et votre adresse e-mail) est transmis par le service d'envoi **Web3Forms** jusqu'à notre boîte de réception. Il sert uniquement à lire votre message et à vous répondre ; il n'est partagé avec personne. Le nom et l'e-mail sont facultatifs.")}` : ''}
 ${H2('Application Android')}${P(`L'application Android Concours Maroc a sa propre [politique de confidentialité](${link(pfx + 'application/confidentialite/')}) (publicité, consentement, lecture à voix haute).`)}
 ${H2('Vos droits')}${P("Conformément à la loi n° 09-08 relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel, vous pouvez nous contacter pour toute question via la page contact.")}`,
-    { crumb: ar ? 'الخصوصية' : 'Confidentialité' }));
+    { crumb: ar ? 'الخصوصية' : 'Confidentialité', showUpdated: true }));
 
   pages.push(simplePage(site, lang, 'application/confidentialite',
     appPrivacyTitle(lang),
@@ -130,12 +135,17 @@ ${H2('Vos droits')}${P("Conformément à la loi n° 09-08 relative à la protect
   pages.push(simplePage(site, lang, 'mentions-legales',
     ar ? 'إشعار قانوني' : 'Mentions légales',
     ar ? 'الإشعار القانوني لموقع Concours Maroc: الناشر، الاستضافة، المسؤولية والملكية الفكرية.' : 'Mentions légales du site Concours Maroc : éditeur, hébergement, responsabilité et propriété intellectuelle.',
-    () => ar ? html`${H2('الناشر')}${P('Concours Maroc، مشروع تحريري مستقل.')}${H2('الاستضافة')}${P('Cloudflare Pages — Cloudflare, Inc.')}${H2('المسؤولية')}${P('المعلومات مقدمة للإرشاد فقط. الإعلان الرسمي لكل دورة هو المرجع الوحيد.')}`
-      : html`${H2('Éditeur')}${P('Concours Maroc — projet éditorial indépendant. Contact : voir la page contact.')}
+    (link, pfx) => ar ? html`${H2('الناشر')}${P(`موقع Concours Maroc (maroc-concour.com) تنشره **${pub.name}**، ${pub.description.ar.replace(/^ناشر/, 'وهو ناشر')}`)}
+${P(`الموقع: [novanest-atlas.net](${pub.website}) — البريد الإلكتروني: ${mail} — أو عبر [صفحة الاتصال](${link(pfx + 'contact/')}).`)}
+${H2('الاستضافة')}${P('Cloudflare Pages — Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107، الولايات المتحدة الأمريكية.')}
+${H2('المسؤولية')}${P('تُقدَّم المعلومات على سبيل الإرشاد ويتم التحقق منها بعناية، غير أن شروط المباريات وتواريخها وصيغها تتغير. **وحده الإعلان الرسمي الصادر عن الجهة المنظمة هو المعتمد.** ولا يتحمل Concours Maroc مسؤولية أي قرار يُتخذ بالاعتماد على الموقع وحده.')}
+${H2('الملكية الفكرية')}${P('النصوص والأسئلة التدريبية والأدوات والرسوم في الموقع إبداعات أصلية. ولا يُستعمل أي شعار أو رمز رسمي. وتعود العلامات وأسماء المؤسسات المذكورة إلى أصحابها.')}`
+      : html`${H2('Éditeur')}${P(`Le site Concours Maroc (maroc-concour.com) est édité par **${pub.name}**, ${pub.description.fr.charAt(0).toLowerCase()}${pub.description.fr.slice(1)}`)}
+${P(`Site : [novanest-atlas.net](${pub.website}) — E-mail : ${mail} — ou la [page contact](${link(pfx + 'contact/')}).`)}
 ${H2('Hébergement')}${P('Cloudflare Pages — Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis.')}
 ${H2('Responsabilité')}${P("Les informations sont fournies à titre indicatif et vérifiées avec soin, mais les conditions, dates et formats des concours évoluent. **Seul l'avis officiel publié par l'organisme organisateur fait foi.** Concours Maroc ne peut être tenu responsable d'une décision prise sur la seule base du site.")}
 ${H2('Propriété intellectuelle')}${P("Les textes, questions d'entraînement, outils et visuels du site sont des créations originales. Aucun logo ni emblème officiel n'est utilisé. Les marques et noms d'établissements cités appartiennent à leurs titulaires.")}`,
-    { crumb: ar ? 'إشعار قانوني' : 'Mentions légales' }));
+    { crumb: ar ? 'إشعار قانوني' : 'Mentions légales', showUpdated: true }));
 
   // Sources page: every external source cited by the guides + question sources
   const qs = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/sources.json'), 'utf8'));

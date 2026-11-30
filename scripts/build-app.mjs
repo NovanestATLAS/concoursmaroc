@@ -40,16 +40,16 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import site from '../content/site.mjs';
 
 import { setLinkMode, linker, breadcrumb, appAsset } from './lib/layout.mjs';
-import { html } from './lib/html.mjs';
+import { html, raw } from './lib/html.mjs';
 import { icon, logo } from './lib/icons.mjs';
-import { t } from './lib/strings.mjs';
+import { t, formatDate } from './lib/strings.mjs';
 import { buildGuide, buildDirectory } from './lib/pages/concours.mjs';
 import { buildHome } from './lib/pages/home.mjs';
 import { buildToolsPages } from './lib/pages/tools.mjs';
 import { buildPracticePage } from './lib/pages/practice.mjs';
 import { buildQcmPages } from './lib/pages/qcm.mjs';
 import { buildGuidesPages } from './lib/pages/guides.mjs';
-import { buildStaticPages } from './lib/pages/static.mjs';
+import { buildStaticPages, UPDATED_SLOT } from './lib/pages/static.mjs';
 import { buildAppLanding } from './lib/pages/app-landing.mjs';
 import { loadQuestionBanks } from './lib/questions.mjs';
 import { dataFiles, searchIndex } from './lib/data.mjs';
@@ -450,6 +450,15 @@ async function main() {
   const appPages = pages.filter(Boolean).filter((p) => !/(^|\/)(404|offline)\.html$|^(ar\/)?application\//.test(p.path));
   for (const p of appPages) {
     if (/^(ar\/)?confidentialite\/index\.html$/.test(p.path)) Object.assign(p, privacyBody(p.lang));
+  }
+  // Legal pages: the date of their last real change on the website (docs/lastmod.json).
+  let lastmod = {};
+  try { lastmod = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs', 'lastmod.json'), 'utf8')); } catch (e) { /* first build: no date */ }
+  for (const p of appPages) {
+    const body = String(p.body);
+    if (!body.includes(UPDATED_SLOT)) continue;
+    const d = (lastmod[p.path] || {}).d;
+    p.body = raw(body.replace(UPDATED_SLOT, d ? String(html`<p class="updated"><span>${t(p.lang, 'updated')} ${formatDate(d, p.lang)}</span></p>`) : ''));
   }
 
   // Registry: route key -> fragment, title, language, scripts, flags.
