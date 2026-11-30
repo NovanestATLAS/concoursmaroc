@@ -13,10 +13,13 @@
  * (Hespress FR, 25 et 28 novembre) ; candidatures des cadres spécialistes
  * closes le 25 novembre.
  * 2026-11-29 : listes des convoqués aux épreuves pratiques d'EPS publiées par
- * académie à partir du 28 novembre (liens par AREF relayés par Alwadifa-Maroc). */
+ * académie à partir du 28 novembre (liens par AREF relayés par Alwadifa-Maroc).
+ * 2026-11-30 : bilan de l'écrit (communiqué du ministère du 29 novembre relayé
+ * par Hespress FR (MAP), Hespress et Le360) : 108 411 présents sur 125 009
+ * convoqués (86,72 %), 463 cas de fraude, fuites de sujets sous enquête. */
 export default {
   id: 'enseignants-aref',
-  updated: '2026-11-29',
+  updated: '2026-11-30',
   order: 61,
   group: 'enseignement',
   level: 'bac3',
@@ -50,6 +53,9 @@ export default {
     { label: 'Portail national du Maroc — ouverture des candidatures (session de novembre 2025)', url: 'https://www.maroc.ma/fr/actualites/acces-au-cycle-de-qualification-des-cadres-enseignants-ouverture-des-candidatures-pour-la-session-de' },
   ],
   sources: [
+    { title: 'Hespress FR (MAP) — Concours des enseignants : 463 cas de fraude lors des épreuves écrites ; 108 411 candidats présents sur 125 009 convoqués, 86,72 % (communiqué du ministère du 29 novembre 2026)', url: 'https://fr.hespress.com/498495-concours-des-enseignants-463-cas-de-fraude-enregistres-lors-des-epreuves-ecrites.html', date: '2026-11-29' },
+    { title: 'Le360 — Concours des enseignants : 463 cas de fraude et des fuites de sujets signalés (bilan provisoire du ministère, 29 novembre 2026)', url: 'https://fr.le360.ma/societe/concours-des-enseignants-463-cas-de-fraude-et-des-fuites-de-sujets-signales_FSVEUJU3UBEEZEGZNPOEUSOM3Q/', date: '2026-11-29' },
+    { title: 'Hespress — Les concours de l’enseignement enregistrent 463 cas de fraude (communiqué du ministère, 29 novembre 2026)', url: 'https://www.hespress.com/%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%B3%D8%AC%D9%84-463-%D8%AD%D8%A7%D9%84%D8%A9-%D8%BA%D8%B4-1847820.html', date: '2026-11-29' },
     { title: 'Alwadifa-Maroc — Listes des candidats convoqués aux épreuves pratiques d’éducation physique et sportive, par académie (liens relayés, 28 novembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/23909', date: '2026-11-28' },
     { title: 'Hespress FR — Concours de l’enseignement : coup d’envoi des écrits le samedi 28 novembre 2026 pour près de 125 000 candidats', url: 'https://fr.hespress.com/498264-concours-enseignement-benabdallah-promet-transparence-et-egalite-des-chances-pour-pres-de-125-000-candidats.html', date: '2026-11-28' },
     { title: 'Hespress FR — Le ministère publie les listes des candidats admis à l’écrit : 124 971 candidats, sept candidats par place au lieu de six (25 novembre 2026)', url: 'https://fr.hespress.com/497922-le-men-publie-les-listes-des-candidats-admis-aux-concours-dacces-au-cycle-de-qualification-des-cadres-denseignement.html', date: '2026-11-25' },
@@ -91,10 +97,10 @@ export default {
     short: 'Enseignants du primaire (CRMEF)',
     name: 'Concours de l’enseignement primaire — accès au cycle de qualification des CRMEF (ex-concours des cadres des AREF)',
     title: 'Concours enseignement primaire 2026 : résultats 9 décembre',
-    description: 'Concours de l’enseignement 2026 : 124 971 candidats à l’écrit du 28 novembre, 7 023 places au primaire. Résultats de l’écrit le 9 décembre, puis oral.',
+    description: 'Concours de l’enseignement 2026 : 108 411 candidats présents à l’écrit du 28 novembre, 7 023 places au primaire. Résultats le 9 décembre, puis oral.',
     keywords: ['concours enseignement 2026', 'concours enseignement primaire', 'concours enseignement 40 ans', 'concours aref', 'concours crmef', 'wolouj men gov ma', 'concours cadres spécialistes crmef 2026', 'مباراة التعليم 2026'],
-    intro: "Pour devenir **professeur de l'enseignement primaire** dans le public, il faut réussir, après la licence, le **concours d'accès au cycle de qualification des cadres enseignants** des CRMEF, appelé jusqu'en 2023 « concours des cadres des AREF ». **Session de novembre 2026** : les candidatures, reçues du 5 au 19 novembre sur wolouj.men.gov.ma, sont closes. Le ministère en a compté **301 373** au 20 novembre, pour **17 953 places** (dont **7 023** au primaire), avec une limite d'âge portée à **40 ans**. Le ministère a publié le **25 novembre** les listes des **124 971 candidats** admis à l'écrit, qui s'est tenu le **samedi 28 novembre 2026**. Prochaine étape : les **résultats de l'écrit le 9 décembre**, puis l'oral du 14 au 23 décembre. Autre concours des CRMEF : **1 759 cadres spécialistes** (non enseignants), candidatures closes le **25 novembre 2026**, convoqués publiés le **30 novembre** et écrit le **5 décembre** (voir plus bas).",
-    facts: [['Diplôme', 'Licence ou diplôme équivalent'], ['Âge', '40 ans au plus (session 2026)'], ['Épreuves', 'Écrit QCM (matières, didactique, sciences de l’éducation) puis oral'], ['Places au primaire 2026', '7 023 (6 023 double spécialité, 1 000 amazighe)'], ['Candidatures', '301 373 (closes, bilan du 20 novembre 2026)'], ['Écrit', 'Samedi 28 novembre 2026 : 124 971 candidats convoqués'], ['Résultats écrit', '9 décembre 2026, puis oral du 14 au 23 décembre']],
+    intro: "Pour devenir **professeur de l'enseignement primaire** dans le public, il faut réussir, après la licence, le **concours d'accès au cycle de qualification des cadres enseignants** des CRMEF, appelé jusqu'en 2023 « concours des cadres des AREF ». **Session de novembre 2026** : les candidatures, reçues du 5 au 19 novembre sur wolouj.men.gov.ma, sont closes. Le ministère en a compté **301 373** au 20 novembre, pour **17 953 places** (dont **7 023** au primaire), avec une limite d'âge portée à **40 ans**. L'écrit s'est tenu le **samedi 28 novembre 2026** : selon le bilan du ministère du 29 novembre, **108 411 candidats** l'ont passé sur **125 009 convoqués** (86,72 %), et **463 cas de fraude** ont été relevés. Prochaine étape : les **résultats de l'écrit le 9 décembre**, puis l'oral du 14 au 23 décembre. Autre concours des CRMEF : **1 759 cadres spécialistes** (non enseignants), candidatures closes le **25 novembre 2026**, convoqués publiés le **30 novembre** et écrit le **5 décembre** (voir plus bas).",
+    facts: [['Diplôme', 'Licence ou diplôme équivalent'], ['Âge', '40 ans au plus (session 2026)'], ['Épreuves', 'Écrit QCM (matières, didactique, sciences de l’éducation) puis oral'], ['Places au primaire 2026', '7 023 (6 023 double spécialité, 1 000 amazighe)'], ['Candidatures', '301 373 (closes, bilan du 20 novembre 2026)'], ['Écrit', 'Samedi 28 novembre 2026 : 108 411 présents sur 125 009 convoqués'], ['Résultats écrit', '9 décembre 2026, puis oral du 14 au 23 décembre']],
     sections: [
       { id: 'cadre', h: 'Du « concours des cadres des AREF » au cycle de qualification', blocks: [
         { p: "Jusqu'en 2023, le concours était organisé sous le nom de **concours de recrutement des cadres des académies régionales (AREF)**. Après l'adoption du **statut particulier des fonctionnaires du ministère de l'Éducation nationale** (décret n° 2-24-140 du 23 février 2024, Bulletin officiel n° 7277 du 26 février 2024), les sessions de 2024 et de 2025 se sont tenues sous le nom de **concours d'accès au cycle de qualification des cadres enseignants** dans les **centres régionaux des métiers de l'éducation et de la formation (CRMEF)**, avec une candidature en ligne sur **wolouj.men.gov.ma**." },
@@ -145,8 +151,8 @@ export default {
         { p: "**Session de novembre 2026** : annonce publiée le 3 novembre 2026, places révisées à la hausse par une annonce complémentaire le 4 novembre (17 953 au total : 7 023 au primaire, 8 870 au collégial, 2 060 au qualifiant). Calendrier de l'annexe de l'annonce, tel que le relaie la presse :" },
         { table: { head: ['Étape', 'Novembre 2026'], rows: [
           ['Candidature', 'Du 5 au 19 novembre 2026, 16 h 30, sur wolouj.men.gov.ma'],
-          ['Convoqués à l’écrit', '124 971 candidats, listes publiées le 25 novembre (prévues à partir du 24)'],
-          ['Écrit', 'Samedi 28 novembre 2026'],
+          ['Convoqués à l’écrit', '124 971 candidats sur les listes du 25 novembre (prévues à partir du 24) ; 125 009 convoqués selon le bilan du 29 novembre'],
+          ['Écrit', 'Samedi 28 novembre 2026 : 108 411 présents (86,72 %)'],
           ['Pratique (EPS)', 'Du 1er au 4 décembre (éducation physique et sportive seulement) ; listes des convoqués publiées par académie depuis le 28 novembre'],
           ['Résultats écrit', '9 décembre'],
           ['Oral', 'Du 14 au 23 décembre'],
@@ -161,6 +167,7 @@ export default {
         ] } },
         { p: "Les 36 à 40 ans, admis grâce à la nouvelle limite d'âge, font près d'une candidature sur dix." },
         { p: "**Présélection.** Le ministère a publié le **25 novembre 2026** sur men.gov.ma les listes des candidats admis à l'écrit : **124 971 candidats**, tous cycles confondus. Il a retenu **sept candidats par place au lieu de six**, ainsi que tous les candidats à égalité avec le dernier retenu : l'ancienne règle en aurait retenu 103 232, soit 21 739 de moins. La publication des listes vaut convocation ; l'heure et le centre de l'écrit figurent sur le portail du ministère." },
+        { p: "**Bilan de l'écrit.** Selon le communiqué du ministère du **dimanche 29 novembre 2026**, **108 411 candidats** ont passé l'écrit du 28 novembre sur **125 009 convoqués**, soit un taux de présence de **86,72 %**, dans 294 centres. **463 cas de fraude** ont été relevés (0,43 % des présents) : chacun a fait l'objet d'un procès-verbal transmis aux commissions régionales, qui décident des sanctions. Le ministère signale aussi des **fuites de sujets** pendant les épreuves : une partie a été traitée sur-le-champ, l'enquête se poursuit pour les autres. Prochaine étape : les résultats de l'écrit, attendus le **9 décembre**." },
         { p: 'Les sessions précédentes, pour comparaison :' },
         { table: { head: ['Étape', 'Octobre 2024', 'Janvier 2025 (primaire)', 'Novembre 2025'], rows: [
           ['Places au primaire', '4 052', '442', '3 383 (2 383 bilingue, 1 000 amazighe)'],
@@ -209,20 +216,20 @@ export default {
       { q: 'Quel est l’âge maximum pour le concours de l’enseignement ?', a: "40 ans à la date du concours pour la session de novembre 2026 (écrit le 28 novembre 2026), contre 35 ans en novembre 2025 et 30 ans de 2021 à janvier 2025." },
       { q: 'Quelles sont les épreuves écrites du concours de l’enseignement primaire ?', a: "Des QCM sur quatre matières (arabe, français, mathématiques, sciences), sur leur didactique, et une épreuve commune de sciences de l'éducation (25 questions en une heure en novembre 2025)." },
       { q: 'Faut-il une licence en éducation pour enseigner au primaire ?', a: "Non : pour le primaire, toutes les spécialités de licence sont acceptées (session de novembre 2026, selon les relais de l'annonce). Les titulaires d'une licence en éducation ou d'une filière universitaire d'éducation sont dispensés de la présélection sur dossier." },
-      { q: 'Quand a lieu le concours de l’enseignement 2026 ?', a: "L'écrit s'est tenu le samedi 28 novembre 2026 pour 124 971 candidats convoqués (listes publiées le 25 novembre), après des candidatures reçues du 5 au 19 novembre 2026 sur wolouj.men.gov.ma. Les résultats de l'écrit sont attendus le 9 décembre, l'oral du 14 au 23 décembre et les résultats définitifs à partir du 29 décembre." },
+      { q: 'Quand a lieu le concours de l’enseignement 2026 ?', a: "L'écrit s'est tenu le samedi 28 novembre 2026 : 108 411 candidats l'ont passé sur 125 009 convoqués, selon le bilan du ministère du 29 novembre, après des candidatures reçues du 5 au 19 novembre 2026 sur wolouj.men.gov.ma. Les résultats de l'écrit sont attendus le 9 décembre, l'oral du 14 au 23 décembre et les résultats définitifs à partir du 29 décembre." },
       { q: 'Les CRMEF recrutent-ils d’autres profils que des enseignants ?', a: "Oui. Le concours d'accès au cycle de formation des cadres spécialistes (session de décembre 2026) offre 1 759 places : 1 000 spécialistes sociaux, 559 spécialistes en économie et administration et 200 spécialistes pédagogiques (laboratoires scolaires, surveillance pédagogique et documentation). Il faut une licence et 40 ans au plus ; les candidatures, reçues du 11 au 25 novembre 2026 sur wolouj.men.gov.ma, sont closes. Liste des convoqués le 30 novembre, écrit le samedi 5 décembre 2026." },
       { q: 'Combien de places au concours de l’enseignement 2026 ?', a: "17 953 places après l'annonce complémentaire du 4 novembre 2026 : 7 023 au primaire (6 023 en double spécialité et 1 000 en amazighe), 8 870 au collégial et 2 060 au qualifiant. L'annonce initiale du 3 novembre en prévoyait 15 590." },
-      { q: 'Combien de candidats au concours de l’enseignement 2026 ?', a: "301 373 candidatures au vendredi 20 novembre 2026, selon le ministère, pour 17 953 places : près de 17 par place. 38,75 % viennent de candidats de 18 à 25 ans et 9,96 % (30 018) de candidats de 36 à 40 ans, admis grâce à la limite d'âge portée à 40 ans. Après la présélection, 124 971 candidats ont été convoqués à l'écrit du 28 novembre." },
+      { q: 'Combien de candidats au concours de l’enseignement 2026 ?', a: "301 373 candidatures au vendredi 20 novembre 2026, selon le ministère, pour 17 953 places : près de 17 par place. 38,75 % viennent de candidats de 18 à 25 ans et 9,96 % (30 018) de candidats de 36 à 40 ans, admis grâce à la limite d'âge portée à 40 ans. Après la présélection, 124 971 candidats figuraient sur les listes du 25 novembre ; selon le bilan du ministère, 108 411 des 125 009 convoqués ont passé l'écrit du 28 novembre (86,72 %)." },
     ],
   },
   ar: {
     short: 'أساتذة التعليم الابتدائي',
     name: 'مباراة التعليم الابتدائي — ولوج سلك تأهيل أطر التدريس بالمراكز الجهوية (مباراة أطر الأكاديميات سابقا)',
     title: 'مباراة التعليم الابتدائي 2026: نتائج الكتابي يوم 9 دجنبر',
-    description: 'مباراة التعليم 2026: 124971 مترشحا في الاختبار الكتابي يوم 28 نونبر، و7023 مقعدا بالابتدائي. نتائج الكتابي يوم 9 دجنبر، ثم الشفوي.',
+    description: 'مباراة التعليم 2026: حضر 108411 مترشحا الاختبار الكتابي يوم 28 نونبر، و7023 مقعدا بالابتدائي. نتائج الكتابي يوم 9 دجنبر، ثم الشفوي.',
     keywords: ['مباراة التعليم 2026', 'مباراة التعليم الابتدائي', 'مباراة التعليم 40 سنة', 'أطر الأكاديميات', 'ولوج سلك تأهيل أطر التدريس', 'مباراة أطر المختصين 2026', 'توصيف مباراة التعليم 2026 2027', 'wolouj.men.gov.ma'],
-    intro: 'لتصبح **أستاذا للتعليم الابتدائي** في التعليم العمومي، عليك أن تنجح بعد الإجازة في **مباراة ولوج سلك تأهيل أطر التدريس** بالمراكز الجهوية لمهن التربية والتكوين، التي كانت تسمى إلى غاية 2023 «مباراة توظيف أطر الأكاديميات». **دورة نونبر 2026**: انتهى الترشيح الذي جرى من 5 إلى 19 نونبر عبر wolouj.men.gov.ma، وأحصت الوزارة **301373 ترشيحا** إلى غاية 20 نونبر، على **17953 مقعدا** (منها **7023** بالابتدائي)، مع رفع السن الأقصى إلى **40 سنة**. ونشرت الوزارة يوم **25 نونبر** لوائح **124971 مترشحا** مدعوين لاجتياز الاختبار الكتابي، الذي أُجري يوم **السبت 28 نونبر 2026**. المرحلة المقبلة: **نتائج الكتابي يوم 9 دجنبر**، ثم الاختبار الشفوي من 14 إلى 23 دجنبر. وهناك مباراة أخرى بالمراكز الجهوية: **1759 منصبًا لأطر المختصين** (غير المدرّسين)، انتهى الترشيح فيها يوم **25 نونبر 2026**، وتُنشر لوائح المدعوين يوم **30 نونبر** والكتابي يوم **5 دجنبر** (انظر أسفله).',
-    facts: [['الشهادة', 'الإجازة أو ما يعادلها'], ['السن', '40 سنة على الأكثر (دورة 2026)'], ['الاختبارات', 'كتابي بأسئلة متعددة الاختيارات (المواد، الديداكتيك، علوم التربية) ثم شفوي'], ['مقاعد الابتدائي 2026', '7023 (6023 مزدوج، 1000 أمازيغية)'], ['الترشيحات', '301373 (انتهى الترشيح، حصيلة 20 نونبر 2026)'], ['الاختبار الكتابي', 'السبت 28 نونبر 2026: 124971 مترشحا مدعوا'], ['نتائج الكتابي', '9 دجنبر 2026، ثم الشفوي من 14 إلى 23 دجنبر']],
+    intro: 'لتصبح **أستاذا للتعليم الابتدائي** في التعليم العمومي، عليك أن تنجح بعد الإجازة في **مباراة ولوج سلك تأهيل أطر التدريس** بالمراكز الجهوية لمهن التربية والتكوين، التي كانت تسمى إلى غاية 2023 «مباراة توظيف أطر الأكاديميات». **دورة نونبر 2026**: انتهى الترشيح الذي جرى من 5 إلى 19 نونبر عبر wolouj.men.gov.ma، وأحصت الوزارة **301373 ترشيحا** إلى غاية 20 نونبر، على **17953 مقعدا** (منها **7023** بالابتدائي)، مع رفع السن الأقصى إلى **40 سنة**. وأُجري الاختبار الكتابي يوم **السبت 28 نونبر 2026**: وحسب حصيلة الوزارة ليوم 29 نونبر، اجتازه **108411 مترشحا** من أصل **125009 مدعوين** (86,72%)، وضُبطت **463 حالة غش**. المرحلة المقبلة: **نتائج الكتابي يوم 9 دجنبر**، ثم الاختبار الشفوي من 14 إلى 23 دجنبر. وهناك مباراة أخرى بالمراكز الجهوية: **1759 منصبًا لأطر المختصين** (غير المدرّسين)، انتهى الترشيح فيها يوم **25 نونبر 2026**، وتُنشر لوائح المدعوين يوم **30 نونبر** والكتابي يوم **5 دجنبر** (انظر أسفله).',
+    facts: [['الشهادة', 'الإجازة أو ما يعادلها'], ['السن', '40 سنة على الأكثر (دورة 2026)'], ['الاختبارات', 'كتابي بأسئلة متعددة الاختيارات (المواد، الديداكتيك، علوم التربية) ثم شفوي'], ['مقاعد الابتدائي 2026', '7023 (6023 مزدوج، 1000 أمازيغية)'], ['الترشيحات', '301373 (انتهى الترشيح، حصيلة 20 نونبر 2026)'], ['الاختبار الكتابي', 'السبت 28 نونبر 2026: حضر 108411 من أصل 125009 مدعوين'], ['نتائج الكتابي', '9 دجنبر 2026، ثم الشفوي من 14 إلى 23 دجنبر']],
     sections: [
       { id: 'cadre', h: 'من «مباراة أطر الأكاديميات» إلى سلك التأهيل', blocks: [
         { p: 'إلى غاية 2023 كانت المباراة تُنظم باسم **مباراة توظيف أطر الأكاديميات الجهوية للتربية والتكوين**. وبعد اعتماد **النظام الأساسي الخاص بموظفي الوزارة المكلفة بالتربية الوطنية** (المرسوم رقم 2.24.140 الصادر في 23 فبراير 2024، الجريدة الرسمية عدد 7277 بتاريخ 26 فبراير 2024)، نُظمت دورتا 2024 و2025 باسم **مباريات ولوج سلك تأهيل أطر التدريس** بـ**المراكز الجهوية لمهن التربية والتكوين**، مع ترشيح إلكتروني عبر **wolouj.men.gov.ma**.' },
@@ -273,8 +280,8 @@ export default {
         { p: '**دورة نونبر 2026**: نُشر الإعلان يوم 3 نونبر 2026، ثم رُفع عدد المقاعد بإعلان تكميلي يوم 4 نونبر (17953 في المجموع: 7023 بالابتدائي، و8870 بالإعدادي، و2060 بالتأهيلي). البرمجة الزمنية الواردة في ملحق الإعلان، كما نقلتها الصحافة:' },
         { table: { head: ['المرحلة', 'نونبر 2026'], rows: [
           ['الترشيح', 'من 5 إلى 19 نونبر 2026، الساعة 16:30، عبر wolouj.men.gov.ma'],
-          ['لوائح المدعوين', '124971 مترشحا، نُشرت اللوائح يوم 25 نونبر (كانت مقررة ابتداءً من 24 نونبر)'],
-          ['الاختبار الكتابي', 'السبت 28 نونبر 2026'],
+          ['لوائح المدعوين', '124971 مترشحا في لوائح 25 نونبر (كانت مقررة ابتداءً من 24 نونبر)؛ و125009 مدعوين حسب حصيلة 29 نونبر'],
+          ['الاختبار الكتابي', 'السبت 28 نونبر 2026: حضر 108411 (86,72%)'],
           ['الاختبار التطبيقي', 'من 1 إلى 4 دجنبر (التربية البدنية والرياضية فقط)؛ لوائح المدعوين تُنشر حسب الأكاديميات منذ 28 نونبر'],
           ['نتائج الكتابي', '9 دجنبر'],
           ['الاختبار الشفوي', 'من 14 إلى 23 دجنبر'],
@@ -289,6 +296,7 @@ export default {
         ] } },
         { p: 'تمثل فئة 36 إلى 40 سنة، التي فتحها رفع السن الأقصى، قرابة ترشيح من كل عشرة.' },
         { p: '**الانتقاء الأولي.** نشرت الوزارة يوم **25 نونبر 2026** على men.gov.ma لوائح المترشحين المدعوين لاجتياز الاختبار الكتابي: **124971 مترشحا** في جميع الأسلاك. واعتمدت **سبعة مترشحين لكل منصب بدل ستة**، مع الاحتفاظ بكل المترشحين المتساوين في النقطة مع آخر مترشح منتقى: كانت القاعدة السابقة ستنتقي 103232 مترشحا، أي أقل بـ21739. ويُعد نشر اللوائح بمثابة استدعاء، وتوقيت الاختبار ومركزه منشوران على بوابة الوزارة.' },
+        { p: '**حصيلة الاختبار الكتابي.** حسب بلاغ الوزارة الصادر يوم **الأحد 29 نونبر 2026**، اجتاز الاختبار الكتابي ليوم 28 نونبر **108411 مترشحا** من أصل **125009 مدعوين**، أي بنسبة حضور بلغت **86,72%**، في 294 مركزا. وضُبطت **463 حالة غش** (0,43% من الحاضرين)، حُررت بشأنها محاضر أُحيلت على اللجان الجهوية المختصة للبت فيها واتخاذ العقوبات. ورصدت الوزارة كذلك **حالات تسريب لمواضيع الاختبارات** أثناء إجرائها: جرى التعامل الفوري مع عدد منها، فيما لا تزال التحريات جارية بشأن الحالات الأخرى. المرحلة المقبلة: نتائج الكتابي المنتظرة يوم **9 دجنبر**.' },
         { p: 'الدورات السابقة للمقارنة:' },
         { table: { head: ['المرحلة', 'أكتوبر 2024', 'يناير 2025 (الابتدائي)', 'نونبر 2025'], rows: [
           ['مقاعد الابتدائي', '4052', '442', '3383 (2383 مزدوج، 1000 أمازيغية)'],
@@ -338,10 +346,10 @@ export default {
       { q: 'ما هو السن الأقصى لاجتياز مباراة التعليم؟', a: '40 سنة في تاريخ المباراة بالنسبة لدورة نونبر 2026 (الاختبار الكتابي يوم 28 نونبر 2026)، مقابل 35 سنة في نونبر 2025 و30 سنة من 2021 إلى يناير 2025.' },
       { q: 'ما هي الاختبارات الكتابية لمباراة التعليم الابتدائي؟', a: 'أسئلة متعددة الاختيارات في أربع مواد (العربية، الفرنسية، الرياضيات، العلوم) وفي ديداكتيكها، واختبار مشترك في علوم التربية (25 سؤالا في ساعة واحدة في نونبر 2025).' },
       { q: 'هل يشترط الحصول على الإجازة في التربية للتدريس بالابتدائي؟', a: 'لا: بالنسبة للابتدائي تُقبل جميع تخصصات الإجازة (دورة نونبر 2026، حسب ما نقلته المواقع عن الإعلان). ويُستثنى حاملو الإجازة في التربية أو خريجو المسالك الجامعية للتربية من الانتقاء الأولي على أساس الملفات.' },
-      { q: 'متى تُجرى مباراة التعليم 2026؟', a: 'أُجري الاختبار الكتابي يوم السبت 28 نونبر 2026 لفائدة 124971 مترشحا مدعوا (نُشرت اللوائح يوم 25 نونبر)، بعد ترشيحات استُقبلت من 5 إلى 19 نونبر 2026 عبر wolouj.men.gov.ma. وتُنتظر نتائج الكتابي يوم 9 دجنبر، والاختبار الشفوي مبرمج من 14 إلى 23 دجنبر، والنتائج النهائية ابتداءً من 29 دجنبر.' },
+      { q: 'متى تُجرى مباراة التعليم 2026؟', a: 'أُجري الاختبار الكتابي يوم السبت 28 نونبر 2026، واجتازه 108411 مترشحا من أصل 125009 مدعوين حسب حصيلة الوزارة ليوم 29 نونبر، بعد ترشيحات استُقبلت من 5 إلى 19 نونبر 2026 عبر wolouj.men.gov.ma. وتُنتظر نتائج الكتابي يوم 9 دجنبر، والاختبار الشفوي مبرمج من 14 إلى 23 دجنبر، والنتائج النهائية ابتداءً من 29 دجنبر.' },
       { q: 'هل توظف المراكز الجهوية لمهن التربية والتكوين أطرًا غير الأساتذة؟', a: 'نعم. تتضمن مباريات ولوج سلك تكوين أطر المختصين (دورة دجنبر 2026) 1759 منصبًا: 1000 من المختصين الاجتماعيين، و559 من مختصي الاقتصاد والإدارة، و200 من المختصين التربويين (المختبرات المدرسية، والحراسة التربوية والتوثيق). ويُشترط الحصول على الإجازة وألا يتجاوز السن 40 سنة؛ وقد انتهى الترشيح، الذي جرى من 11 إلى 25 نونبر 2026 عبر wolouj.men.gov.ma؛ وتُنشر لوائح المدعوين يوم 30 نونبر، والاختبار الكتابي يوم السبت 5 دجنبر 2026.' },
       { q: 'كم عدد المقاعد في مباراة التعليم 2026؟', a: '17953 مقعدا بعد الإعلان التكميلي ليوم 4 نونبر 2026: 7023 بالابتدائي (6023 للتخصص المزدوج و1000 للأمازيغية)، و8870 بالإعدادي، و2060 بالتأهيلي. وكان الإعلان الأول ليوم 3 نونبر يتضمن 15590 مقعدا.' },
-      { q: 'كم عدد المترشحين لمباراة التعليم 2026؟', a: '301373 ترشيحا إلى غاية يوم الجمعة 20 نونبر 2026 حسب الوزارة، على 17953 مقعدا، أي قرابة 17 ترشيحا لكل مقعد. 38,75% منها لمترشحين من 18 إلى 25 سنة، و9,96% (30018) لمترشحين من 36 إلى 40 سنة، قُبلوا بفضل رفع السن الأقصى إلى 40 سنة. وبعد الانتقاء الأولي، دُعي 124971 مترشحا لاجتياز الاختبار الكتابي يوم 28 نونبر.' },
+      { q: 'كم عدد المترشحين لمباراة التعليم 2026؟', a: '301373 ترشيحا إلى غاية يوم الجمعة 20 نونبر 2026 حسب الوزارة، على 17953 مقعدا، أي قرابة 17 ترشيحا لكل مقعد. 38,75% منها لمترشحين من 18 إلى 25 سنة، و9,96% (30018) لمترشحين من 36 إلى 40 سنة، قُبلوا بفضل رفع السن الأقصى إلى 40 سنة. وبعد الانتقاء الأولي، ضمت لوائح 25 نونبر 124971 مترشحا؛ وحسب حصيلة الوزارة، اجتاز 108411 من أصل 125009 مدعوين الاختبار الكتابي يوم 28 نونبر (86,72%).' },
     ],
   },
 };

@@ -4,8 +4,24 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-11-29
- * (new: DGAPR provisional lists of the three November exams published on
+ * stays correct without rebuilding. Last checked against sources: 2026-11-30
+ * (new: CRMEF teachers, ministry statement of 29 November on the 28 November
+ * written exam: 108,411 present out of 125,009 convoked (86.72%), 463 cheating
+ * cases, leaks of papers under investigation (Hespress FR/MAP, Hespress,
+ * Le360); results still expected on 9 December. Protection civile élèves
+ * officiers: candidates convoked to the sports tests, 7-10 December at the
+ * École nationale de la Protection civile in Casablanca (notice reproduced by
+ * Alwadifa-Maroc, list PDF on recrutement.protectioncivile.ma, which could not
+ * be read; its title says 40 posts where the avis says 50, so the page keeps
+ * 50). Unchanged: DGAPR, no final list or new avis relayed yet (clarification
+ * requests until today 14:00, final list from 30 November, written exam
+ * 6 December); dgapr.gov.ma and men.gov.ma still unreadable from the sandbox;
+ * CRMEF cadres spécialistes convoked list expected today, written exam
+ * 5 December; DGSN, no results of 22 November or news of the 29 November
+ * commissaires principaux exam; Forces Auxiliaires 20 November - 16 December;
+ * bac 2027 free candidates until 4 December, no extension; no 2027 avis for
+ * DGAPR men, Gendarmerie, FAR or Protection civile agents de secours).
+ * Earlier check, 2026-11-29 (new: DGAPR provisional lists of the three November exams published on
  * 28 November, a day after the date of the avis; candidates missing from
  * them may ask for clarification by e-mail (recrutement@dgapr.gov.ma) until
  * 30 November at 14:00 (DGAPR notice reproduced by Alwadifa-Maroc, whose
@@ -74,6 +90,9 @@ export const CALENDAR = [
   { id: 'pc-officiers-2026-epreuves', concours: 'protection-civile', type: 'ecrit', date: '2026-11-16', confidence: 'officiel',
     fr: 'Protection civile : concours des élèves officiers (début par la visite médicale)', ar: 'الوقاية المدنية: مباراة التلاميذ الضباط (تبدأ بالفحص الطبي)',
     source: { label: 'emploi-public.ma — Élèves officiers, échelle 10 (C44132/26)', url: 'https://www.emploi-public.ma/fr/concours/details/0bc3b58e-cfd7-466e-9023-6faf53a94738' } },
+  { id: 'pc-officiers-2026-sport', concours: 'protection-civile', type: 'ecrit', start: '2026-12-07', date: '2026-12-10', confidence: 'annonce', added: '2026-11-30',
+    fr: 'Protection civile, élèves officiers : épreuves sportives à l’École nationale de la Protection civile, Casablanca (jour et heure sur la liste des convoqués)', ar: 'الوقاية المدنية، التلاميذ الضباط: الاختبارات الرياضية بالمدرسة الوطنية للوقاية المدنية بالدار البيضاء (اليوم والساعة في لائحة المدعوين)',
+    source: { label: 'Alwadifa-Maroc — Avis de la Protection civile reproduit : candidats convoqués aux épreuves sportives des élèves officiers, 7-10 décembre 2026 (liste sur recrutement.protectioncivile.ma)', url: 'https://alwadifa-maroc.com/offre/show/id/23903' } },
   { id: 'dgapr-2026-nov-insc', concours: 'dgapr', type: 'inscription', start: '2026-11-12', date: '2026-11-26', confidence: 'officiel', added: '2026-11-18',
     fr: 'Administration pénitentiaire (DGAPR) : 348 postes (120 surveillantes adjointes avec le bac, 200 surveillants chefs, 28 médecins), inscription sur dgapr.gov.ma jusqu’à 16 h 30', ar: 'إدارة السجون: 348 منصبًا (120 مراقبة مساعدة بالبكالوريا، 200 مراقب رئيس، 28 طبيبًا)، التسجيل عبر dgapr.gov.ma إلى غاية الساعة 16:30',
     source: { label: 'emploi-public.ma — Surveillant pénitentiaire chef de 2e grade, 200 postes (C 44690/26)', url: 'https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cc2bd7ff-97cf-4de3-9665-4e7c05c3c825' } },
@@ -90,8 +109,8 @@ export const CALENDAR = [
     fr: 'Police (DGSN) : épreuves écrites du concours 2026 (tous grades sauf commissaires principaux)', ar: 'الأمن الوطني: الاختبارات الكتابية لمباراة 2026 (جميع الرتب باستثناء العمداء الممتازين)',
     source: { label: 'iJob — Concours police 2026 : l’écrit fixé au dimanche 22 novembre', url: 'https://ijob.ma/actualite/concours-police-2026-ecrit-22-novembre/' } },
   { id: 'crmef-2026-ecrit', concours: 'enseignants-aref', type: 'ecrit', date: '2026-11-28', confidence: 'officiel', added: '2026-11-08',
-    fr: 'Concours de l’enseignement (CRMEF) 2026 : épreuves écrites (124 971 candidats convoqués, listes publiées le 25 novembre)', ar: 'مباريات التعليم 2026: الاختبارات الكتابية (124971 مترشحا مدعوا، نُشرت اللوائح يوم 25 نونبر)',
-    source: { label: 'Hespress FR — Le ministère publie les listes des candidats admis à l’écrit du 28 novembre : 124 971 candidats (25 novembre 2026)', url: 'https://fr.hespress.com/497922-le-men-publie-les-listes-des-candidats-admis-aux-concours-dacces-au-cycle-de-qualification-des-cadres-denseignement.html' } },
+    fr: 'Concours de l’enseignement (CRMEF) 2026 : épreuves écrites (108 411 candidats présents sur 125 009 convoqués, 86,72 %)', ar: 'مباريات التعليم 2026: الاختبارات الكتابية (حضر 108411 مترشحا من أصل 125009 مدعوين، 86,72%)',
+    source: { label: 'Hespress FR (MAP) — Concours des enseignants : 463 cas de fraude, 108 411 présents sur 125 009 convoqués (communiqué du ministère du 29 novembre 2026)', url: 'https://fr.hespress.com/498495-concours-des-enseignants-463-cas-de-fraude-enregistres-lors-des-epreuves-ecrites.html' } },
   { id: 'dgsn-2026-ecrit-cp', concours: 'police-dgsn', type: 'ecrit', date: '2026-11-29', confidence: 'annonce',
     fr: 'Police (DGSN) : écrit des commissaires principaux (97 postes)', ar: 'الأمن الوطني: الاختبار الكتابي للعمداء الممتازين (97 منصبًا)',
     source: { label: 'Alwadifa-Maroc — DGSN : 97 commissaires de police principaux, concours le 29 novembre 2026', url: 'https://alwadifa-maroc.com/offre/show/id/23572' } },
