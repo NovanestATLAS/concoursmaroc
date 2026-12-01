@@ -4,8 +4,24 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-11-30
- * (new: CRMEF teachers, ministry statement of 29 November on the 28 November
+ * stays correct without rebuilding. Last checked against sources: 2026-12-01
+ * (no new notice; time-based rewrites only. DGAPR: the e-mail clarification
+ * window on the provisional lists closed on 30 November at 14:00, so the page
+ * now points to the final list (convocation, from 30 November according to
+ * the avis) and the 6 December written exam in Marrakech and Fès; no final
+ * list, date change or new avis relayed yet (Alwadifa-Maroc DGAPR page and
+ * home page, Alwadifa-Club, 1 December); dgapr.gov.ma and men.gov.ma still
+ * unreadable from the sandbox. CRMEF cadres spécialistes: convoked lists
+ * announced from 30 November, still not relayed by any aggregator on
+ * 1 December (pages still in the future tense, academy links empty); recours
+ * 1-2 December, written exam 5 December, results 11 December. Unchanged:
+ * CRMEF teachers, EPS practical tests 1-4 December, written results
+ * 9 December; Protection civile élèves officiers sports tests 7-10 December;
+ * DGSN, no results of 22 November or news of the 29 November commissaires
+ * principaux exam; Forces Auxiliaires 20 November - 16 December; bac 2027
+ * free candidates until 4 December, no extension; no 2027 avis for DGAPR
+ * men, Gendarmerie, FAR or Protection civile agents de secours).
+ * Earlier check, 2026-11-30 (new: CRMEF teachers, ministry statement of 29 November on the 28 November
  * written exam: 108,411 present out of 125,009 convoked (86.72%), 463 cheating
  * cases, leaks of papers under investigation (Hespress FR/MAP, Hespress,
  * Le360); results still expected on 9 December. Protection civile élèves

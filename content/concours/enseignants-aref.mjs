@@ -16,10 +16,14 @@
  * académie à partir du 28 novembre (liens par AREF relayés par Alwadifa-Maroc).
  * 2026-11-30 : bilan de l'écrit (communiqué du ministère du 29 novembre relayé
  * par Hespress FR (MAP), Hespress et Le360) : 108 411 présents sur 125 009
- * convoqués (86,72 %), 463 cas de fraude, fuites de sujets sous enquête. */
+ * convoqués (86,72 %), 463 cas de fraude, fuites de sujets sous enquête.
+ * 2026-12-01 : cadres spécialistes, délai du 30 novembre passé ; listes des
+ * convoqués à l'écrit annoncées à partir du 30 novembre (aucun relais ne les
+ * donnait encore le 1er décembre), recours les 1er et 2 décembre, écrit le
+ * 5 décembre (calendrier de l'annonce du ministère). */
 export default {
   id: 'enseignants-aref',
-  updated: '2026-11-30',
+  updated: '2026-12-01',
   order: 61,
   group: 'enseignement',
   level: 'bac3',
@@ -182,7 +186,7 @@ export default {
         { callout: 'info', text: "Les résultats définitifs de la session 2025, annoncés pour le 16 décembre, n'ont été publiés que le **4 janvier 2026**, après des délibérations retardées : la date du 29 décembre 2026 peut, elle aussi, glisser." },
       ] },
       { id: 'cadres-specialistes', h: 'Cadres spécialistes des CRMEF : 1 759 places (décembre 2026)', blocks: [
-        { callout: 'info', text: "Candidatures **closes depuis le mercredi 25 novembre 2026 à 16 h 30**. Prochaine étape : la liste des candidats convoqués à l’écrit, attendue le **30 novembre** (recours les 1er et 2 décembre), pour l’écrit du **samedi 5 décembre**. Ce concours est distinct de celui des enseignants : il forme des cadres qui n’enseignent pas." },
+        { callout: 'info', text: "Candidatures **closes depuis le mercredi 25 novembre 2026 à 16 h 30**. Étape en cours : les listes des candidats convoqués à l’écrit, publiées à partir du **30 novembre** selon l’annonce du ministère ; les recours se font les **1er et 2 décembre**, avant l’écrit du **samedi 5 décembre**. Ce concours est distinct de celui des enseignants : il forme des cadres qui n’enseignent pas." },
         { p: "Le ministère de l’Éducation nationale a annoncé le **9 novembre 2026** les concours d’accès au **cycle de formation des cadres spécialistes** des CRMEF (session de décembre 2026). Il faut une **licence** (fondamentale ou professionnelle) ou un diplôme équivalent, dans les filières que l’annonce fixe pour chaque spécialité, et **40 ans au plus** à la date du concours. 25 % des places sont réservées aux résistants, anciens combattants, anciens militaires et à leurs ayants droit, et 7 % aux personnes en situation de handicap." },
         { ul: [
           '**1 000** spécialistes sociaux ;',
@@ -217,7 +221,7 @@ export default {
       { q: 'Quelles sont les épreuves écrites du concours de l’enseignement primaire ?', a: "Des QCM sur quatre matières (arabe, français, mathématiques, sciences), sur leur didactique, et une épreuve commune de sciences de l'éducation (25 questions en une heure en novembre 2025)." },
       { q: 'Faut-il une licence en éducation pour enseigner au primaire ?', a: "Non : pour le primaire, toutes les spécialités de licence sont acceptées (session de novembre 2026, selon les relais de l'annonce). Les titulaires d'une licence en éducation ou d'une filière universitaire d'éducation sont dispensés de la présélection sur dossier." },
       { q: 'Quand a lieu le concours de l’enseignement 2026 ?', a: "L'écrit s'est tenu le samedi 28 novembre 2026 : 108 411 candidats l'ont passé sur 125 009 convoqués, selon le bilan du ministère du 29 novembre, après des candidatures reçues du 5 au 19 novembre 2026 sur wolouj.men.gov.ma. Les résultats de l'écrit sont attendus le 9 décembre, l'oral du 14 au 23 décembre et les résultats définitifs à partir du 29 décembre." },
-      { q: 'Les CRMEF recrutent-ils d’autres profils que des enseignants ?', a: "Oui. Le concours d'accès au cycle de formation des cadres spécialistes (session de décembre 2026) offre 1 759 places : 1 000 spécialistes sociaux, 559 spécialistes en économie et administration et 200 spécialistes pédagogiques (laboratoires scolaires, surveillance pédagogique et documentation). Il faut une licence et 40 ans au plus ; les candidatures, reçues du 11 au 25 novembre 2026 sur wolouj.men.gov.ma, sont closes. Liste des convoqués le 30 novembre, écrit le samedi 5 décembre 2026." },
+      { q: 'Les CRMEF recrutent-ils d’autres profils que des enseignants ?', a: "Oui. Le concours d'accès au cycle de formation des cadres spécialistes (session de décembre 2026) offre 1 759 places : 1 000 spécialistes sociaux, 559 spécialistes en économie et administration et 200 spécialistes pédagogiques (laboratoires scolaires, surveillance pédagogique et documentation). Il faut une licence et 40 ans au plus ; les candidatures, reçues du 11 au 25 novembre 2026 sur wolouj.men.gov.ma, sont closes. Listes des convoqués à l’écrit à partir du 30 novembre (recours les 1er et 2 décembre), écrit le samedi 5 décembre 2026." },
       { q: 'Combien de places au concours de l’enseignement 2026 ?', a: "17 953 places après l'annonce complémentaire du 4 novembre 2026 : 7 023 au primaire (6 023 en double spécialité et 1 000 en amazighe), 8 870 au collégial et 2 060 au qualifiant. L'annonce initiale du 3 novembre en prévoyait 15 590." },
       { q: 'Combien de candidats au concours de l’enseignement 2026 ?', a: "301 373 candidatures au vendredi 20 novembre 2026, selon le ministère, pour 17 953 places : près de 17 par place. 38,75 % viennent de candidats de 18 à 25 ans et 9,96 % (30 018) de candidats de 36 à 40 ans, admis grâce à la limite d'âge portée à 40 ans. Après la présélection, 124 971 candidats figuraient sur les listes du 25 novembre ; selon le bilan du ministère, 108 411 des 125 009 convoqués ont passé l'écrit du 28 novembre (86,72 %)." },
     ],
@@ -311,7 +315,7 @@ export default {
         { callout: 'info', text: 'أُعلن أن النتائج النهائية لدورة 2025 ستصدر يوم 16 دجنبر، لكنها لم تُنشر إلا يوم **4 يناير 2026** بعد تأخر المداولات: قد يتأخر بدوره موعد 29 دجنبر 2026.' },
       ] },
       { id: 'cadres-specialistes', h: 'أطر المختصين بالمراكز الجهوية: 1759 منصبًا (دجنبر 2026)', blocks: [
-        { callout: 'info', text: 'انتهى الترشيح يوم **الأربعاء 25 نونبر 2026 على الساعة 16:30**. المرحلة المقبلة: لوائح المدعوين لاجتياز الاختبار الكتابي، المنتظرة يوم **30 نونبر** (الطعون يومي 1 و2 دجنبر)، استعدادًا للكتابي يوم **السبت 5 دجنبر**. وهذه المباراة مختلفة عن مباراة أطر التدريس: فهي تكوّن أطرًا لا يمارسون التدريس.' },
+        { callout: 'info', text: 'انتهى الترشيح يوم **الأربعاء 25 نونبر 2026 على الساعة 16:30**. المرحلة الجارية: لوائح المدعوين لاجتياز الاختبار الكتابي، التي تُنشر ابتداءً من **30 نونبر** حسب إعلان الوزارة؛ وتُقدَّم الطعون يومي **1 و2 دجنبر**، قبل الكتابي يوم **السبت 5 دجنبر**. وهذه المباراة مختلفة عن مباراة أطر التدريس: فهي تكوّن أطرًا لا يمارسون التدريس.' },
         { p: 'أعلنت وزارة التربية الوطنية يوم **9 نونبر 2026** عن مباريات ولوج **سلك تكوين أطر المختصين التربويين والمختصين الاجتماعيين ومختصي الاقتصاد والإدارة** بالمراكز الجهوية لمهن التربية والتكوين (دورة دجنبر 2026). ويُشترط الحصول على **الإجازة** (الأساسية أو المهنية) أو ما يعادلها، في المسالك التي يحددها الإعلان لكل تخصص، وألا يتجاوز السن **40 سنة** في تاريخ إجراء المباراة. ويُخصص 25% من المناصب لقدماء المقاومين وقدماء المحاربين وقدماء العسكريين وذوي حقوقهم، و7% للأشخاص في وضعية إعاقة.' },
         { ul: [
           '**1000** من المختصين الاجتماعيين؛',
@@ -347,7 +351,7 @@ export default {
       { q: 'ما هي الاختبارات الكتابية لمباراة التعليم الابتدائي؟', a: 'أسئلة متعددة الاختيارات في أربع مواد (العربية، الفرنسية، الرياضيات، العلوم) وفي ديداكتيكها، واختبار مشترك في علوم التربية (25 سؤالا في ساعة واحدة في نونبر 2025).' },
       { q: 'هل يشترط الحصول على الإجازة في التربية للتدريس بالابتدائي؟', a: 'لا: بالنسبة للابتدائي تُقبل جميع تخصصات الإجازة (دورة نونبر 2026، حسب ما نقلته المواقع عن الإعلان). ويُستثنى حاملو الإجازة في التربية أو خريجو المسالك الجامعية للتربية من الانتقاء الأولي على أساس الملفات.' },
       { q: 'متى تُجرى مباراة التعليم 2026؟', a: 'أُجري الاختبار الكتابي يوم السبت 28 نونبر 2026، واجتازه 108411 مترشحا من أصل 125009 مدعوين حسب حصيلة الوزارة ليوم 29 نونبر، بعد ترشيحات استُقبلت من 5 إلى 19 نونبر 2026 عبر wolouj.men.gov.ma. وتُنتظر نتائج الكتابي يوم 9 دجنبر، والاختبار الشفوي مبرمج من 14 إلى 23 دجنبر، والنتائج النهائية ابتداءً من 29 دجنبر.' },
-      { q: 'هل توظف المراكز الجهوية لمهن التربية والتكوين أطرًا غير الأساتذة؟', a: 'نعم. تتضمن مباريات ولوج سلك تكوين أطر المختصين (دورة دجنبر 2026) 1759 منصبًا: 1000 من المختصين الاجتماعيين، و559 من مختصي الاقتصاد والإدارة، و200 من المختصين التربويين (المختبرات المدرسية، والحراسة التربوية والتوثيق). ويُشترط الحصول على الإجازة وألا يتجاوز السن 40 سنة؛ وقد انتهى الترشيح، الذي جرى من 11 إلى 25 نونبر 2026 عبر wolouj.men.gov.ma؛ وتُنشر لوائح المدعوين يوم 30 نونبر، والاختبار الكتابي يوم السبت 5 دجنبر 2026.' },
+      { q: 'هل توظف المراكز الجهوية لمهن التربية والتكوين أطرًا غير الأساتذة؟', a: 'نعم. تتضمن مباريات ولوج سلك تكوين أطر المختصين (دورة دجنبر 2026) 1759 منصبًا: 1000 من المختصين الاجتماعيين، و559 من مختصي الاقتصاد والإدارة، و200 من المختصين التربويين (المختبرات المدرسية، والحراسة التربوية والتوثيق). ويُشترط الحصول على الإجازة وألا يتجاوز السن 40 سنة؛ وقد انتهى الترشيح، الذي جرى من 11 إلى 25 نونبر 2026 عبر wolouj.men.gov.ma؛ وتُنشر لوائح المدعوين للكتابي ابتداءً من 30 نونبر (الطعون يومي 1 و2 دجنبر)، والاختبار الكتابي يوم السبت 5 دجنبر 2026.' },
       { q: 'كم عدد المقاعد في مباراة التعليم 2026؟', a: '17953 مقعدا بعد الإعلان التكميلي ليوم 4 نونبر 2026: 7023 بالابتدائي (6023 للتخصص المزدوج و1000 للأمازيغية)، و8870 بالإعدادي، و2060 بالتأهيلي. وكان الإعلان الأول ليوم 3 نونبر يتضمن 15590 مقعدا.' },
       { q: 'كم عدد المترشحين لمباراة التعليم 2026؟', a: '301373 ترشيحا إلى غاية يوم الجمعة 20 نونبر 2026 حسب الوزارة، على 17953 مقعدا، أي قرابة 17 ترشيحا لكل مقعد. 38,75% منها لمترشحين من 18 إلى 25 سنة، و9,96% (30018) لمترشحين من 36 إلى 40 سنة، قُبلوا بفضل رفع السن الأقصى إلى 40 سنة. وبعد الانتقاء الأولي، ضمت لوائح 25 نونبر 124971 مترشحا؛ وحسب حصيلة الوزارة، اجتاز 108411 من أصل 125009 مدعوين الاختبار الكتابي يوم 28 نونبر (86,72%).' },
     ],
