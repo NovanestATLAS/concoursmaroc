@@ -4,8 +4,27 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-12-01
- * (no new notice; time-based rewrites only. DGAPR: the e-mail clarification
+ * stays correct without rebuilding. Last checked against sources: 2026-12-02
+ * (new: DGAPR final lists of the three November exams (348 posts) published
+ * on 1 December, one PDF per exam on dgapr.gov.ma; they serve as convocation
+ * to the 6 December written exam; candidates must download and sign the
+ * participation commitment from their pre-registration space and bring the
+ * CNIE (or passport or driving licence); phones and smart devices forbidden
+ * (DGAPR notice reproduced by Alwadifa-Maroc on 1 December; dgapr.gov.ma and
+ * its PDFs still unreadable from the sandbox, so the centres listed in the
+ * PDFs were not checked; no date change relayed). Unchanged: CRMEF cadres
+ * spécialistes, convoked lists still not relayed with working links on
+ * 2 December (aggregator pages from 29-30 November keep empty academy links;
+ * Taalim-Maroc says publication slipped to 1 December, unconfirmed), written
+ * exam 5 December, results 11 December; CRMEF teachers, leak investigation
+ * reported by the press, no change to the 9 December written results or the
+ * 14-23 December oral; bac 2027 free candidates until 4 December, no
+ * extension relayed; Protection civile élèves officiers sports tests
+ * 7-10 December; DGSN, no results of 22 November or news of the 29 November
+ * commissaires principaux exam; Forces Auxiliaires 20 November - 16 December;
+ * no 2027 avis for DGAPR men, Gendarmerie, FAR or Protection civile agents de
+ * secours; Minhaty results not relayed).
+ * Earlier check, 2026-12-01 (no new notice; time-based rewrites only. DGAPR: the e-mail clarification
  * window on the provisional lists closed on 30 November at 14:00, so the page
  * now points to the final list (convocation, from 30 November according to
  * the avis) and the 6 December written exam in Marrakech and Fès; no final
@@ -115,8 +134,11 @@ export const CALENDAR = [
   { id: 'dgapr-2026-nov-listes', concours: 'dgapr', type: 'deadline', date: '2026-11-30', confidence: 'annonce', added: '2026-11-29',
     fr: 'Administration pénitentiaire (DGAPR) : listes provisoires publiées le 28 novembre ; candidats absents de la liste, demande de précisions par e-mail (recrutement@dgapr.gov.ma) jusqu’à 14 h', ar: 'إدارة السجون: نُشرت اللوائح الأولية يوم 28 نونبر؛ طلبات التوضيح لمن لم يرد اسمه فيها عبر البريد الإلكتروني (recrutement@dgapr.gov.ma) إلى غاية الساعة 14:00',
     source: { label: 'Alwadifa-Maroc — Annonce de la DGAPR reproduite : listes provisoires des trois concours (28 novembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/23907' } },
+  { id: 'dgapr-2026-dec-liste-finale', concours: 'dgapr', type: 'resultats', date: '2026-12-01', confidence: 'annonce', added: '2026-12-02',
+    fr: 'Administration pénitentiaire (DGAPR) : listes définitives des trois concours publiées sur dgapr.gov.ma, valant convocation à l’écrit du 6 décembre (engagement à télécharger et signer)', ar: 'إدارة السجون: نشر اللوائح النهائية للمباريات الثلاث على dgapr.gov.ma، بمثابة استدعاء للكتابي يوم 6 دجنبر (الالتزام يُحمَّل ويوقَّع)',
+    source: { label: 'Alwadifa-Maroc — Annonce de la DGAPR reproduite : listes définitives des candidats convoqués à l’écrit du 6 décembre 2026 (1er décembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/23921' } },
   { id: 'dgapr-2026-dec-ecrit', concours: 'dgapr', type: 'ecrit', date: '2026-12-06', confidence: 'officiel', added: '2026-11-18',
-    fr: 'Administration pénitentiaire (DGAPR) : écrit des trois concours à Marrakech et Fès (liste définitive, valant convocation, à partir du 30 novembre)', ar: 'إدارة السجون: الاختبار الكتابي للمباريات الثلاث بمراكش وفاس (اللائحة النهائية، بمثابة استدعاء، ابتداءً من 30 نونبر)',
+    fr: 'Administration pénitentiaire (DGAPR) : écrit des trois concours à Marrakech et Fès (liste définitive, valant convocation, publiée le 1er décembre ; engagement signé et CNIE exigés)', ar: 'إدارة السجون: الاختبار الكتابي للمباريات الثلاث بمراكش وفاس (اللائحة النهائية، بمثابة استدعاء، نُشرت يوم فاتح دجنبر؛ الالتزام الموقع والبطاقة الوطنية إلزاميان)',
     source: { label: 'emploi-public.ma — Surveillant pénitentiaire chef de 2e grade, 200 postes (C 44690/26)', url: 'https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cc2bd7ff-97cf-4de3-9665-4e7c05c3c825' } },
   { id: 'fa-mokhazni-2026-epreuves', concours: 'forces-auxiliaires', type: 'ecrit', start: '2026-11-20', date: '2026-12-16', confidence: 'annonce',
     fr: 'Forces Auxiliaires (mokhaznis) : épreuves de sélection', ar: 'القوات المساعدة (مخازنية): اختبارات الانتقاء',
