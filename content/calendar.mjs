@@ -4,8 +4,26 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-12-02
- * (new: DGAPR final lists of the three November exams (348 posts) published
+ * stays correct without rebuilding. Last checked against sources: 2026-12-03
+ * (new: CRMEF cadres spécialistes, lists of the candidates convoked to the
+ * 5 December written exam published on 2 December on men.gov.ma, one per
+ * academy, plus a notice with the exam timetable (Barlamane and Nichane,
+ * 2 December; academy links relayed by Alwadifa-Maroc); appeals handled by
+ * each academy (Oriental and Marrakech-Safi links relayed); men.gov.ma still
+ * unreadable from the sandbox, so the timetable was not read; written exam
+ * still 5 December, results 11 December. Unchanged: DGAPR, final lists of
+ * 1 December, written exam 6 December (Marrakech and Fès), no date change or
+ * new avis relayed (Alwadifa-Maroc, Alwadifa-Club; dgapr.gov.ma and
+ * emploi-public.ma unreadable from the sandbox); CRMEF teachers, results of
+ * the written exam still expected 9 December, oral 14-23 December (Hespress,
+ * 1 December; 13 people prosecuted in Taza over the cheating case, no effect
+ * on the calendar reported); bac 2027 free candidates until 4 December, no
+ * extension relayed; Protection civile élèves officiers sports tests
+ * 7-10 December; Forces Auxiliaires 20 November - 16 December; DGSN, no
+ * results of 22 November or news of the 29 November commissaires principaux
+ * exam; no 2027 avis for DGAPR men, Gendarmerie, FAR, CNC or Protection
+ * civile agents de secours; Minhaty results not relayed).
+ * Earlier check, 2026-12-02 (new: DGAPR final lists of the three November exams (348 posts) published
  * on 1 December, one PDF per exam on dgapr.gov.ma; they serve as convocation
  * to the 6 December written exam; candidates must download and sign the
  * participation commitment from their pre-registration space and bring the
@@ -152,8 +170,11 @@ export const CALENDAR = [
   { id: 'dgsn-2026-ecrit-cp', concours: 'police-dgsn', type: 'ecrit', date: '2026-11-29', confidence: 'annonce',
     fr: 'Police (DGSN) : écrit des commissaires principaux (97 postes)', ar: 'الأمن الوطني: الاختبار الكتابي للعمداء الممتازين (97 منصبًا)',
     source: { label: 'Alwadifa-Maroc — DGSN : 97 commissaires de police principaux, concours le 29 novembre 2026', url: 'https://alwadifa-maroc.com/offre/show/id/23572' } },
+  { id: 'crmef-specialistes-2026-listes', concours: 'enseignants-aref', type: 'resultats', date: '2026-12-02', confidence: 'annonce', added: '2026-12-03',
+    fr: 'CRMEF, cadres spécialistes : listes des candidats convoqués à l’écrit publiées par académie sur men.gov.ma, avec l’horaire des épreuves', ar: 'المراكز الجهوية، أطر المختصين: نشر لوائح المدعوين لاجتياز الاختبار الكتابي حسب الأكاديميات على men.gov.ma، مع توقيت الاختبارات',
+    source: { label: 'Barlamane — Le ministère publie les listes des candidats admis à l’écrit des concours des cadres spécialistes, session de décembre 2026 (2 décembre 2026)', url: 'https://barlamane.com/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%84%D9%88%D8%A7%D8%A6%D8%AD-%D8%A7%D9%84%D9%85%D9%82-2/' } },
   { id: 'crmef-specialistes-2026-ecrit', concours: 'enseignants-aref', type: 'ecrit', date: '2026-12-05', confidence: 'officiel', added: '2026-11-19',
-    fr: 'CRMEF, cadres spécialistes : épreuves écrites (convoqués publiés le 30 novembre, résultats le 11 décembre, oral du 16 au 23 décembre)', ar: 'المراكز الجهوية، أطر المختصين: الاختبارات الكتابية (لوائح المدعوين يوم 30 نونبر، النتائج يوم 11 دجنبر، الشفوي من 16 إلى 23 دجنبر)',
+    fr: 'CRMEF, cadres spécialistes : épreuves écrites (convoqués publiés le 2 décembre, résultats le 11 décembre, oral du 16 au 23 décembre)', ar: 'المراكز الجهوية، أطر المختصين: الاختبارات الكتابية (لوائح المدعوين نُشرت يوم 2 دجنبر، النتائج يوم 11 دجنبر، الشفوي من 16 إلى 23 دجنبر)',
     source: { label: 'Ministère de l’Éducation nationale — annonce des concours d’accès au cycle de formation des cadres spécialistes, session de décembre 2026 (PDF)', url: 'https://www.men.gov.ma/sites/default/files/2026-11/%D8%A5%D8%B9%D9%84%D8%A7%D9%86_2.pdf' } },
   { id: 'crmef-2026-oral', concours: 'enseignants-aref', type: 'ecrit', start: '2026-12-14', date: '2026-12-23', confidence: 'annonce', added: '2026-11-08',
     fr: 'Concours de l’enseignement (CRMEF) 2026 : entretiens oraux (résultats de l’écrit le 9 décembre ; épreuves pratiques d’EPS du 1er au 4 décembre)', ar: 'مباريات التعليم 2026: الاختبارات الشفوية (نتائج الكتابي يوم 9 دجنبر؛ الاختبارات التطبيقية للتربية البدنية والرياضية من 1 إلى 4 دجنبر)',
