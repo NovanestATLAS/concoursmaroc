@@ -22,6 +22,13 @@
       "until": "2026-12-04",
       "fr": { "title": "Bac 2027 : candidats libres", "body": "Les candidatures au bac en candidat libre sont ouvertes jusqu'au 4 décembre 2026 sur candidaturesbac.men.gov.ma, avec l'application « Mon e-ID ».", "cta": "Voir le calendrier", "route": "outils/calendrier-concours/" },
       "ar": { "title": "بكالوريا 2027: المترشحون الأحرار", "body": "الترشيح لاجتياز البكالوريا بصفة مترشح حر مفتوح إلى غاية 4 دجنبر 2026 عبر candidaturesbac.men.gov.ma، بواسطة تطبيق «هويتي الرقمية».", "cta": "عرض الأجندة", "route": "ar/outils/calendrier-concours/" }
+    },
+    {
+      "id": "2026-12-bac-libre-2027-prolongation",
+      "from": "2026-12-05",
+      "until": "2026-12-11",
+      "fr": { "title": "Bac 2027 : candidatures prolongées", "body": "Les candidatures au bac en candidat libre sont prolongées jusqu'au vendredi 11 décembre 2026 sur candidaturesbac.men.gov.ma, avec l'application « Mon e-ID ».", "cta": "Voir le calendrier", "route": "outils/calendrier-concours/" },
+      "ar": { "title": "بكالوريا 2027: تمديد الترشيح", "body": "مُدّد الترشيح لاجتياز البكالوريا بصفة مترشح حر إلى غاية الجمعة 11 دجنبر 2026 عبر candidaturesbac.men.gov.ma، بواسطة تطبيق «هويتي الرقمية».", "cta": "عرض الأجندة", "route": "ar/outils/calendrier-concours/" }
     }
   ]
 }

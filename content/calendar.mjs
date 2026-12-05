@@ -4,7 +4,26 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-12-04
+ * stays correct without rebuilding. Last checked against sources: 2026-12-05
+ * (new: bac 2027 free candidates, registration extended from 4 to 11 December
+ * by a ministry communiqué reported on 4 December (Le12.ma and
+ * Orientation-Chabab read, same dates; Le Site Info Arabic and Agadir24
+ * headlines report the extension too, pages not readable): provisional lists
+ * before 16 December, complaints and withdrawals 16-24 December, final lists
+ * expected 13 January 2027 (they replace the 9-17 December and 6 January dates
+ * of the first communiqué); men.gov.ma unreadable from the sandbox, so the
+ * communiqué itself was not read; new entry bac-2027-libres-prolongation.
+ * Unchanged: DGAPR, final lists of 1 December, written exam tomorrow
+ * 6 December, no date change or new avis relayed (Alwadifa-Maroc notice of
+ * 1 December not revised, Alwadifa-Club page of 28 November; dgapr.gov.ma
+ * and emploi-public.ma unreadable from the sandbox); CRMEF cadres
+ * spécialistes, written exam today 5 December, results 11 December; CRMEF
+ * teachers, written results still expected 9 December, oral 14-23 December;
+ * Protection civile élèves officiers sports tests 7-10 December; Forces
+ * Auxiliaires 20 November - 16 December; DGSN, no results of 22 November or
+ * of the 29 November commissaires principaux exam relayed; no 2027 avis for
+ * DGAPR men, Gendarmerie, FAR or Protection civile agents de secours).
+ * Earlier check, 2026-12-04
  * (new: CRMEF cadres spécialistes, timetable of the 5 December written exam,
  * 8:30-11:30 (3-hour test) and 14:30-16:30 (2-hour test) for all three
  * specialties, relayed by Wadifaprepa and Alouadifa on 2 December from the
@@ -150,8 +169,11 @@ export const CALENDAR = [
     fr: 'Protection civile : 50 élèves officiers (licence), date limite de candidature', ar: 'الوقاية المدنية: 50 تلميذًا ضابطًا (الإجازة)، آخر أجل للترشيح',
     source: { label: 'emploi-public.ma — Élèves officiers, échelle 10 (C44132/26)', url: 'https://www.emploi-public.ma/fr/concours/details/0bc3b58e-cfd7-466e-9023-6faf53a94738' } },
   { id: 'bac-2027-libres-insc', concours: null, guide: 'outils/calcul-note-bac/', type: 'inscription', start: '2026-11-04', date: '2026-12-04', confidence: 'annonce', added: '2026-11-08',
-    fr: 'Bac 2027 : candidatures des candidats libres sur candidaturesbac.men.gov.ma (réclamations du 9 au 17 décembre)', ar: 'بكالوريا 2027: ترشيحات المترشحين الأحرار عبر candidaturesbac.men.gov.ma (الشكايات من 9 إلى 17 دجنبر)',
+    fr: 'Bac 2027 : candidatures des candidats libres sur candidaturesbac.men.gov.ma (délai initial, prolongé jusqu’au 11 décembre)', ar: 'بكالوريا 2027: ترشيحات المترشحين الأحرار عبر candidaturesbac.men.gov.ma (الأجل الأول، مُدّد إلى غاية 11 دجنبر)',
     source: { label: 'Le Matin — Bac 2027 : ouverture des inscriptions pour les candidats libres jusqu’au 4 décembre (4 novembre 2026)', url: 'https://lematin.ma/enseignement/bac-2027-ouverture-des-inscriptions-pour-les-candidats-libres/374068' } },
+  { id: 'bac-2027-libres-prolongation', concours: null, guide: 'outils/calcul-note-bac/', type: 'deadline', date: '2026-12-11', confidence: 'annonce', added: '2026-12-05',
+    fr: 'Bac 2027 : candidatures des candidats libres prolongées jusqu’au 11 décembre sur candidaturesbac.men.gov.ma (listes provisoires avant le 16 décembre, réclamations du 16 au 24 décembre)', ar: 'بكالوريا 2027: تمديد ترشيحات المترشحين الأحرار إلى غاية 11 دجنبر عبر candidaturesbac.men.gov.ma (اللوائح المؤقتة قبل 16 دجنبر، والشكايات من 16 إلى 24 دجنبر)',
+    source: { label: 'Le12.ma — Bac 2027 : le ministère prolonge les candidatures des candidats libres jusqu’au 11 décembre (communiqué relayé le 4 décembre 2026)', url: 'https://le12.ma/%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-2027-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7/' } },
   { id: 'crmef-2026-insc', concours: 'enseignants-aref', type: 'inscription', start: '2026-11-05', date: '2026-11-19', confidence: 'officiel', added: '2026-11-08',
     fr: 'Concours de l’enseignement (CRMEF) 2026 : candidatures sur wolouj.men.gov.ma (17 953 places, 40 ans au plus)', ar: 'مباريات التعليم 2026: الترشيح عبر wolouj.men.gov.ma (17953 مقعدًا، 40 سنة على الأكثر)',
     source: { label: 'Ministère de l’Éducation nationale — annonce des concours d’accès au cycle de qualification des cadres enseignants, session de novembre 2026 (PDF)', url: 'https://www.men.gov.ma/sites/default/files/2026-11/%D8%A5%D8%B9%D9%84%D8%A7%D9%86_0.pdf' } },
