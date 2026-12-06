@@ -4,7 +4,25 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-12-05
+ * stays correct without rebuilding. Last checked against sources: 2026-12-06
+ * (no new avis, list or result. Outdated text fixed: CRMEF cadres
+ * spécialistes, the 5 December written exam has passed (no postponement or
+ * report relayed), so the page now points to the written results on
+ * 11 December and the oral on 16-23 December (annex calendar, still repeated
+ * by Orientation-Chabab on 2 December and Tawjih.pro on 5 December).
+ * Unchanged: DGAPR, written exam of the three concours today 6 December in
+ * Marrakech and Fès, no date change or new avis relayed (Alwadifa-Maroc
+ * notice of 12 November for the doctors re-read, same date and centres;
+ * dgapr.gov.ma and emploi-public.ma not read from the sandbox); CRMEF
+ * teachers, written results still expected 9 December, oral 14-23 December;
+ * Protection civile élèves officiers sports tests 7-10 December at the
+ * national school in Casablanca (Alwadifa-Maroc, 28 November); bac 2027 free
+ * candidates until 11 December; Forces Auxiliaires 20 November -
+ * 16 December; DGSN, no results of 22 November or of the 29 November
+ * commissaires principaux exam relayed; no 2027 avis for DGAPR men,
+ * Gendarmerie or FAR; Minhaty results reported only by a forum post, not by
+ * an official or press source).
+ * Earlier check, 2026-12-05
  * (new: bac 2027 free candidates, registration extended from 4 to 11 December
  * by a ministry communiqué reported on 4 December (Le12.ma and
  * Orientation-Chabab read, same dates; Le Site Info Arabic and Agadir24
