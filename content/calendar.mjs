@@ -4,7 +4,29 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-12-06
+ * stays correct without rebuilding. Last checked against sources: 2026-12-07
+ * (no new avis, list or result. Outdated text fixed: DGAPR, the written exam
+ * of the three concours (348 posts) was set for 6 December and no
+ * postponement was relayed, so the page now points to the written results on
+ * dgapr.gov.ma (date not announced), then the sports test and the oral
+ * (doctors: oral or practical test only); for timing, it recalls that in 2026
+ * the sports-test lists came out on 6 February after the 1 February exam and
+ * on 20 April after the 8 March exam (Alwadifa-Maroc DGAPR page, newest item
+ * still the 1 December final lists; Wadifamoroco results page, same;
+ * dgapr.gov.ma and emploi-public.ma not readable from the sandbox).
+ * Unchanged: CRMEF teachers, written results still expected 9 December, oral
+ * 14-23 December (Tawjihweb, 2 December, no academy list out yet); CRMEF
+ * cadres spécialistes, results 11 December; Protection civile élèves
+ * officiers sports tests 7-10 December in Casablanca (Alwadifa-Maroc notice of
+ * 28 November, not revised); bac 2027 free candidates until 11 December, no
+ * further extension relayed; Forces Auxiliaires 20 November - 16 December;
+ * DGSN, no results of 22 November or of the 29 November commissaires
+ * principaux exam relayed; no 2027 avis for DGAPR men, Gendarmerie, FAR or
+ * Protection civile agents de secours; a Dreamjob page titled "Concours
+ * Douanes Maroc 2026 (139 postes)" turned up in search but could not be
+ * opened, and no official or press source confirms it; Minhaty results not
+ * relayed by any official or press source).
+ * Earlier check, 2026-12-06
  * (no new avis, list or result. Outdated text fixed: CRMEF cadres
  * spécialistes, the 5 December written exam has passed (no postponement or
  * report relayed), so the page now points to the written results on
