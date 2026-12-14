@@ -4,7 +4,37 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-12-07
+ * stays correct without rebuilding. Last checked against sources: 2026-12-14
+ * (new: DGAPR, written results of the 6 December exam published on
+ * 11 December on dgapr.gov.ma as lists of candidates called to the sports
+ * test, 200 surveillants chefs (men) and 120 surveillantes adjointes
+ * (women), each with a list of documents to bring; the announcement serves
+ * as convocation (Alwadifa-Maroc reproduction of 11 December, Alwadifa-Club
+ * and Mostajadat-Alwadifa the same day). The sports-test date and centre are
+ * in the PDF lists on dgapr.gov.ma, unreadable from the sandbox, so the page
+ * gives none; no list relayed for the 28 doctors; new entry
+ * dgapr-2026-dec-sport-listes. CRMEF teachers, written results and oral
+ * lists published by academy on 10 December, one day after the planned
+ * 9 December; oral still 14-23 December, final results from 29 December
+ * (Dreamjob and Tawjihnet relays; no press article with figures found); new
+ * entry crmef-2026-ecrit-resultats. CRMEF cadres spécialistes, written
+ * results and oral lists by academy from 12 December, planned 11 December
+ * (Dreamjob, Alwadifa-Club), oral 16-23 December; new entries
+ * crmef-specialistes-2026-ecrit-resultats and crmef-specialistes-2026-oral
+ * (oral dates of the official annex). Outdated text fixed: Protection civile
+ * élèves officiers, the 7-10 December sports tests have passed (no
+ * postponement relayed), next step the written exam, date not announced;
+ * Forces Auxiliaires, tests end 16 December, now worded as scheduled so the
+ * page stays true; bac 2027 free candidates, registration closed on
+ * 11 December (guide sans bac). Unchanged: DGSN, no results of 22 November
+ * or of the 29 November commissaires principaux exam relayed; no 2027 avis
+ * for DGAPR men, Gendarmerie, FAR or Protection civile agents de secours;
+ * Minhaty results not relayed by an official or press source; the Dreamjob
+ * "Concours Douanes Maroc 2026 (139 postes)" page is the February 2026
+ * concours (34 ingénieurs, 105 inspecteurs, written exam 15 February 2026),
+ * not a new avis; dgapr.gov.ma PDFs and emploi-public.ma not readable from
+ * the sandbox).
+ * Earlier check, 2026-12-07
  * (no new avis, list or result. Outdated text fixed: DGAPR, the written exam
  * of the three concours (348 posts) was set for 6 December and no
  * postponement was relayed, so the page now points to the written results on
@@ -238,6 +268,9 @@ export const CALENDAR = [
   { id: 'dgapr-2026-dec-ecrit', concours: 'dgapr', type: 'ecrit', date: '2026-12-06', confidence: 'officiel', added: '2026-11-18',
     fr: 'Administration pénitentiaire (DGAPR) : écrit des trois concours à Marrakech et Fès (liste définitive, valant convocation, publiée le 1er décembre ; engagement signé et CNIE exigés)', ar: 'إدارة السجون: الاختبار الكتابي للمباريات الثلاث بمراكش وفاس (اللائحة النهائية، بمثابة استدعاء، نُشرت يوم فاتح دجنبر؛ الالتزام الموقع والبطاقة الوطنية إلزاميان)',
     source: { label: 'emploi-public.ma — Surveillant pénitentiaire chef de 2e grade, 200 postes (C 44690/26)', url: 'https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cc2bd7ff-97cf-4de3-9665-4e7c05c3c825' } },
+  { id: 'dgapr-2026-dec-sport-listes', concours: 'dgapr', type: 'resultats', date: '2026-12-11', confidence: 'annonce', added: '2026-12-14',
+    fr: 'Administration pénitentiaire (DGAPR) : résultats de l’écrit du 6 décembre, listes des convoqués à l’épreuve sportive (200 surveillants chefs, 120 surveillantes adjointes) et pièces à fournir sur dgapr.gov.ma ; l’annonce vaut convocation', ar: 'إدارة السجون: نتائج كتابي 6 دجنبر، ولوائح المدعوين لاختبار الرياضة (200 مراقب سجون رئيس و120 مراقبة سجون مساعدة) والوثائق المطلوبة على dgapr.gov.ma؛ والإعلان بمثابة استدعاء',
+    source: { label: 'Alwadifa-Maroc — Annonce de la DGAPR reproduite : candidats convoqués à l’épreuve sportive après l’écrit du 6 décembre 2026, 320 postes (11 décembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/23969' } },
   { id: 'fa-mokhazni-2026-epreuves', concours: 'forces-auxiliaires', type: 'ecrit', start: '2026-11-20', date: '2026-12-16', confidence: 'annonce',
     fr: 'Forces Auxiliaires (mokhaznis) : épreuves de sélection', ar: 'القوات المساعدة (مخازنية): اختبارات الانتقاء',
     source: { label: 'Tawjihnet — Concours élèves mokhaznis FA 2026-2027', url: 'https://www.tawjihnet.net/concours-forces-auxiliaires-eleves-mokhazenis-fa-2026-2027/' } },
@@ -254,11 +287,20 @@ export const CALENDAR = [
     fr: 'CRMEF, cadres spécialistes : listes des candidats convoqués à l’écrit publiées par académie sur men.gov.ma, avec l’horaire des épreuves', ar: 'المراكز الجهوية، أطر المختصين: نشر لوائح المدعوين لاجتياز الاختبار الكتابي حسب الأكاديميات على men.gov.ma، مع توقيت الاختبارات',
     source: { label: 'Barlamane — Le ministère publie les listes des candidats admis à l’écrit des concours des cadres spécialistes, session de décembre 2026 (2 décembre 2026)', url: 'https://barlamane.com/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%84%D9%88%D8%A7%D8%A6%D8%AD-%D8%A7%D9%84%D9%85%D9%82-2/' } },
   { id: 'crmef-specialistes-2026-ecrit', concours: 'enseignants-aref', type: 'ecrit', date: '2026-12-05', confidence: 'officiel', added: '2026-11-19',
-    fr: 'CRMEF, cadres spécialistes : épreuves écrites, 8 h 30 – 11 h 30 et 14 h 30 – 16 h 30 (horaire relayé ; résultats le 11 décembre, oral du 16 au 23 décembre)', ar: 'المراكز الجهوية، أطر المختصين: الاختبارات الكتابية، من 8:30 إلى 11:30 ومن 14:30 إلى 16:30 (حسب التوقيت المتداول؛ النتائج يوم 11 دجنبر، الشفوي من 16 إلى 23 دجنبر)',
+    fr: 'CRMEF, cadres spécialistes : épreuves écrites, 8 h 30 – 11 h 30 et 14 h 30 – 16 h 30 (horaire relayé ; résultats publiés à partir du 12 décembre, oral du 16 au 23 décembre)', ar: 'المراكز الجهوية، أطر المختصين: الاختبارات الكتابية، من 8:30 إلى 11:30 ومن 14:30 إلى 16:30 (حسب التوقيت المتداول؛ نُشرت النتائج ابتداءً من 12 دجنبر، والشفوي من 16 إلى 23 دجنبر)',
     source: { label: 'Ministère de l’Éducation nationale — annonce des concours d’accès au cycle de formation des cadres spécialistes, session de décembre 2026 (PDF)', url: 'https://www.men.gov.ma/sites/default/files/2026-11/%D8%A5%D8%B9%D9%84%D8%A7%D9%86_2.pdf' } },
+  { id: 'crmef-2026-ecrit-resultats', concours: 'enseignants-aref', type: 'resultats', date: '2026-12-10', confidence: 'annonce', added: '2026-12-14',
+    fr: 'Concours de l’enseignement (CRMEF) 2026 : résultats de l’écrit et listes des convoqués à l’oral publiés par académie (prévus le 9 décembre)', ar: 'مباريات التعليم 2026: نشر نتائج الكتابي ولوائح المدعوين للشفوي حسب الأكاديميات (كانت مقررة يوم 9 دجنبر)',
+    source: { label: 'Dreamjob — Concours de l’enseignement, session de novembre 2026 : résultats de l’écrit publiés le 10 décembre par académie (relais)', url: 'https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-ecrit-concours-taalim-novembre-2026/' } },
+  { id: 'crmef-specialistes-2026-ecrit-resultats', concours: 'enseignants-aref', type: 'resultats', date: '2026-12-12', confidence: 'annonce', added: '2026-12-14',
+    fr: 'CRMEF, cadres spécialistes : résultats de l’écrit et listes des convoqués à l’oral publiés par académie à partir du 12 décembre (prévus le 11)', ar: 'المراكز الجهوية، أطر المختصين: نشر نتائج الكتابي ولوائح المدعوين للشفوي حسب الأكاديميات ابتداءً من 12 دجنبر (كانت مقررة يوم 11)',
+    source: { label: 'Dreamjob — Concours des cadres spécialistes, décembre 2026 : résultats de l’écrit et convoqués à l’oral par académie à partir du 12 décembre (relais)', url: 'https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-ecrit-concours-mokhtassin-decembre-2026/' } },
   { id: 'crmef-2026-oral', concours: 'enseignants-aref', type: 'ecrit', start: '2026-12-14', date: '2026-12-23', confidence: 'annonce', added: '2026-11-08',
-    fr: 'Concours de l’enseignement (CRMEF) 2026 : entretiens oraux (résultats de l’écrit le 9 décembre ; épreuves pratiques d’EPS du 1er au 4 décembre)', ar: 'مباريات التعليم 2026: الاختبارات الشفوية (نتائج الكتابي يوم 9 دجنبر؛ الاختبارات التطبيقية للتربية البدنية والرياضية من 1 إلى 4 دجنبر)',
+    fr: 'Concours de l’enseignement (CRMEF) 2026 : entretiens oraux (résultats de l’écrit publiés le 10 décembre ; épreuves pratiques d’EPS du 1er au 4 décembre)', ar: 'مباريات التعليم 2026: الاختبارات الشفوية (نُشرت نتائج الكتابي يوم 10 دجنبر؛ الاختبارات التطبيقية للتربية البدنية والرياضية من 1 إلى 4 دجنبر)',
     source: { label: 'Le Matin — Concours de l’enseignement 2026 : 15 590 places, la limite d’âge portée à 40 ans (4 novembre 2026)', url: 'https://lematin.ma/enseignement/concours-de-lenseignement-15590-places-la-limite-dage-portee-a-40-ans/374010' } },
+  { id: 'crmef-specialistes-2026-oral', concours: 'enseignants-aref', type: 'ecrit', start: '2026-12-16', date: '2026-12-23', confidence: 'officiel', added: '2026-12-14',
+    fr: 'CRMEF, cadres spécialistes : oral (lieu et horaire fixés par chaque académie ; résultats définitifs à partir du 29 décembre)', ar: 'المراكز الجهوية، أطر المختصين: الاختبار الشفوي (تحدد كل أكاديمية المكان والتوقيت؛ النتائج النهائية ابتداءً من 29 دجنبر)',
+    source: { label: 'Ministère de l’Éducation nationale — annonce des concours d’accès au cycle de formation des cadres spécialistes, session de décembre 2026, calendrier en annexe (PDF)', url: 'https://www.men.gov.ma/sites/default/files/2026-11/%D8%A5%D8%B9%D9%84%D8%A7%D9%86_2.pdf' } },
   { id: 'crmef-2026-resultats', concours: 'enseignants-aref', type: 'resultats', date: '2026-12-29', confidence: 'annonce', added: '2026-11-08',
     fr: 'Concours de l’enseignement (CRMEF) 2026 : résultats définitifs à partir du 29 décembre (inscription en CRMEF du 31 décembre au 2 janvier, formation dès le 4 janvier 2027)', ar: 'مباريات التعليم 2026: النتائج النهائية ابتداءً من 29 دجنبر (التسجيل بالمراكز من 31 دجنبر إلى 2 يناير، وانطلاق التكوين يوم 4 يناير 2027)',
     source: { label: 'Le Matin — Concours de l’enseignement 2026 : 15 590 places, la limite d’âge portée à 40 ans (4 novembre 2026)', url: 'https://lematin.ma/enseignement/concours-de-lenseignement-15590-places-la-limite-dage-portee-a-40-ans/374010' } },
