@@ -32,7 +32,7 @@ export default {
       { id: 'epreuves', h: 'Sélection', blocks: [ { steps: ['**Présélection** des dossiers par une commission.', '**Épreuve écrite** : culture générale, actualité, langues et expression (format précisé dans l’avis).', '**Oral** devant jury : motivation, culture des médias, aisance en arabe et en français.'] } ] },
       { id: 'preparation', h: 'Préparation', blocks: [ { ul: ['Lisez chaque jour la presse marocaine et internationale en arabe et en français.', 'Entraînez-vous à résumer un article en 10 lignes et à argumenter à l’oral.', 'Révisez les institutions marocaines et les grands enjeux de l’actualité.'] }, { practice: true } ] },
     ],
-    faq: [ { q: 'Quelle moyenne pour l’ISIC ?', a: 'Une moyenne générale du bac d’au moins 14/20 et au moins 14/20 en arabe, en français et en troisième langue, selon l’avis 2026.' } ],
+    faq: [ { q: 'Quelle moyenne pour l’ISIC ?', a: 'Une moyenne générale du bac d’au moins 14/20 et au moins 14/20 en arabe, en français et en troisième langue, selon l’avis 2026.' }, {"q": "Quel âge pour l'ISIC ?", "a": "Entre 17 et 25 ans au 31 décembre."}, {"q": "Comment s'inscrire au concours de l'ISIC ?", "a": "Uniquement en ligne, sur la plateforme de préinscription de l'ISIC, jusqu'à la mi-juin en 2026."}, {"q": "Quelles sont les épreuves de l'ISIC ?", "a": "Une présélection sur dossier, puis une épreuve écrite (culture générale, actualité, langues) et un oral devant un jury."} ],
   },
   ar: {
     short: 'المعهد العالي للإعلام والاتصال',
@@ -47,6 +47,6 @@ export default {
       { id: 'epreuves', h: 'الانتقاء', blocks: [ { steps: ['**انتقاء أولي** للملفات من طرف لجنة.', '**اختبار كتابي**: الثقافة العامة، المستجدات، اللغات والتعبير (الشكل محدد في الإعلان).', '**اختبار شفوي** أمام لجنة: الحافز، الثقافة الإعلامية، الطلاقة في العربية والفرنسية.'] } ] },
       { id: 'preparation', h: 'التحضير', blocks: [ { ul: ['اقرأ يوميًا الصحافة المغربية والدولية بالعربية والفرنسية.', 'تمرّن على تلخيص مقال في 10 أسطر وعلى الحجاج الشفوي.', 'راجع المؤسسات المغربية والقضايا الكبرى للمستجدات.'] }, { practice: true } ] },
     ],
-    faq: [ { q: 'ما هو المعدل المطلوب لولوج ISIC؟', a: 'معدل عام في البكالوريا لا يقل عن 14/20 و14/20 على الأقل في العربية والفرنسية واللغة الثالثة، حسب إعلان 2026.' } ],
+    faq: [ { q: 'ما هو المعدل المطلوب لولوج ISIC؟', a: 'معدل عام في البكالوريا لا يقل عن 14/20 و14/20 على الأقل في العربية والفرنسية واللغة الثالثة، حسب إعلان 2026.' }, {"q": "ما هو السن المطلوب لولوج المعهد العالي للإعلام والاتصال؟", "a": "بين 17 و25 سنة في 31 دجنبر."}, {"q": "كيف يتم التسجيل في المباراة؟", "a": "عبر الإنترنت فقط، على منصة التسجيل القبلي للمعهد، إلى غاية منتصف يونيو في 2026."}, {"q": "ما هي اختبارات المباراة؟", "a": "انتقاء أولي بالملف، ثم اختبار كتابي (الثقافة العامة، الأحداث الجارية، اللغات) واختبار شفوي أمام لجنة."} ],
   },
 };

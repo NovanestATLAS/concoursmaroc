@@ -23,8 +23,9 @@ export default {
     sections: [
       { id: 'pourquoi', h: 'Une vraie stratégie, pas un plan B', blocks: [ { ul: ['Les meilleurs étudiants de licence accèdent ensuite à des **cycles d’ingénieur**, des **écoles de commerce** (admissions parallèles) ou aux concours de la fonction publique.', 'Les licences d’excellence et les parcours en anglais se développent dans plusieurs universités.', 'Combinez faculté et préparation de concours (police, gendarmerie, enseignement…).'] } ] },
       { id: 'inscription', h: 'Inscription', blocks: [ { steps: ['Préinscription en ligne sur la plateforme de l’université de votre région (généralement en juillet).', 'Dépôt du dossier : bac, relevés, CNIE, photos.', 'Demande de bourse sur **Minhaty** (campagne 2026-2027 close le 18 octobre 2026 ; la suivante ouvre en général en juillet).'] }, { p: "Voir aussi notre guide [bourse Minhaty et logement](@/guides/bourse-minhaty-logement/)." } ] },
+      {"id": "conseils", "h": "Bien choisir sa faculté", "blocks": [{"ul": ["**Partez de votre projet** : droit et économie à la FSJES, lettres et sciences humaines à la FLSH, sciences à la FS. La série de votre bac fixe les filières possibles.", "**Renseignez-vous sur les licences d'excellence** et les parcours en anglais de votre université : ils se développent et améliorent un dossier.", "**Pensez aux concours dès la 1re année** : une licence ouvre la [fonction publique](@/concours/fonction-publique/), la [douane](@/concours/douane/) ou l'[enseignement](@/concours/enseignants-aref/).", "**Demandez la bourse Minhaty** dès l'ouverture de la campagne, généralement en juillet."]}]},
     ],
-    faq: [],
+    faq: [ {"q": "Faut-il passer un concours pour s'inscrire à la faculté ?", "a": "Non. Les facultés à accès ouvert acceptent tous les bacheliers des séries correspondantes, sans concours."}, {"q": "Quand s'inscrire à l'université après le bac ?", "a": "La préinscription en ligne a lieu en général en juillet, sur la plateforme de l'université de votre région."}, {"q": "Peut-on entrer en école d'ingénieurs après une licence ?", "a": "Oui : les meilleurs étudiants accèdent à des cycles d'ingénieur ou à des écoles de commerce par admission parallèle."} ],
   },
   ar: {
     short: 'الجامعة (الولوج المفتوح)',
@@ -37,7 +38,8 @@ export default {
     sections: [
       { id: 'pourquoi', h: 'استراتيجية حقيقية، لا خطة بديلة', blocks: [ { ul: ['يلج أفضل طلبة الإجازة بعد ذلك **أسلاك المهندسين** أو **مدارس التجارة** (القبول الموازي) أو مباريات الوظيفة العمومية.', 'تتطور إجازات التميز والمسارات باللغة الإنجليزية في عدة جامعات.', 'اجمع بين الدراسة في الكلية والتحضير للمباريات (الشرطة، الدرك، التعليم…).'] } ] },
       { id: 'inscription', h: 'التسجيل', blocks: [ { steps: ['التسجيل القبلي عبر الإنترنت على منصة جامعة جهتك (عادة في يوليوز).', 'إيداع الملف: البكالوريا، كشوف النقط، البطاقة الوطنية للتعريف الإلكترونية، الصور.', 'طلب المنحة على **منحتي** (أُغلقت حملة 2026-2027 يوم 18 أكتوبر 2026، وتُفتح الحملة المقبلة عادة في يوليوز).'] }, { p: 'اطلع أيضًا على دليلنا حول [منحة منحتي والسكن](@/guides/bourse-minhaty-logement/).' } ] },
+      {"id": "conseils", "h": "كيف تختار كليتك", "blocks": [{"ul": ["**انطلق من مشروعك**: الحقوق والاقتصاد في FSJES، الآداب والعلوم الإنسانية في FLSH، العلوم في FS. وشعبة بكالوريتك تحدد المسالك الممكنة.", "**استفسر عن إجازات التميز** والمسارات باللغة الإنجليزية في جامعتك: فهي تتطور وتقوي ملفك.", "**فكّر في المباريات منذ السنة الأولى**: الإجازة تفتح لك [الوظيفة العمومية](@/concours/fonction-publique/) و[الجمارك](@/concours/douane/) و[التعليم](@/concours/enseignants-aref/).", "**اطلب منحة منحتي** بمجرد فتح الحملة، عادة في يوليوز."]}]},
     ],
-    faq: [],
+    faq: [ {"q": "هل يجب اجتياز مباراة للتسجيل في الكلية؟", "a": "لا. المؤسسات ذات الولوج المفتوح تقبل جميع حاملي البكالوريا من الشعب المناسبة، بدون مباراة."}, {"q": "متى يتم التسجيل في الجامعة بعد البكالوريا؟", "a": "يتم التسجيل القبلي عبر الإنترنت عادة في يوليوز، على منصة جامعة جهتك."}, {"q": "هل يمكن ولوج مدرسة للمهندسين بعد الإجازة؟", "a": "نعم: يلج أفضل الطلبة أسلاك المهندسين أو مدارس التجارة عبر القبول الموازي."} ],
   },
 };

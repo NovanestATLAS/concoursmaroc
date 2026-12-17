@@ -27,8 +27,9 @@ export default {
     sections: [
       { id: 'conditions', h: 'Conditions et calendrier', blocks: [ { ul: ['Bac obtenu au cours des trois dernières sessions (2024, 2025 ou 2026 pour le concours 2026).', 'Inscription en ligne avant début juillet ; délai prolongé pour les bacheliers de la session de rattrapage.', 'Épreuve écrite à la mi-juillet, puis entretien selon les filières.'] }, { callout: 'info', text: "Les langues (français, anglais, et idéalement une troisième langue) et la culture générale touristique du Maroc sont des atouts majeurs." } ] },
       { id: 'preparation', h: 'Préparation', blocks: [ { ul: ['Connaître les grandes destinations, le patrimoine UNESCO et les chiffres clés du tourisme marocain.', 'Réviser l’anglais courant et professionnel.', 'Préparer un discours de motivation pour l’entretien.'] }, { practice: true } ] },
+      {"id": "calendrier", "h": "Calendrier conseillé", "blocks": [{"steps": ["**Pendant l'année du bac** : lisez sur le tourisme au Maroc et travaillez l'anglais à l'oral ; c'est ce qui demande le plus de temps.", "**Dès la publication des résultats du bac** : inscrivez-vous en ligne (avant le **3 juillet** en 2026, le **13 juillet** pour la session de rattrapage).", "**Les deux semaines avant l'écrit** : faites un examen blanc chronométré et revoyez vos erreurs.", "**Après l'écrit** : préparez l'entretien de motivation (votre projet, la filière visée, vos langues)."]}]},
     ],
-    faq: [],
+    faq: [ {"q": "Qui peut passer le concours de l'ISIT ?", "a": "Les bacheliers des trois dernières sessions : 2024, 2025 ou 2026 pour le concours 2026, selon les informations relayées."}, {"q": "Quand a lieu l'écrit de l'ISIT ?", "a": "À la mi-juillet : le 19 juillet en 2026. Les inscriptions fermaient le 3 juillet (13 juillet pour la session de rattrapage)."} ],
   },
   ar: {
     short: 'ISIT (السياحة)',
@@ -41,7 +42,8 @@ export default {
     sections: [
       { id: 'conditions', h: 'الشروط والأجندة', blocks: [ { ul: ['بكالوريا محصل عليها خلال الدورات الثلاث الأخيرة (2024 أو 2025 أو 2026 بالنسبة لمباراة 2026).', 'التسجيل الإلكتروني قبل بداية يوليوز؛ مع أجل ممدد لحاملي بكالوريا الدورة الاستدراكية.', 'اختبار كتابي في منتصف يوليوز، ثم مقابلة حسب الشعب.'] }, { callout: 'info', text: 'تُعد اللغات (الفرنسية، الإنجليزية، ومن الأفضل لغة ثالثة) والثقافة العامة السياحية حول المغرب نقاط قوة أساسية.' } ] },
       { id: 'preparation', h: 'التحضير', blocks: [ { ul: ['معرفة الوجهات الكبرى، وتراث اليونسكو والأرقام الأساسية للسياحة المغربية.', 'مراجعة الإنجليزية المتداولة والمهنية.', 'تحضير خطاب تحفيزي للمقابلة.'] }, { practice: true } ] },
+      {"id": "calendrier", "h": "جدول زمني مقترح", "blocks": [{"steps": ["**خلال سنة البكالوريا**: اقرأ عن السياحة بالمغرب واشتغل على الإنجليزية الشفوية؛ فهذا ما يتطلب أكبر وقت.", "**بمجرد إعلان نتائج البكالوريا**: سجّل عبر الإنترنت (قبل **3 يوليوز** في 2026، و**13 يوليوز** لناجحي الدورة الاستدراكية).", "**في الأسبوعين السابقين للكتابي**: اجتز امتحانًا تجريبيًا محددًا في الزمن وراجع أخطاءك.", "**بعد الكتابي**: حضّر مقابلة التحفيز (مشروعك، الشعبة المستهدفة، لغاتك)."]}]},
     ],
-    faq: [],
+    faq: [ {"q": "من يمكنه اجتياز مباراة المعهد العالي الدولي للسياحة؟", "a": "حاملو البكالوريا من الدورات الثلاث الأخيرة: 2024 أو 2025 أو 2026 بالنسبة لمباراة 2026، حسب المعطيات المتداولة."}, {"q": "متى يُجرى الاختبار الكتابي؟", "a": "في منتصف يوليوز: يوم 19 يوليوز في 2026. وأُغلق التسجيل يوم 3 يوليوز (13 يوليوز للدورة الاستدراكية)."} ],
   },
 };

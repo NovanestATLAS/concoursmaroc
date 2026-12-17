@@ -23,8 +23,9 @@ export default {
     sections: [
       { id: 'conditions', h: 'Conditions', blocks: [ { ul: ['Marocain(e), célibataire, sans condamnation, physiquement apte.', '**18 à 22 ans au 31 décembre** de l’année du concours.', 'Bac **de l’année** en sciences mathématiques, sciences physiques ou SVT.'] } ] },
       { id: 'selection', h: 'Sélection', blocks: [ { p: "Le classement se fait sur la **moyenne obtenue au baccalauréat (session normale)**, complété par les visites médicales et les tests prévus par l'avis. Un concours distinct d'**intégration** existe pour les étudiants déjà en 4e ou 5e année de médecine, pharmacie ou médecine dentaire." }, { practice: true } ] },
+      {"id": "conseils", "h": "Bien préparer sa candidature", "blocks": [{"p": "Pour les bacheliers, le classement repose sur la **moyenne du bac de la session normale** : la préparation commence donc en terminale, bien avant l'ouverture des candidatures."}, {"ul": ["Suivez le portail **recrutement.far.ma** dès le printemps : en 2026, les candidatures fermaient le **29 mai**, avant les résultats du bac.", "Préparez à l'avance les pièces d'état civil et les relevés de notes : l'[ARM](@/concours/arm/), l'[École Royale Navale](@/concours/ern/) et l'[École Royale de l'Air](@/concours/era/) passent par le même portail.", "Faites un bilan de santé (vue, dentition, dos) avant de candidater : les visites médicales font partie de la sélection.", "Gardez un second choix dans la santé, comme les [facultés de médecine](@/concours/medecine/) ou les [ISPITS](@/concours/ispits/)."]}]},
     ],
-    faq: [],
+    faq: [ {"q": "Quel bac faut-il pour l'ERSSM ?", "a": "Un bac de l'année en sciences mathématiques, sciences physiques ou SVT, selon l'avis 2026."}, {"q": "Quel âge pour entrer à l'ERSSM ?", "a": "De 18 à 22 ans au 31 décembre de l'année du concours."}, {"q": "Combien de temps dure la formation à l'ERSSM ?", "a": "Six ans, pour devenir officier médecin, médecin dentiste ou pharmacien des Forces Armées Royales."} ],
   },
   ar: {
     short: 'الصحة العسكرية',
@@ -37,7 +38,8 @@ export default {
     sections: [
       { id: 'conditions', h: 'الشروط', blocks: [ { ul: ['مغربي(ة)، أعزب/عزباء، بدون سوابق عدلية، لائق(ة) بدنيًا.', '**من 18 إلى 22 سنة في 31 دجنبر** من سنة المباراة.', 'بكالوريا **السنة الجارية** في العلوم الرياضية أو العلوم الفيزيائية أو علوم الحياة والأرض.'] } ] },
       { id: 'selection', h: 'الانتقاء', blocks: [ { p: 'يتم الترتيب حسب **المعدل المحصل عليه في البكالوريا (الدورة العادية)**، إضافة إلى الفحوص الطبية والاختبارات المنصوص عليها في الإعلان. وتوجد مباراة مستقلة لـ**الإدماج** خاصة بالطلبة المسجلين في السنة الرابعة أو الخامسة من الطب أو الصيدلة أو طب الأسنان.' }, { practice: true } ] },
+      {"id": "conseils", "h": "كيف تحضّر ترشيحك", "blocks": [{"p": "بالنسبة لحاملي البكالوريا، يعتمد الترتيب على **معدل البكالوريا في الدورة العادية**: لذلك يبدأ التحضير في السنة الختامية، قبل فتح باب الترشيح بوقت طويل."}, {"ul": ["تابع بوابة **recrutement.far.ma** منذ الربيع: في 2026 أُغلق باب الترشيح يوم **29 ماي**، قبل نتائج البكالوريا.", "حضّر وثائق الحالة المدنية وكشوف النقط مسبقًا: [الأكاديمية العسكرية](@/concours/arm/) و[المدرسة الملكية البحرية](@/concours/ern/) و[المدرسة الملكية الجوية](@/concours/era/) تعتمد البوابة نفسها.", "قم بفحص صحي (البصر، الأسنان، الظهر) قبل الترشيح: الفحوص الطبية جزء من الانتقاء.", "احتفظ باختيار ثانٍ في مجال الصحة، مثل [كليات الطب](@/concours/medecine/) أو [ISPITS](@/concours/ispits/)."]}]},
     ],
-    faq: [],
+    faq: [ {"q": "ما هي البكالوريا المطلوبة لولوج المدرسة الملكية لمصلحة الصحة العسكرية؟", "a": "بكالوريا السنة الجارية في العلوم الرياضية أو العلوم الفيزيائية أو علوم الحياة والأرض، حسب إعلان 2026."}, {"q": "ما هو السن المطلوب؟", "a": "من 18 إلى 22 سنة في 31 دجنبر من سنة المباراة."}, {"q": "كم تدوم مدة التكوين؟", "a": "ست سنوات، لتصبح ضابطًا طبيبًا أو طبيب أسنان أو صيدليًا بالقوات المسلحة الملكية."} ],
   },
 };

@@ -35,7 +35,7 @@ export default {
       { id: 'calendrier', h: 'Calendrier', blocks: [ { p: "Les candidatures se font sur **recrutement.far.ma**, plus tôt que les autres écoles militaires : jusqu'au **3 avril** en 2026. Préparez votre dossier dès le mois de février de l'année du bac." } ] },
       { id: 'preparation', h: 'Préparation', blocks: [ { ul: ['Maths et physique du bac : mécanique, énergie, fonctions.', 'Anglais : langue de l’aéronautique.', 'Tests spatiaux : rotations mentales, orientation, lecture rapide d’instruments.'] }, { practice: true } ] },
     ],
-    faq: [ { q: "Quel âge pour l'École Royale de l'Air ?", a: 'Entre 18 et 20 ans au 31 décembre de l’année du concours, selon l’avis 2026.' } ],
+    faq: [ { q: "Quel âge pour l'École Royale de l'Air ?", a: 'Entre 18 et 20 ans au 31 décembre de l’année du concours, selon l’avis 2026.' }, {"q": "Quel bac pour l'École Royale de l'Air ?", "a": "Un bac sciences mathématiques ou sciences physiques, avec au moins la mention « Assez bien »."}, {"q": "Quand candidater à l'École Royale de l'Air ?", "a": "Plus tôt que pour les autres écoles militaires : jusqu'au 3 avril en 2026, sur recrutement.far.ma."}, {"q": "Faut-il une bonne vue pour devenir pilote ?", "a": "Oui. Les examens médicaux sont éliminatoires et les critères visuels sont stricts pour le pilotage."} ],
   },
   ar: {
     short: 'المدرسة الملكية الجوية',
@@ -51,6 +51,6 @@ export default {
       { id: 'calendrier', h: 'الأجندة', blocks: [ { p: 'يتم الترشيح على **recrutement.far.ma**، في وقت أبكر من المدارس العسكرية الأخرى: إلى غاية **3 أبريل** في 2026. حضّر ملفك ابتداءً من شهر فبراير من سنة البكالوريا.' } ] },
       { id: 'preparation', h: 'التحضير', blocks: [ { ul: ['رياضيات وفيزياء البكالوريا: الميكانيك، الطاقة، الدوال.', 'الإنجليزية: لغة الطيران.', 'الاختبارات المكانية: الدوران الذهني، التوجه، القراءة السريعة للأجهزة.'] }, { practice: true } ] },
     ],
-    faq: [ { q: 'ما هو السن المطلوب للمدرسة الملكية الجوية؟', a: 'بين 18 و20 سنة في 31 دجنبر من سنة المباراة، حسب إعلان 2026.' } ],
+    faq: [ { q: 'ما هو السن المطلوب للمدرسة الملكية الجوية؟', a: 'بين 18 و20 سنة في 31 دجنبر من سنة المباراة، حسب إعلان 2026.' }, {"q": "ما هي البكالوريا المطلوبة لولوج المدرسة الملكية الجوية؟", "a": "بكالوريا العلوم الرياضية أو العلوم الفيزيائية، بميزة «مستحسن» على الأقل."}, {"q": "متى يتم الترشيح؟", "a": "قبل باقي المدارس العسكرية: إلى غاية 3 أبريل في 2026، على recrutement.far.ma."}, {"q": "هل يشترط بصر جيد لتصبح طيارًا؟", "a": "نعم. الفحوص الطبية إقصائية ومعايير البصر صارمة بالنسبة للطيران."} ],
   },
 };

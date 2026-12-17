@@ -26,7 +26,7 @@ export default {
       { id: 'pedagogie', h: 'La pédagogie', blocks: [ { p: "Pas de cours ni d'enseignants : l'apprentissage se fait **par projets** et **entre pairs** (peer-learning), en accès libre 24 h/24. Le cursus dure environ 3 à 5 ans selon le rythme, avec des stages en entreprise." } ] },
       { id: 'preparation', h: 'Se préparer au test', blocks: [ { ul: ['Entraînez la logique (suites, motifs, déduction) et la mémoire de travail.', 'Apprenez les bases d’un langage (C ou Python) avant la piscine : boucles, conditions, tableaux.', 'La piscine teste surtout la persévérance et l’entraide : préparez-vous à un rythme intense.'] }, { practice: true } ] },
     ],
-    faq: [ { q: 'Faut-il le bac pour entrer à 1337 ?', a: "Non. 1337 n'exige aucun diplôme ; il faut avoir entre 18 et 30 ans au 1er novembre de l'année d'admission et réussir les tests puis la piscine." } ],
+    faq: [ { q: 'Faut-il le bac pour entrer à 1337 ?', a: "Non. 1337 n'exige aucun diplôme ; il faut avoir entre 18 et 30 ans au 1er novembre de l'année d'admission et réussir les tests puis la piscine." }, {"q": "L'école 1337 est-elle payante ?", "a": "Non, la formation à 1337 est gratuite."}, {"q": "Combien de temps dure la piscine de 1337 ?", "a": "Quatre semaines intensives de programmation en C sur le campus, avec des examens chaque semaine."}, {"q": "Où se trouvent les campus de 1337 ?", "a": "À Khouribga, Benguerir et Tétouan (1337 Med)."} ],
   },
   ar: {
     short: 'مدرسة 1337',
@@ -41,6 +41,6 @@ export default {
       { id: 'pedagogie', h: 'البيداغوجيا', blocks: [ { p: 'لا دروس ولا أساتذة: يتم التعلم **عبر المشاريع** و**بين الأقران** (peer-learning)، مع ولوج حر 24 ساعة على 24. ويدوم المسار حوالي 3 إلى 5 سنوات حسب الإيقاع، مع تداريب في المقاولات.' } ] },
       { id: 'preparation', h: 'التحضير للاختبار', blocks: [ { ul: ['درّب المنطق (المتتاليات، الأنماط، الاستنتاج) والذاكرة العاملة.', 'تعلّم أساسيات لغة برمجة (C أو Python) قبل البيسين: الحلقات، الشروط، الجداول.', 'يختبر البيسين أساسًا المثابرة والتعاون: استعد لإيقاع مكثف.'] }, { practice: true } ] },
     ],
-    faq: [ { q: 'هل البكالوريا ضرورية لولوج 1337؟', a: 'لا. لا تشترط 1337 أي شهادة؛ يجب أن يتراوح السن بين 18 و30 سنة في فاتح نونبر من سنة القبول، مع النجاح في الاختبارات ثم في البيسين.' } ],
+    faq: [ { q: 'هل البكالوريا ضرورية لولوج 1337؟', a: 'لا. لا تشترط 1337 أي شهادة؛ يجب أن يتراوح السن بين 18 و30 سنة في فاتح نونبر من سنة القبول، مع النجاح في الاختبارات ثم في البيسين.' }, {"q": "هل الدراسة في مدرسة 1337 مؤدى عنها؟", "a": "لا، التكوين في 1337 مجاني."}, {"q": "كم تدوم «البيسين» في 1337؟", "a": "أربعة أسابيع مكثفة من البرمجة بلغة C داخل الحرم، مع امتحانات كل أسبوع."}, {"q": "أين توجد فروع 1337؟", "a": "في خريبكة وبنجرير وتطوان (1337 Med)."} ],
   },
 };

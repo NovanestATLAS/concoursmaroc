@@ -27,8 +27,9 @@ export default {
     sections: [
       { id: 'profils', h: 'Profils recrutés', blocks: [ { ul: ['**Inspecteurs** : licence en économie, gestion, droit, commerce international, etc.', '**Ingénieurs d’État** : informatique, statistique, génie industriel…', '**Gardiens des douanes** (2e grade) : accessibles avec le **bac** ; en 2026, **900 postes**, candidatures jusqu’au 13 mars et écrit le **29 mars 2026** (selon les informations relayées).', 'Ponctuellement, d’autres cadres selon les besoins (avis sur emploi-public.ma).'] } ] },
       { id: 'epreuves', h: 'Épreuves', blocks: [ { p: "Les épreuves combinent un **écrit** (culture générale, économie, droit, langues, sujet de spécialité selon le profil) et un **oral**. Les programmes sont détaillés dans chaque avis." }, { practice: true } ] },
+      {"id": "conseils", "h": "Après le bac : quel chemin vers la douane ?", "blocks": [{"steps": ["**Avec le bac** : le concours des **gardiens des douanes** (2e grade) est la seule porte directe ; surveillez emploi-public.ma au début de l'année.", "**Pour devenir inspecteur** : préparez une **licence** en économie, gestion, droit ou commerce international (à la [faculté](@/concours/universite/), à l'[ENCG](@/concours/encg-tafem/) ou à l'[ISCAE](@/concours/iscae/)).", "**Pour devenir ingénieur d'État** : un diplôme d'ingénieur en informatique, statistique ou génie industriel."]}, {"p": "Pendant vos études, révisez ce qui revient à l'écrit : économie et commerce international, institutions marocaines et culture générale, français et anglais. Chaque avis détaille le programme : lisez-le avant de réviser."}]},
     ],
-    faq: [],
+    faq: [ {"q": "Peut-on entrer à la douane avec le bac ?", "a": "Oui, comme gardien des douanes (2e grade). En 2026, 900 postes ont été ouverts avec un écrit le 29 mars, selon les informations relayées. Les postes d'inspecteur demandent une licence."}, {"q": "Quelle licence pour devenir inspecteur des douanes ?", "a": "Une licence en économie, gestion, droit ou commerce international, entre autres : l'avis de chaque session donne la liste des diplômes acceptés."} ],
   },
   ar: {
     short: 'الجمارك',
@@ -41,7 +42,8 @@ export default {
     sections: [
       { id: 'profils', h: 'الفئات التي يتم توظيفها', blocks: [ { ul: ['**المفتشون**: إجازة في الاقتصاد أو التسيير أو القانون أو التجارة الدولية، إلخ.', '**مهندسو الدولة**: المعلوميات، الإحصاء، الهندسة الصناعية…', '**حراس الجمارك** (الدرجة الثانية): متاحة بـ**البكالوريا**؛ في 2026 فُتح **900 منصب**، مع الترشيح إلى غاية 13 مارس واختبار كتابي يوم **29 مارس 2026** (حسب المعطيات المتداولة).', 'بصفة ظرفية، أطر أخرى حسب الحاجيات (الإعلانات على emploi-public.ma).'] } ] },
       { id: 'epreuves', h: 'الاختبارات', blocks: [ { p: 'تجمع الاختبارات بين **اختبار كتابي** (الثقافة العامة، الاقتصاد، القانون، اللغات، موضوع في التخصص حسب الفئة) و**اختبار شفوي**. وتُفصَّل المقررات في كل إعلان.' }, { practice: true } ] },
+      {"id": "conseils", "h": "بعد البكالوريا: ما الطريق نحو الجمارك؟", "blocks": [{"steps": ["**بالبكالوريا**: مباراة **حراس الجمارك** (الدرجة الثانية) هي الباب المباشر الوحيد؛ تابع emploi-public.ma في بداية السنة.", "**لتصبح مفتشًا**: حضّر **إجازة** في الاقتصاد أو التسيير أو القانون أو التجارة الدولية (في [الكلية](@/concours/universite/) أو [ENCG](@/concours/encg-tafem/) أو [ISCAE](@/concours/iscae/)).", "**لتصبح مهندس دولة**: دبلوم مهندس في المعلوميات أو الإحصاء أو الهندسة الصناعية."]}, {"p": "خلال دراستك، راجع ما يتكرر في الاختبار الكتابي: الاقتصاد والتجارة الدولية، المؤسسات المغربية والثقافة العامة، الفرنسية والإنجليزية. ويفصّل كل إعلان المقرر: اقرأه قبل المراجعة."}]},
     ],
-    faq: [],
+    faq: [ {"q": "هل يمكن ولوج الجمارك بالبكالوريا؟", "a": "نعم، كحارس جمارك (الدرجة الثانية). في 2026 فُتح 900 منصب مع اختبار كتابي يوم 29 مارس، حسب المعطيات المتداولة. أما مناصب المفتشين فتتطلب الإجازة."}, {"q": "ما هي الإجازة المناسبة لتصبح مفتشًا للجمارك؟", "a": "إجازة في الاقتصاد أو التسيير أو القانون أو التجارة الدولية، من بين أخرى: يحدد إعلان كل دورة لائحة الشهادات المقبولة."} ],
   },
 };

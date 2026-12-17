@@ -28,7 +28,7 @@ export default {
       { id: 'ismac', h: 'ISMAC — audiovisuel et cinéma', blocks: [ { ul: ['Candidats âgés de **17 à 25 ans** à la date du concours.', 'Écrit puis oral ; en 2026, sujet général : **dissertation de 2 heures sur les industries culturelles et créatives**.', 'Inscription en ligne jusqu’à mi-juillet (18 juillet en 2026).'] } ] },
       { id: 'preparation', h: 'Préparation', blocks: [ { ul: ['Constituez une culture cinématographique et théâtrale : œuvres marocaines et internationales, réalisateurs, festivals (FIFM Marrakech, Festival national du film de Tanger).', 'Entraînez-vous à la dissertation argumentée en temps limité.', 'Préparez l’oral : présenter son projet, analyser une image ou une scène.'] }, { practice: true } ] },
     ],
-    faq: [ { q: 'Quel bac pour une école de cinéma au Maroc ?', a: "L'ISMAC et l'ISADAC acceptent les bacheliers de toutes séries ; la sélection repose sur les épreuves écrites et orales et sur les conditions d'âge." } ],
+    faq: [ { q: 'Quel bac pour une école de cinéma au Maroc ?', a: "L'ISMAC et l'ISADAC acceptent les bacheliers de toutes séries ; la sélection repose sur les épreuves écrites et orales et sur les conditions d'âge." }, {"q": "Quel âge pour l'ISMAC et l'ISADAC ?", "a": "De 17 à 23 ans pour l'ISADAC (au 18 juillet en 2026) et de 17 à 25 ans pour l'ISMAC, à la date du concours."}, {"q": "Quand ont lieu les concours de l'ISMAC et de l'ISADAC ?", "a": "En juillet : du 18 au 26 juillet pour l'ISADAC en 2026, avec des inscriptions en ligne jusqu'à la mi-juillet."} ],
   },
   ar: {
     short: 'ISMAC وISADAC (السينما والمسرح)',
@@ -43,6 +43,6 @@ export default {
       { id: 'ismac', h: 'ISMAC — السمعي البصري والسينما', blocks: [ { ul: ['مترشحون تتراوح أعمارهم بين **17 و25 سنة** في تاريخ المباراة.', 'اختبار كتابي ثم شفوي؛ في 2026 كان الموضوع العام: **إنشاء لمدة ساعتين حول الصناعات الثقافية والإبداعية**.', 'التسجيل عبر الإنترنت إلى غاية منتصف يوليوز (18 يوليوز في 2026).'] } ] },
       { id: 'preparation', h: 'التحضير', blocks: [ { ul: ['كوّن ثقافة سينمائية ومسرحية: أعمال مغربية ودولية، مخرجون، مهرجانات (المهرجان الدولي للفيلم بمراكش FIFM، المهرجان الوطني للفيلم بطنجة).', 'تمرّن على الإنشاء الحجاجي في وقت محدد.', 'حضّر الاختبار الشفوي: تقديم مشروعك، تحليل صورة أو مشهد.'] }, { practice: true } ] },
     ],
-    faq: [ { q: 'ما هي البكالوريا المطلوبة لولوج مدرسة للسينما بالمغرب؟', a: 'يقبل ISMAC وISADAC حاملي البكالوريا من جميع الشعب؛ ويعتمد الانتقاء على الاختبارات الكتابية والشفوية وعلى شروط السن.' } ],
+    faq: [ { q: 'ما هي البكالوريا المطلوبة لولوج مدرسة للسينما بالمغرب؟', a: 'يقبل ISMAC وISADAC حاملي البكالوريا من جميع الشعب؛ ويعتمد الانتقاء على الاختبارات الكتابية والشفوية وعلى شروط السن.' }, {"q": "ما هو السن المطلوب لولوج ISMAC وISADAC؟", "a": "من 17 إلى 23 سنة بالنسبة لـISADAC (في 18 يوليوز في 2026)، ومن 17 إلى 25 سنة بالنسبة لـISMAC في تاريخ المباراة."}, {"q": "متى تُجرى المباراتان؟", "a": "في يوليوز: من 18 إلى 26 يوليوز بالنسبة لـISADAC في 2026، مع التسجيل عبر الإنترنت إلى غاية منتصف يوليوز."} ],
   },
 };

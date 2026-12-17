@@ -1,8 +1,8 @@
 {
  "format": 1,
  "shell": 1,
- "version": "2026-12-14-afa3b191",
- "updated": "2026-12-14",
+ "version": "2026-12-17-3a7f75e1",
+ "updated": "2026-12-17",
  "needs": [
   "js/annuaire.js",
   "js/contact.js",
@@ -17,9 +17,9 @@
  ],
  "packs": {
   "core": {
-   "file": "packs/core.fde95facd95d.json",
-   "sha256": "fde95facd95d81aab6c9cb61b39620c48ff5f53c1b995f6a8b5ba23bea4d48d0",
-   "bytes": 810760,
+   "file": "packs/core.978734060bf5.json",
+   "sha256": "978734060bf54ad78d80575b18ddb202b63c9db269163da3532ed8ebe5336b5f",
+   "bytes": 816580,
    "files": 8,
    "prefixes": [
     "data/",
@@ -36,18 +36,18 @@
    ]
   },
   "pages-fr": {
-   "file": "packs/pages-fr.c82adb737054.json",
-   "sha256": "c82adb737054c79e304a2f69dddc4091f550b55693560b06679b9bfe6958768f",
-   "bytes": 2362695,
+   "file": "packs/pages-fr.289ec3b9e888.json",
+   "sha256": "289ec3b9e8889039c0a67db83c3fb8346f39df48d6c8931051745e225e70a201",
+   "bytes": 2377730,
    "files": 78,
    "prefixes": [
     "pages/"
    ]
   },
   "pages-ar": {
-   "file": "packs/pages-ar.fb2339b9afe3.json",
-   "sha256": "fb2339b9afe3188d3aed4b05282eae5e74f586b49f87c61f925b3b3ba421b1ec",
-   "bytes": 1377922,
+   "file": "packs/pages-ar.3671a98fdcee.json",
+   "sha256": "3671a98fdcee4151212d2c3debc2671b449501a56d7e39b7868ae9f030acd09b",
+   "bytes": 1396142,
    "files": 67,
    "prefixes": [
     "pages/ar/"
