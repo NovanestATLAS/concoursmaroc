@@ -4,7 +4,36 @@
  *   - 2027 entries are estimates based on the usual period (month only,
  *     confidence: 'estimation') and must be confirmed by the official notice.
  * The calendar page computes "upcoming / past" in the browser, so the page
- * stays correct without rebuilding. Last checked against sources: 2026-12-14
+ * stays correct without rebuilding. Last checked against sources: 2026-12-21
+ * (new: DGAPR, the sports test after the 6 December exam was set from
+ * 15 to 17 December in Salé (women, 1 231 called) and from 16 to 18 December
+ * in Ifrane (men, 1 362 called), 8:30 or 10:00, according to the official
+ * lists of 11 December as relayed by Dreamjob and Tawjih.pro (the PDFs on
+ * dgapr.gov.ma are still unreadable from the sandbox); no oral list or
+ * result yet (newest Alwadifa-Maroc DGAPR item still 11 December), the page
+ * now points to the oral and recalls that in 2026 the oral lists came 15 to
+ * 25 days after the sports lists; nothing new for the 28 doctors; no 2027
+ * avis for men with the bac; new entry dgapr-2026-dec-sport. Douane, lists
+ * of candidates called to the sports test (1 500 m) and oral after the
+ * 20 September written exam, published on emploi-public.ma and relayed on
+ * 18 December (Alwadifa-Maroc reproductions 24014 and 24011, Dreamjob):
+ * 250 inspecteurs from 21 December 2026 to 8 January 2027, 100 ingénieurs
+ * d'État from 12 to 15 January 2027, both tests the same day at 7:00 at the
+ * Institut de formation douanière (Mohammedia - Benslimane road), date sent
+ * by e-mail; new entries douane-2026-ecrit-resultats,
+ * douane-2026-oral-inspecteurs and douane-2026-oral-ingenieurs. Outdated
+ * text fixed: CRMEF teachers and cadres spécialistes, the oral (14-23 and
+ * 16-23 December) is now worded as "scheduled" so the page stays true after
+ * 23 December; final results still expected from 29 December (no new date
+ * relayed). Unchanged: Protection civile élèves officiers, no written-exam
+ * date after the 7-10 December sports tests (the only new DGPC item, final
+ * results of 12 agricultural technicians on 18 December, is outside the
+ * site's scope); Forces Auxiliaires tests ended 16 December, no results
+ * relayed; DGSN, no results of 22 November or 29 November relayed; bac 2027
+ * free candidates, complaints 16-24 December and final lists on
+ * 13 January 2027 as in the communiqué; no 2027 avis for Gendarmerie, FAR or
+ * Protection civile agents de secours; Minhaty unchanged).
+ * Earlier check, 2026-12-14
  * (new: DGAPR, written results of the 6 December exam published on
  * 11 December on dgapr.gov.ma as lists of candidates called to the sports
  * test, 200 surveillants chefs (men) and 120 surveillantes adjointes
@@ -271,6 +300,9 @@ export const CALENDAR = [
   { id: 'dgapr-2026-dec-sport-listes', concours: 'dgapr', type: 'resultats', date: '2026-12-11', confidence: 'annonce', added: '2026-12-14',
     fr: 'Administration pénitentiaire (DGAPR) : résultats de l’écrit du 6 décembre, listes des convoqués à l’épreuve sportive (200 surveillants chefs, 120 surveillantes adjointes) et pièces à fournir sur dgapr.gov.ma ; l’annonce vaut convocation', ar: 'إدارة السجون: نتائج كتابي 6 دجنبر، ولوائح المدعوين لاختبار الرياضة (200 مراقب سجون رئيس و120 مراقبة سجون مساعدة) والوثائق المطلوبة على dgapr.gov.ma؛ والإعلان بمثابة استدعاء',
     source: { label: 'Alwadifa-Maroc — Annonce de la DGAPR reproduite : candidats convoqués à l’épreuve sportive après l’écrit du 6 décembre 2026, 320 postes (11 décembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/23969' } },
+  { id: 'dgapr-2026-dec-sport', concours: 'dgapr', type: 'ecrit', start: '2026-12-15', date: '2026-12-18', confidence: 'annonce', added: '2026-12-21',
+    fr: 'Administration pénitentiaire (DGAPR) : épreuve sportive des surveillantes adjointes à Salé (15-17 décembre) et des surveillants chefs à Ifrane (16-18 décembre), selon les listes du 11 décembre ; oral ensuite, date non annoncée', ar: 'إدارة السجون: اختبار الرياضة للمراقبات المساعدات بسلا (15-17 دجنبر) وللمراقبين الرؤساء بإفران (16-18 دجنبر)، حسب لوائح 11 دجنبر؛ ثم الشفوي، ولم يُحدد موعده',
+    source: { label: 'Dreamjob — Listes des convoqués à l’épreuve sportive DGAPR 2026, 320 postes : dates, lieux et horaires (relais des listes officielles, 11 décembre 2026)', url: 'https://www.dreamjob.ma/emploi-public/resultats-concours/liste-convoques-epreuve-sportive-concours-dgapr-2026-320-postes/' } },
   { id: 'fa-mokhazni-2026-epreuves', concours: 'forces-auxiliaires', type: 'ecrit', start: '2026-11-20', date: '2026-12-16', confidence: 'annonce',
     fr: 'Forces Auxiliaires (mokhaznis) : épreuves de sélection', ar: 'القوات المساعدة (مخازنية): اختبارات الانتقاء',
     source: { label: 'Tawjihnet — Concours élèves mokhaznis FA 2026-2027', url: 'https://www.tawjihnet.net/concours-forces-auxiliaires-eleves-mokhazenis-fa-2026-2027/' } },
@@ -304,6 +336,15 @@ export const CALENDAR = [
   { id: 'crmef-2026-resultats', concours: 'enseignants-aref', type: 'resultats', date: '2026-12-29', confidence: 'annonce', added: '2026-11-08',
     fr: 'Concours de l’enseignement (CRMEF) 2026 : résultats définitifs à partir du 29 décembre (inscription en CRMEF du 31 décembre au 2 janvier, formation dès le 4 janvier 2027)', ar: 'مباريات التعليم 2026: النتائج النهائية ابتداءً من 29 دجنبر (التسجيل بالمراكز من 31 دجنبر إلى 2 يناير، وانطلاق التكوين يوم 4 يناير 2027)',
     source: { label: 'Le Matin — Concours de l’enseignement 2026 : 15 590 places, la limite d’âge portée à 40 ans (4 novembre 2026)', url: 'https://lematin.ma/enseignement/concours-de-lenseignement-15590-places-la-limite-dage-portee-a-40-ans/374010' } },
+  { id: 'douane-2026-ecrit-resultats', concours: 'douane', type: 'resultats', date: '2026-12-18', confidence: 'annonce', added: '2026-12-21',
+    fr: 'Douane 2026 : résultats de l’écrit du 20 septembre, listes des candidats convoqués à l’épreuve sportive et à l’oral (250 inspecteurs, 100 ingénieurs d’État) sur emploi-public.ma, relayées le 18 décembre', ar: 'الجمارك 2026: نتائج كتابي 20 شتنبر، ولوائح المدعوين لاختبار الرياضة والشفوي (250 مفتشًا و100 مهندس دولة) على emploi-public.ma، المتداولة يوم 18 دجنبر',
+    source: { label: 'Alwadifa-Maroc — Annonce reproduite : candidats convoqués au sport et à l’oral, 250 inspecteurs des douanes (18 décembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/24014' } },
+  { id: 'douane-2026-oral-inspecteurs', concours: 'douane', type: 'ecrit', start: '2026-12-21', date: '2027-01-08', confidence: 'annonce', added: '2026-12-21',
+    fr: 'Douane 2026 : épreuve sportive (1 500 m) et oral des 250 inspecteurs, le même jour pour chaque candidat, à l’Institut de formation douanière (route Mohammedia – Benslimane), 7 h ; date de chacun par e-mail', ar: 'الجمارك 2026: اختبار الرياضة (1500 متر) والشفوي لـ250 مفتشًا، في اليوم نفسه لكل مترشح، بمعهد التكوين الجمركي (طريق المحمدية – بنسليمان)، الساعة 7 صباحًا؛ والتاريخ عبر البريد الإلكتروني',
+    source: { label: 'Alwadifa-Maroc — Annonce reproduite : candidats convoqués au sport et à l’oral, 250 inspecteurs des douanes (18 décembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/24014' } },
+  { id: 'douane-2026-oral-ingenieurs', concours: 'douane', type: 'ecrit', start: '2027-01-12', date: '2027-01-15', confidence: 'annonce', added: '2026-12-21',
+    fr: 'Douane 2026 : épreuve sportive (1 500 m) et oral des 100 ingénieurs d’État, le même jour pour chaque candidat, à l’Institut de formation douanière (route Mohammedia – Benslimane), 7 h', ar: 'الجمارك 2026: اختبار الرياضة (1500 متر) والشفوي لـ100 مهندس دولة، في اليوم نفسه لكل مترشح، بمعهد التكوين الجمركي (طريق المحمدية – بنسليمان)، الساعة 7 صباحًا',
+    source: { label: 'Alwadifa-Maroc — Annonce reproduite : candidats convoqués au sport et à l’oral, 100 ingénieurs d’État des douanes (18 décembre 2026)', url: 'https://alwadifa-maroc.com/offre/show/id/24011' } },
   { id: 'bac-2027-regional', concours: null, guide: 'outils/calcul-note-bac/', type: 'ecrit', start: '2027-05-28', date: '2027-05-29', confidence: 'annonce',
     fr: 'Bac 2027 : examen régional de 1re année bac (session normale, candidats scolarisés et libres)', ar: 'بكالوريا 2027: الامتحان الجهوي للسنة الأولى بكالوريا (الدورة العادية، الممدرسون والأحرار)',
     source: { label: 'Madrasty — Bac 2027 : dates fixées par la décision ministérielle n° 047.26 du 3 juillet 2026', url: 'https://madrasty.ma/dates-bac-2027-examen-regional-national-resultats/' } },
