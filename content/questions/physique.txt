@@ -2048,3 +2048,130 @@ Q: Dans un circuit LC, on remplace le condensateur par un condensateur de capaci
 - Ne change pas
 C: Divisée par 2.
 E: $f_0 = \frac{1}{2\pi\sqrt{LC}}$ est inversement proportionnelle à $\sqrt{C}$ : multiplier $C$ par 4 divise $f_0$ par $\sqrt{4} = 2$. C'est le principe de l'accord d'un récepteur radio avec un condensateur variable.
+
+# ---------------------------------------------------------------------------
+# lot-2026-12-medecine : questions originales au format du concours de médecine
+# (5 propositions, une seule juste) sur le programme de physique de 2e année
+# bac : ondes, nucléaire, dipôles RC et RL, circuit LC, mécanique.
+# Rédigées pour le site, pas tirées de sujets.
+@source src-programme-bac
+
+[PHY-351] ondes | intermediate
+Q: Une onde progressive sinusoïdale de fréquence $N = 50\ \mathrm{Hz}$ se propage le long d'une corde à la célérité $v = 10\ \mathrm{m \cdot s^{-1}}$. Deux points de la corde distants de $d = 30\ \mathrm{cm}$ vibrent :
+* En opposition de phase
+- En phase
+- En quadrature de phase
+- Avec des amplitudes différentes
+- Avec des fréquences différentes
+C: En opposition de phase.
+E: $\lambda = \frac{v}{N} = \frac{10}{50} = 0{,}20\ \mathrm{m}$. Alors $\frac{d}{\lambda} = \frac{0{,}30}{0{,}20} = 1{,}5$ : la distance vaut un nombre impair de demi-longueurs d'onde ($3 \times \frac{\lambda}{2}$), les deux points vibrent en opposition de phase.
+
+[PHY-352] ondes-lumineuses | intermediate
+Q: Une radiation de longueur d'onde $\lambda_0 = 600\ \mathrm{nm}$ dans le vide pénètre dans un verre d'indice $n = 1{,}5$. Dans le verre :
+* Sa fréquence ne change pas et sa longueur d'onde vaut $400\ \mathrm{nm}$
+- Sa fréquence ne change pas et sa longueur d'onde vaut $900\ \mathrm{nm}$
+- Sa fréquence est divisée par 1,5 et sa longueur d'onde ne change pas
+- Sa fréquence et sa longueur d'onde sont divisées par 1,5
+- Sa célérité est multipliée par 1,5
+C: Même fréquence, $\lambda = 400\ \mathrm{nm}$.
+E: La fréquence est imposée par la source et ne dépend pas du milieu. La célérité devient $v = \frac{c}{n}$, donc $\lambda = \frac{v}{\nu} = \frac{\lambda_0}{n} = \frac{600}{1{,}5} = 400\ \mathrm{nm}$.
+
+[PHY-353] nucleaire | intermediate
+Q: L'activité d'un échantillon radioactif passe de $8{,}0 \times 10^{6}\ \mathrm{Bq}$ à $1{,}0 \times 10^{6}\ \mathrm{Bq}$ en 24 heures. La demi-vie du radionucléide vaut :
+* 8 heures
+- 3 heures
+- 12 heures
+- 6 heures
+- 24 heures
+C: $t_{1/2} = 8\ \mathrm{h}$.
+E: L'activité est divisée par $8 = 2^3$ : trois demi-vies se sont écoulées en 24 heures, donc $t_{1/2} = \frac{24}{3} = 8\ \mathrm{h}$.
+
+[PHY-354] nucleaire | advanced
+Q: Le défaut de masse du noyau d'hélium 4 vaut $\Delta m = 0{,}0304\ \mathrm{u}$. Avec $1\ \mathrm{u} = 931{,}5\ \mathrm{MeV}/c^2$, son énergie de liaison par nucléon vaut environ :
+* $7{,}1\ \mathrm{MeV}$
+- $28\ \mathrm{MeV}$
+- $14\ \mathrm{MeV}$
+- $3{,}5\ \mathrm{MeV}$
+- $0{,}76\ \mathrm{MeV}$
+C: Environ $7{,}1\ \mathrm{MeV}$ par nucléon.
+E: $E_\ell = \Delta m \cdot c^2 = 0{,}0304 \times 931{,}5 \approx 28{,}3\ \mathrm{MeV}$. Le noyau compte $A = 4$ nucléons : $\frac{E_\ell}{A} \approx 7{,}1\ \mathrm{MeV}$ par nucléon. $28\ \mathrm{MeV}$ est l'énergie de liaison totale.
+
+[PHY-355] electricite-rc | intermediate
+Q: Un condensateur de capacité $C = 10\ \mu\mathrm{F}$, initialement déchargé, se charge à travers un conducteur ohmique $R = 1{,}0\ \mathrm{k\Omega}$ sous une tension $E = 6{,}0\ \mathrm{V}$. À l'instant $t = \tau$, la tension aux bornes du condensateur vaut environ :
+* $3{,}8\ \mathrm{V}$
+- $6{,}0\ \mathrm{V}$
+- $3{,}0\ \mathrm{V}$
+- $2{,}2\ \mathrm{V}$
+- $5{,}7\ \mathrm{V}$
+C: $u_C(\tau) \approx 0{,}63\,E \approx 3{,}8\ \mathrm{V}$.
+E: $\tau = RC = 10\ \mathrm{ms}$ et $u_C(t) = E\left(1 - e^{-t/\tau}\right)$. À $t = \tau$ : $u_C = E\,(1 - e^{-1}) \approx 0{,}63 \times 6{,}0 \approx 3{,}8\ \mathrm{V}$. $5{,}7\ \mathrm{V}$ correspond à $t = 3\tau$ (95 %) et $2{,}2\ \mathrm{V}$ à la décharge ($0{,}37\,E$).
+
+[PHY-356] electricite-rl | intermediate
+Q: Le courant dans une bobine d'inductance $L = 0{,}50\ \mathrm{H}$ et de résistance négligeable croît linéairement de $0$ à $0{,}20\ \mathrm{A}$ en $10\ \mathrm{ms}$. La tension aux bornes de la bobine vaut :
+* $10\ \mathrm{V}$
+- $1{,}0\ \mathrm{V}$
+- $0{,}10\ \mathrm{V}$
+- $100\ \mathrm{V}$
+- $0\ \mathrm{V}$
+C: $u = L\,\frac{di}{dt} = 10\ \mathrm{V}$.
+E: $\frac{di}{dt} = \frac{0{,}20}{0{,}010} = 20\ \mathrm{A \cdot s^{-1}}$, donc $u = L\,\frac{di}{dt} = 0{,}50 \times 20 = 10\ \mathrm{V}$. La tension serait nulle seulement en régime permanent (courant constant).
+
+[PHY-357] electricite-rlc | intermediate
+Q: Un circuit idéal est formé d'une bobine $L = 0{,}10\ \mathrm{H}$ et d'un condensateur $C = 10\ \mu\mathrm{F}$. La période propre des oscillations électriques vaut environ :
+* $6{,}3\ \mathrm{ms}$
+- $1{,}0\ \mathrm{ms}$
+- $63\ \mathrm{ms}$
+- $2{,}0\ \mathrm{ms}$
+- $0{,}63\ \mathrm{ms}$
+C: $T_0 \approx 6{,}3\ \mathrm{ms}$.
+E: $T_0 = 2\pi\sqrt{LC} = 2\pi\sqrt{0{,}10 \times 10 \times 10^{-6}} = 2\pi \times 10^{-3} \approx 6{,}3 \times 10^{-3}\ \mathrm{s}$.
+
+[PHY-358] mecanique-newton | intermediate
+Q: Un solide glisse sans frottement sur un plan incliné d'un angle $\alpha = 30^\circ$ par rapport à l'horizontale ($g = 10\ \mathrm{m \cdot s^{-2}}$). Son accélération vaut :
+* $5{,}0\ \mathrm{m \cdot s^{-2}}$
+- $10\ \mathrm{m \cdot s^{-2}}$
+- $8{,}7\ \mathrm{m \cdot s^{-2}}$
+- $2{,}5\ \mathrm{m \cdot s^{-2}}$
+- Elle dépend de la masse du solide
+C: $a = g\sin\alpha = 5{,}0\ \mathrm{m \cdot s^{-2}}$.
+E: La deuxième loi de Newton projetée sur la ligne de plus grande pente donne $m\,a = m\,g\sin\alpha$ (la réaction du plan lui est perpendiculaire). D'où $a = 10 \times 0{,}5 = 5{,}0\ \mathrm{m \cdot s^{-2}}$, quelle que soit la masse. $8{,}7$ serait $g\cos\alpha$.
+
+[PHY-359] mecanique-projectile | advanced
+Q: Un projectile est lancé depuis le sol avec une vitesse $v_0 = 20\ \mathrm{m \cdot s^{-1}}$ faisant un angle de $30^\circ$ avec l'horizontale. Frottements négligés, $g = 10\ \mathrm{m \cdot s^{-2}}$. La hauteur maximale atteinte vaut :
+* $5{,}0\ \mathrm{m}$
+- $10\ \mathrm{m}$
+- $20\ \mathrm{m}$
+- $15\ \mathrm{m}$
+- $2{,}5\ \mathrm{m}$
+C: $h = 5{,}0\ \mathrm{m}$.
+E: Au sommet, la composante verticale de la vitesse s'annule : $h = \frac{(v_0\sin\alpha)^2}{2g} = \frac{(20 \times 0{,}5)^2}{20} = 5{,}0\ \mathrm{m}$. $20\ \mathrm{m}$ serait la hauteur atteinte par un tir vertical.
+
+[PHY-360] mecanique-satellites | advanced
+Q: Un satellite décrit une orbite circulaire autour de la Terre. Si le rayon de l'orbite est multiplié par 4, sa période de révolution est :
+* Multipliée par 8
+- Multipliée par 4
+- Multipliée par 2
+- Multipliée par 16
+- Inchangée
+C: Multipliée par 8.
+E: D'après la troisième loi de Kepler, $\frac{T^2}{r^3} = \frac{4\pi^2}{G M_T}$ est constant. Si $r$ est multiplié par 4, $r^3$ l'est par 64, donc $T^2$ par 64 et $T$ par $\sqrt{64} = 8$.
+
+[PHY-361] oscillateurs | intermediate
+Q: Un pendule élastique horizontal (ressort de raideur $K$, solide de masse $m$) oscille sans frottement avec la période $T_0$. On remplace le solide par un solide de masse $4m$. La nouvelle période vaut :
+* $2T_0$
+- $4T_0$
+- $\frac{T_0}{2}$
+- $T_0$
+- $16T_0$
+C: $2T_0$.
+E: $T_0 = 2\pi\sqrt{\frac{m}{K}}$ : multiplier la masse par 4 multiplie la période par $\sqrt{4} = 2$. L'amplitude, elle, n'intervient pas.
+
+[PHY-362] ondes | beginner
+Q: Une onde ultrasonore de fréquence $40\ \mathrm{kHz}$ se propage dans l'air à $340\ \mathrm{m \cdot s^{-1}}$. Sa longueur d'onde vaut :
+* $8{,}5\ \mathrm{mm}$
+- $85\ \mathrm{mm}$
+- $0{,}85\ \mathrm{mm}$
+- $8{,}5\ \mathrm{m}$
+- $1{,}2\ \mathrm{mm}$
+C: $\lambda = 8{,}5\ \mathrm{mm}$.
+E: $\lambda = \frac{v}{N} = \frac{340}{40 \times 10^{3}} = 8{,}5 \times 10^{-3}\ \mathrm{m}$, soit $8{,}5\ \mathrm{mm}$.

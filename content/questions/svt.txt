@@ -1980,3 +1980,131 @@ Q: Le compostage permet de :
 - Produire de l'électricité directement
 C: Valoriser les déchets organiques.
 E: Les micro-organismes décomposent les déchets verts et alimentaires en présence d'air et produisent un compost riche en matière organique. Le compostage réduit le volume des déchets mis en décharge et les émissions de méthane.
+
+# ---------------------------------------------------------------------------
+# lot-2026-12-medecine : questions originales au format du concours de médecine
+# (5 propositions, une seule juste), sur les chapitres de 2e année bac qui
+# reviennent le plus : énergie et muscle, expression et transmission de
+# l'information génétique, génétique humaine et des populations, immunologie,
+# géologie. Rédigées pour le site, pas tirées de sujets.
+@source src-programme-bac
+
+[SVT-351] respiration | intermediate
+Q: Au cours de la respiration cellulaire, l'essentiel de l'ATP produit à partir d'une molécule de glucose provient :
+* De la phosphorylation oxydative, couplée à la chaîne respiratoire de la membrane interne mitochondriale
+- De la glycolyse dans le hyaloplasme
+- Du cycle de Krebs, directement
+- De la fermentation lactique
+- De la photophosphorylation
+C: De la phosphorylation oxydative.
+E: Dans le bilan retenu au programme (38 ATP par glucose), la glycolyse fournit 2 ATP et le cycle de Krebs 2 ATP ; les 34 autres sont produits par l'ATP synthase, grâce au gradient de protons créé par le transfert des électrons des NADH,H⁺ et FADH₂ jusqu'au dioxygène.
+
+[SVT-352] fermentation | intermediate
+Q: Des levures sont placées dans un milieu glucosé privé de dioxygène. On observe :
+* Une production d'éthanol et de CO₂, avec un faible rendement (2 ATP par glucose)
+- Une production d'acide lactique et de CO₂
+- Une production d'eau et de CO₂, avec 38 ATP par glucose
+- Un arrêt total de la production d'ATP
+- Une consommation de CO₂
+C: Une fermentation alcoolique.
+E: Sans dioxygène, les levures réalisent la fermentation alcoolique : C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. Seule la glycolyse produit de l'ATP (2 par glucose) ; l'éthanol garde encore beaucoup d'énergie. La fermentation lactique (muscle, bactéries lactiques) donne de l'acide lactique sans CO₂.
+
+[SVT-353] muscle | intermediate
+Q: Lors de la contraction du muscle strié squelettique, les ions Ca²⁺ libérés par le réticulum sarcoplasmique :
+* Se fixent sur la troponine, ce qui libère les sites de fixation de la myosine sur l'actine
+- Se fixent sur les têtes de myosine pour hydrolyser l'ATP
+- Raccourcissent les filaments d'actine
+- Régénèrent l'ATP à partir de la phosphocréatine
+- Bloquent la formation des ponts actine-myosine
+C: Ils se fixent sur la troponine.
+E: La fixation du Ca²⁺ sur la troponine déplace la tropomyosine et démasque les sites de liaison de l'actine. Les têtes de myosine s'y fixent, pivotent (glissement des filaments) puis se détachent grâce à une nouvelle molécule d'ATP. Les filaments ne raccourcissent pas : ils glissent les uns sur les autres.
+
+[SVT-354] muscle | advanced
+Q: Au cours de la contraction d'un sarcomère :
+* La bande claire I et la zone H diminuent, la bande sombre A garde la même longueur
+- Les bandes A et I diminuent toutes les deux
+- Seule la bande A diminue
+- La zone H s'élargit
+- Les filaments de myosine raccourcissent
+C: I et H diminuent, A ne change pas.
+E: La bande A correspond à la longueur des filaments épais de myosine, qui ne change pas. Les filaments fins d'actine glissent vers le centre du sarcomère : la bande I (actine seule) et la zone H (myosine seule) diminuent et les stries Z se rapprochent.
+
+[SVT-355] expression | intermediate
+Q: Un ARNm a pour séquence 5'-AUG GCU UGG UAA-3'. Le peptide traduit compte :
+* 3 acides aminés
+- 4 acides aminés
+- 12 acides aminés
+- 2 acides aminés
+- 1 acide aminé
+C: 3 acides aminés.
+E: AUG (méthionine, codon d'initiation), GCU (alanine) et UGG (tryptophane) sont traduits. UAA est un codon stop : il ne code aucun acide aminé et met fin à la traduction.
+
+[SVT-356] adn | intermediate
+Q: Une molécule d'ADN double brin contient 30 % d'adénine. Le pourcentage de guanine est :
+* 20 %
+- 30 %
+- 40 %
+- 70 %
+- 15 %
+C: 20 %.
+E: Par complémentarité, A = T = 30 %, donc A + T = 60 % et G + C = 40 %. Comme G = C, la guanine représente 20 % des bases.
+
+[SVT-357] genetique | advanced
+Q: Chez la drosophile, on croise une femelle hétérozygote pour deux gènes liés avec un mâle double récessif. On obtient 40 % [A B], 40 % [a b], 10 % [A b] et 10 % [a B]. La distance entre les deux gènes vaut :
+* 20 cM
+- 10 cM
+- 40 cM
+- 80 cM
+- 50 cM
+C: 20 centimorgans.
+E: C'est un test-cross : les phénotypes recombinés [A b] et [a B] représentent 10 + 10 = 20 % de la descendance, donc la distance est de 20 cM (1 % de recombinés = 1 cM). Les phénotypes parentaux, majoritaires, montrent que la femelle portait A et B sur le même chromosome.
+
+[SVT-358] genetique-humaine | intermediate
+Q: Dans une famille, deux parents sains ont une fille atteinte d'une maladie héréditaire. L'allèle responsable est :
+* Récessif et autosomique
+- Dominant et autosomique
+- Récessif et lié au chromosome X
+- Dominant et lié au chromosome X
+- Porté par le chromosome Y
+C: Récessif et autosomique.
+E: Des parents sains qui ont un enfant atteint sont porteurs d'un allèle récessif. S'il était porté par X, la fille atteinte (Xᵃ Xᵃ) aurait reçu un Xᵃ de son père, qui serait atteint (Xᵃ Y) : or il est sain, donc le gène est autosomique. Une fille ne porte pas de chromosome Y.
+
+[SVT-359] genetique-populations | intermediate
+Q: Dans une population en équilibre de Hardy-Weinberg, 1 personne sur 10 000 est atteinte d'une maladie autosomique récessive. La fréquence des hétérozygotes est d'environ :
+* 2 %
+- 1 %
+- 0,01 %
+- 0,5 %
+- 10 %
+C: Environ 2 %.
+E: Les malades sont homozygotes récessifs : q² = 1/10 000, donc q = 0,01 et p = 0,99. La fréquence des hétérozygotes vaut 2pq = 2 × 0,99 × 0,01 ≈ 0,02, soit environ 1 personne sur 50.
+
+[SVT-360] immunologie | intermediate
+Q: Les cellules qui sécrètent les anticorps sont :
+* Les plasmocytes, issus de la différenciation des lymphocytes B
+- Les lymphocytes T cytotoxiques
+- Les macrophages
+- Les lymphocytes T auxiliaires (T4)
+- Les granulocytes neutrophiles
+C: Les plasmocytes.
+E: Après reconnaissance de l'antigène et activation (stimulée par les interleukines des LT4), les lymphocytes B se multiplient et se différencient en plasmocytes, qui sécrètent les anticorps, et en LB mémoire. Les LT cytotoxiques détruisent les cellules infectées ; les macrophages phagocytent et présentent l'antigène.
+
+[SVT-361] immunologie | advanced
+Q: L'infection par le VIH conduit à un déficit immunitaire surtout parce que le virus détruit :
+* Les lymphocytes T4, qui activent à la fois la réponse humorale et la réponse cellulaire
+- Les globules rouges
+- Uniquement les plasmocytes
+- Les plaquettes
+- Uniquement les cellules de la moelle osseuse
+C: Les lymphocytes T4.
+E: Le VIH infecte les cellules qui portent le récepteur CD4, surtout les LT4. Or les LT4 sécrètent les interleukines qui activent les lymphocytes B et T8 : leur chute affaiblit les deux réponses spécifiques. Au stade sida, des maladies opportunistes apparaissent.
+
+[SVT-362] geologie | intermediate
+Q: Dans une chaîne de collision, la présence de granites d'anatexie traduit :
+* La fusion partielle de la croûte continentale épaissie, portée à haute température
+- Un métamorphisme haute pression – basse température
+- Une sédimentation marine profonde
+- La mise en place d'une ophiolite
+- Le refroidissement rapide d'une lave basaltique en surface
+C: Une fusion partielle de la croûte.
+E: L'épaississement de la croûte lors de la collision élève la température. Au-delà du métamorphisme de haut degré (migmatites), la croûte fond partiellement (anatexie) : le magma granitique formé cristallise lentement en profondeur. Le métamorphisme haute pression – basse température caractérise plutôt la subduction.

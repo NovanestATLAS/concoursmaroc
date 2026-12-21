@@ -4,7 +4,8 @@ import { icon } from '../icons.mjs';
 import { linker, breadcrumb, breadcrumbLd, faqLd, practiceHref, linkMode, publisherLd } from '../layout.mjs';
 import { quizBlock, quizSubjects, quizTitle, quizLead, nextSteps, waShare } from '../engage.mjs';
 import { alertButton, alertLine } from '../alerts.mjs';
-import { renderBlocks, makeText } from '../blocks.mjs';
+import { renderBlocks, makeText, qcmIds, findQuestion } from '../blocks.mjs';
+import { plainMath, hasMath, KATEX_CSS } from '../math.mjs';
 import { t, formatDate } from '../strings.mjs';
 import { GROUPS, BAC, BAC_SHORT, SUBJECTS, LEVELS, DEFAULT_LEVEL } from '../../../content/taxonomy.mjs';
 import { CALENDAR } from '../../../content/calendar.mjs';
@@ -147,11 +148,14 @@ export function buildGuide(site, c, lang, all, banks) {
   if (!d) return null;
   const path = guidePath(c, lang) + 'index.html';
   const link = linker(path);
-  const ctx = { lang, link, concours: c, site };
+  const ctx = { lang, link, concours: c, site, banks };
   const T = makeText(ctx);
   const x = TXT[lang];
   const pfx = lang === 'ar' ? 'ar/' : '';
   const crumbs = [[pfx, t(lang, 'home')], [`${pfx}concours/`, x.concours], [guidePath(c, lang), d.short]];
+  // corrected QCMs shown on the fiche ({qcm} blocks): Quiz data and KaTeX styles
+  const shownQ = qcmIds(d.sections).map((id) => findQuestion(banks, id));
+  const qLang = (q) => (q.l10n[lang] ? lang : (q.l10n.fr ? 'fr' : 'ar'));
   const sections = d.sections || [];
   const updated = c.updated || site.updated;
   const related = (c.related || []).map((id) => all.find((o) => o.id === id)).filter((o) => o && o[lang]);
@@ -237,6 +241,18 @@ ${aside}
       about: { '@type': 'EducationalOccupationalProgram', name: d.name, provider: { '@type': 'Organization', name: d.short } },
     },
     faqLd(d.faq, lang),
+    ...(shownQ.length ? [{
+      '@context': 'https://schema.org', '@type': 'Quiz', name: (d.qcmTitle || d.title), inLanguage: qLang(shownQ[0]), educationalLevel: 'Baccalauréat',
+      about: { '@type': 'Thing', name: d.name },
+      hasPart: shownQ.map((q) => {
+        const b = q.l10n[qLang(q)];
+        return {
+          '@type': 'Question', eduQuestionType: 'Multiple choice', text: plainMath(b.text),
+          acceptedAnswer: { '@type': 'Answer', text: plainMath(b.choices[b.correctIndex]) },
+          suggestedAnswer: b.choices.filter((_, i) => i !== b.correctIndex).map((ch) => ({ '@type': 'Answer', text: plainMath(ch) })),
+        };
+      }),
+    }] : []),
   ];
 
   return {
@@ -253,6 +269,7 @@ ${aside}
     ogImage: `assets/img/og/concours-${c.id}.png`,
     jsonld,
     body,
+    styles: shownQ.some((q) => { const b = q.l10n[qLang(q)]; return [b.text, b.explanation, ...b.choices].some(hasMath); }) ? [KATEX_CSS] : [],
     scripts: linkMode() === 'app' ? ['assets/js/engage.js'] : ['assets/js/engage.js', ...(site.pushAlerts ? ['assets/js/alertes.js'] : [])],
   };
 }

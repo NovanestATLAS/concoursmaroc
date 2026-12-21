@@ -1776,3 +1776,130 @@ Q: On mélange 1,0 mol d'acide éthanoïque, 1,0 mol d'éthanol, 1,0 mol d'étha
 - Évolue jusqu'à disparition totale de l'acide
 C: $Q_{r,i} = 1 < 4$ : sens direct.
 E: $Q_{r,i} = \frac{n(\mathrm{ester})\,n(\mathrm{eau})}{n(\mathrm{acide})\,n(\mathrm{alcool})} = 1$. Comme $Q_{r,i} < K$, l'estérification progresse jusqu'à l'équilibre (ici l'eau n'est pas le solvant et figure dans le quotient). La transformation reste limitée.
+
+# ---------------------------------------------------------------------------
+# lot-2026-12-medecine : questions originales au format du concours de médecine
+# (5 propositions, une seule juste) sur le programme de chimie de 2e année
+# bac : cinétique, équilibres, acides et bases, dosages, piles, électrolyse,
+# estérification. Rédigées pour le site, pas tirées de sujets.
+@source src-programme-bac
+
+[CHI-351] cinetique | intermediate
+Q: Le temps de demi-réaction $t_{1/2}$ d'une transformation chimique est la durée au bout de laquelle :
+* L'avancement atteint la moitié de sa valeur finale
+- La moitié de la durée totale de la transformation s'est écoulée
+- La vitesse volumique de réaction devient nulle
+- La concentration de chaque réactif a été divisée par deux
+- La transformation est terminée
+C: $x(t_{1/2}) = \frac{x_f}{2}$.
+E: Par définition, $t_{1/2}$ est la durée nécessaire pour que l'avancement atteigne la moitié de l'avancement final $x_f$ (égal à $x_{max}$ si la transformation est totale). Il permet d'estimer la durée de la transformation et de choisir une méthode de suivi adaptée.
+
+[CHI-352] cinetique | intermediate
+Q: Parmi ces actions, laquelle ralentit une réaction en solution aqueuse ?
+* Diluer le mélange réactionnel avec de l'eau
+- Élever la température
+- Augmenter la concentration initiale d'un réactif
+- Ajouter un catalyseur adapté
+- Utiliser un réactif solide finement divisé
+C: La dilution.
+E: Température, concentrations des réactifs, catalyseur et surface de contact sont des facteurs cinétiques : les augmenter accélère la réaction. Diluer abaisse les concentrations et la fréquence des chocs efficaces : la réaction ralentit. Dilution et refroidissement brusque servent à la trempe.
+
+[CHI-353] acide-base | beginner
+Q: Une solution d'acide chlorhydrique a une concentration $C = 1{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$. Son pH vaut :
+* 3,0
+- 11
+- 1,0
+- 7,0
+- 2,0
+C: pH = 3,0.
+E: L'acide chlorhydrique est un acide fort : sa réaction avec l'eau est totale, donc $[H_3O^+] = C = 1{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$ et $\mathrm{pH} = -\log C = 3{,}0$.
+
+[CHI-354] acide-base | advanced
+Q: Une solution d'acide éthanoïque de concentration $C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ a un pH de 3,4. Le taux d'avancement final de la réaction de l'acide avec l'eau vaut environ ($10^{-0{,}4} \approx 0{,}40$) :
+* 4 %
+- 40 %
+- 0,4 %
+- 100 %
+- 34 %
+C: $\tau \approx 0{,}04$.
+E: $[H_3O^+] = 10^{-3{,}4} = 10^{-0{,}4} \times 10^{-3} \approx 4{,}0 \times 10^{-4}\ \mathrm{mol \cdot L^{-1}}$. $\tau = \frac{[H_3O^+]}{C} = \frac{4{,}0 \times 10^{-4}}{1{,}0 \times 10^{-2}} = 0{,}04$ : l'acide éthanoïque est un acide faible, très peu dissocié.
+
+[CHI-355] acide-base | intermediate
+Q: Pour un couple $AH/A^-$ de $pK_A = 4{,}8$, dans une solution de pH = 6,8 :
+* La forme basique prédomine et $[A^-] = 100\,[AH]$
+- La forme acide prédomine et $[AH] = 100\,[A^-]$
+- Les deux formes ont la même concentration
+- La forme basique prédomine et $[A^-] = 2\,[AH]$
+- Seule la forme acide est présente
+C: $[A^-] = 100\,[AH]$.
+E: $\mathrm{pH} = pK_A + \log\frac{[A^-]}{[AH]}$, donc $\log\frac{[A^-]}{[AH]} = 6{,}8 - 4{,}8 = 2$ et $[A^-] = 10^2\,[AH]$. Quand $\mathrm{pH} > pK_A$, la base prédomine.
+
+[CHI-356] equilibre | intermediate
+Q: La constante d'équilibre d'une réaction vaut $K = 4$. À un instant donné, le quotient de réaction du système vaut $Q_r = 10$. Le système :
+* Évolue spontanément dans le sens inverse
+- Évolue spontanément dans le sens direct
+- Est à l'équilibre
+- N'évolue pas, car la réaction est totale
+- Évolue jusqu'à ce que $Q_r = 0$
+C: $Q_r > K$ : sens inverse.
+E: Critère d'évolution spontanée : si $Q_r < K$, le système évolue dans le sens direct ; si $Q_r > K$, dans le sens inverse, jusqu'à ce que $Q_r$ atteigne $K$ ; si $Q_r = K$, il est à l'équilibre.
+
+[CHI-357] esterification | intermediate
+Q: On mélange 1 mol d'acide éthanoïque et 1 mol d'éthanol. La constante d'équilibre vaut $K = 4$. À l'équilibre, la quantité d'ester formée vaut :
+* $\frac{2}{3}\ \mathrm{mol}$
+- 1 mol
+- 0,5 mol
+- $\frac{1}{3}\ \mathrm{mol}$
+- 0,25 mol
+C: $x_{eq} = \frac{2}{3}\ \mathrm{mol}$.
+E: $K = \frac{x^2}{(1 - x)^2} = 4$, donc $\frac{x}{1 - x} = 2$ et $x = \frac{2}{3}\ \mathrm{mol}$. Le rendement, environ 67 %, est typique d'un alcool primaire en mélange équimolaire.
+
+[CHI-358] esterification | intermediate
+Q: Pour obtenir un ester avec un rendement proche de 100 %, on peut remplacer l'acide carboxylique par :
+* L'anhydride d'acide correspondant
+- L'alcool correspondant
+- Une solution d'hydroxyde de sodium
+- De l'eau
+- Un catalyseur (ions $H_3O^+$)
+C: L'anhydride d'acide.
+E: La réaction d'un anhydride d'acide avec un alcool est rapide et totale : elle donne l'ester et un acide carboxylique, sans eau, donc sans hydrolyse. Un catalyseur accélère l'estérification sans changer l'état d'équilibre : le rendement ne change pas.
+
+[CHI-359] piles | intermediate
+Q: Dans une pile cuivre-zinc ($Cu^{2+}/Cu$ et $Zn^{2+}/Zn$) qui débite, on observe :
+* L'oxydation du zinc à l'anode, qui est le pôle négatif
+- La réduction du zinc à la cathode
+- L'oxydation du cuivre au pôle positif
+- Une diminution de la masse de l'électrode de cuivre
+- Une augmentation de la concentration en ions $Cu^{2+}$
+C: $Zn \to Zn^{2+} + 2e^-$ au pôle négatif.
+E: Les électrons partent du zinc (pôle −, anode : $Zn \to Zn^{2+} + 2e^-$) vers le cuivre (pôle +, cathode : $Cu^{2+} + 2e^- \to Cu$). La masse de l'électrode de cuivre augmente et $[Cu^{2+}]$ diminue.
+
+[CHI-360] piles | advanced
+Q: Une pile débite un courant constant $I = 0{,}50\ \mathrm{A}$ pendant $3\,860\ \mathrm{s}$. Avec $F = 96\,500\ \mathrm{C \cdot mol^{-1}}$, la quantité d'électrons échangés vaut :
+* $2{,}0 \times 10^{-2}\ \mathrm{mol}$
+- $1{,}0 \times 10^{-2}\ \mathrm{mol}$
+- $4{,}0 \times 10^{-2}\ \mathrm{mol}$
+- $1\,930\ \mathrm{mol}$
+- $0{,}20\ \mathrm{mol}$
+C: $n(e^-) = 2{,}0 \times 10^{-2}\ \mathrm{mol}$.
+E: $Q = I\,\Delta t = 0{,}50 \times 3\,860 = 1\,930\ \mathrm{C}$, puis $n(e^-) = \frac{Q}{F} = \frac{1\,930}{96\,500} = 2{,}0 \times 10^{-2}\ \mathrm{mol}$. Pour une électrode de zinc ($Zn \to Zn^{2+} + 2e^-$), cela correspond à $1{,}0 \times 10^{-2}\ \mathrm{mol}$ de zinc consommé.
+
+[CHI-361] electrolyse | intermediate
+Q: Au cours d'une électrolyse :
+* Une oxydation a lieu à l'anode, reliée au pôle positif du générateur
+- Une réduction a lieu à l'anode
+- La transformation est spontanée
+- L'anode est reliée au pôle négatif du générateur
+- Aucun électron n'est échangé
+C: Oxydation à l'anode (pôle +).
+E: L'électrolyse est une transformation forcée : le générateur impose le sens du courant et fait évoluer le système dans le sens inverse de son évolution spontanée. L'anode, reliée au pôle +, est le siège d'une oxydation ; la cathode, reliée au pôle −, celui d'une réduction.
+
+[CHI-362] acide-base | advanced
+Q: On dose $V_a = 20\ \mathrm{mL}$ d'acide éthanoïque ($pK_A = 4{,}8$) par une solution d'hydroxyde de sodium de concentration $C_b = 0{,}10\ \mathrm{mol \cdot L^{-1}}$. L'équivalence est atteinte pour $V_{bE} = 10\ \mathrm{mL}$. La concentration de l'acide et le pH à la demi-équivalence valent :
+* $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ et pH = 4,8
+- $0{,}20\ \mathrm{mol \cdot L^{-1}}$ et pH = 4,8
+- $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ et pH = 7,0
+- $0{,}10\ \mathrm{mol \cdot L^{-1}}$ et pH = 2,4
+- $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ et pH = 8,7
+C: $C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$, pH = $pK_A$ = 4,8.
+E: À l'équivalence, $C_a V_a = C_b V_{bE}$, donc $C_a = \frac{0{,}10 \times 10}{20} = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$. À la demi-équivalence, $[AH] = [A^-]$, donc $\mathrm{pH} = pK_A = 4{,}8$. Le pH à l'équivalence, lui, est supérieur à 7.

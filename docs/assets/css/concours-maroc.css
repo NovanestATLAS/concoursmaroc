@@ -713,6 +713,9 @@ html[dir="rtl"] .faq .faq-a { padding: 0 54px 16px 18px; }
 .qcm-item .q::before { counter-increment: q; content: counter(q) ". "; color: var(--accent); }
 .qcm-item ol.opts { list-style: upper-alpha; margin: 0 0 8px; }
 html[dir="rtl"] .qcm-item ol.opts { list-style: arabic-indic; }
+/* French questions shown on an Arabic page (sciences of the médecine fiche) */
+html[dir="rtl"] .qcm-item[dir="ltr"] ol.opts { list-style: upper-alpha; }
+html[dir="rtl"] .qcm-item[dir="ltr"] { text-align: left; }
 .qcm-item details { margin-top: 6px; }
 .qcm-item details summary { cursor: pointer; color: var(--accent); font-weight: 700; font-size: var(--fs-sm); }
 .qcm-item .answer { margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: var(--ok-bg); color: var(--ok-ink); font-size: var(--fs-sm); }

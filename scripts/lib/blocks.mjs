@@ -1,11 +1,15 @@
 /* Renders authored content blocks into HTML.
  * Block shapes: {p}, {h3}, {ul}, {ol}, {steps}, {checklist}, {table:{head,rows}},
- * {callout:'info'|'warn'|'ok'|'bad', text}, {seuils:true}, {practice:true}, {html}.
+ * {callout:'info'|'warn'|'ok'|'bad', text}, {seuils:true}, {practice:true}, {html},
+ * {qcm:['SVT-357', …]} (questions of the banks, shown with answer and explanation:
+ * needs ctx.banks; a question keeps its own language, e.g. French sciences on an
+ * Arabic page).
  * Authored text supports **bold**, *italic*, `code` and [links](url); links
  * written as (@/path/) are resolved to the same-language page. */
 import { html, raw, inline, esc } from './html.mjs';
 import { icon } from './icons.mjs';
-import { BAC_SHORT, LEVELS, DEFAULT_LEVEL } from '../../content/taxonomy.mjs';
+import { BAC_SHORT, LEVELS, DEFAULT_LEVEL, SUBJECTS } from '../../content/taxonomy.mjs';
+import { renderMath } from './math.mjs';
 
 export function makeText(ctx) {
   const prefix = ctx.lang === 'ar' ? 'ar/' : '';
@@ -23,6 +27,7 @@ const LABELS = {
     practiceTitle: 'Entraînez-vous maintenant', practiceText: 'QCM corrigés et examen blanc chronométré adaptés à ce concours, gratuits et utilisables hors ligne.',
     practiceBtn: "Commencer l'entraînement", mockBtn: "Passer l'examen blanc",
     level: 'Niveau des questions', mix: (b, i, a) => `${b} % débutant, ${i} % intermédiaire, ${a} % avancé`,
+    show: 'Voir la réponse et l’explication', answer: 'Bonne réponse', diff: { beginner: 'Débutant', intermediate: 'Intermédiaire', advanced: 'Avancé' },
   },
   ar: {
     serie: 'شعبة البكالوريا', seuil: 'العتبة', session: 'الدورة', formula75: 'نقطة الانتقاء = 75% الامتحان الوطني + 25% الامتحان الجهوي.',
@@ -30,6 +35,7 @@ const LABELS = {
     practiceTitle: 'تمرّن الآن', practiceText: 'أسئلة مصححة وامتحان تجريبي موقت ملائم لهذه المباراة، مجانًا وبدون إنترنت.',
     practiceBtn: 'ابدأ التمرين', mockBtn: 'اجتز الامتحان التجريبي',
     level: 'مستوى الأسئلة', mix: (b, i, a) => `${b}% مبتدئ، ${i}% متوسط، ${a}% متقدم`,
+    show: 'عرض الجواب والشرح', answer: 'الجواب الصحيح', diff: { beginner: 'مبتدئ', intermediate: 'متوسط', advanced: 'متقدم' },
   },
 };
 
@@ -47,6 +53,38 @@ function levelText(practice, lang, lab) {
     ? tracks.map((tr) => `${(lang === 'ar' && tr.ar) || tr.fr}${sep}${one(tr.difficulty)}`).join(' · ')
     : one(practice.difficulty);
   return `${lab.level}${tracks.length ? ' — ' : sep}${body}`;
+}
+
+/* Finds a question of the banks by id (e.g. 'PHY-355'); the build fails on an unknown id. */
+export function findQuestion(banks, id) {
+  for (const list of Object.values(banks || {})) {
+    const q = list.find((x) => x.id === id);
+    if (q) return q;
+  }
+  throw new Error(`qcm block: unknown question ${id}`);
+}
+
+/* Ids of the questions shown by {qcm} blocks in a list of sections. */
+export function qcmIds(sections) {
+  return (sections || []).flatMap((s) => (s.blocks || []).flatMap((b) => b.qcm || []));
+}
+
+function qcmList(ids, ctx, lab) {
+  const pageLang = ctx.lang === 'ar' ? 'ar' : 'fr';
+  const pageDir = pageLang === 'ar' ? 'rtl' : 'ltr';
+  return html`<ol class="qcm-list">${ids.map((id) => {
+    const q = findQuestion(ctx.banks, id);
+    const ql = q.l10n[pageLang] ? pageLang : (q.l10n.fr ? 'fr' : 'ar');
+    const b = q.l10n[ql];
+    const s = SUBJECTS.find((x) => x.id === q.category);
+    const sLabel = s ? ((s.short && s.short[pageLang]) || s[pageLang]) : q.category;
+    return html`<li class="qcm-item" lang="${ql}" dir="${ql === 'ar' ? 'rtl' : 'ltr'}">
+<div class="meta"><span class="badge" lang="${pageLang}" dir="${pageDir}">${sLabel}</span><span class="badge" lang="${pageLang}" dir="${pageDir}">${lab.diff[q.difficulty] || ''}</span></div>
+<div class="q" style="white-space:pre-line">${raw(renderMath(b.text, true))}</div>
+<ol class="opts">${b.choices.map((c) => html`<li>${raw(renderMath(c, true))}</li>`)}</ol>
+<details><summary><span lang="${pageLang}" dir="${pageDir}">${lab.show}</span></summary><div class="answer"><strong><span lang="${pageLang}" dir="${pageDir}">${lab.answer}</span> : ${raw(renderMath(b.choices[b.correctIndex]))}</strong><br>${raw(renderMath(b.explanation))}</div></details>
+</li>`;
+  })}</ol>`;
 }
 
 export function renderBlocks(blocks, ctx) {
@@ -89,6 +127,7 @@ ${ctx.concours.practice ? html`<p class="muted"><small>${levelText(ctx.concours.
 <a class="btn ghost" href="${base}?concours=${id}#/mock">${icon('clock')} ${lab.mockBtn}</a></div>
 </div>`;
     }
+    if (b.qcm) return qcmList(b.qcm, ctx, lab);
     if (b.html) return raw(b.html);
     return '';
   });

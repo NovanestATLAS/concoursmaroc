@@ -14,7 +14,7 @@ l'application : voir « Entonnoir vers l'application » plus bas.
 | Rubrique | Contenu |
 |---|---|
 | Fiches concours (`/concours/`) | 33 fiches en français et en arabe : médecine, ISPITS, ENSA, ENSAM, CPGE, CNC, IAV, FST, EST, BTS, ENCG, ISCAE, ENA, ISIC, ISMAC/ISADAC, ISIT, ENS, concours de l’enseignement primaire (CRMEF), écoles militaires, police, gendarmerie, Forces Auxiliaires, Protection civile, DGAPR, douane, fonction publique, OFPPT, 1337, université |
-| Entraînement (`/entrainement/`) | 2 354 QCM corrigés dans 18 matières (dont près de 600 en SVT, physique, chimie et maths sur le programme de 2e année bac, au format à 5 propositions des concours de médecine), tirés au niveau du concours choisi (de base pour les recrutements sans bac, accessible, standard, sélectif, très sélectif ; par grade pour la police et les forces auxiliaires), examen blanc au barème du concours, révisions espacées, défi du jour, favoris, statistiques ; le bouton retour du navigateur et du téléphone fonctionne |
+| Entraînement (`/entrainement/`) | 2 402 QCM corrigés dans 18 matières (dont près de 600 en SVT, physique, chimie et maths sur le programme de 2e année bac, au format à 5 propositions des concours de médecine), tirés au niveau du concours choisi (de base pour les recrutements sans bac, accessible, standard, sélectif, très sélectif ; par grade pour la police et les forces auxiliaires), examen blanc au barème du concours, révisions espacées, défi du jour, favoris, statistiques ; le bouton retour du navigateur et du téléphone fonctionne |
 | QCM corrigés (`/qcm/`) | Pages d'exemples par matière, avec réponses et explications (indexables par Google) |
 | Outils (`/outils/`) | Calcul de la note du bac et de la présélection 75/25, orientation selon la série, calendrier avec rappels, planning de révision, checklist du dossier, simulateur de barème QCM |
 | Guides (`/guides/`) | Orientation après le bac, Cursus Sup, bourse Minhaty, réussir un QCM, concours sans le bac, épreuves sportives, tests psychotechniques, entretien oral |
@@ -185,7 +185,7 @@ vignettes des annonces automatiques pour ne jamais avoir deux annonces plein éc
 ## Application Android (Cordova)
 
 `cordova/www_concours_maroc.zip` est le dossier `www/` de l'application, généré à partir du site :
-mêmes fiches, guides, outils et 2 354 questions, en français et en arabe, utilisables hors ligne, avec
+mêmes fiches, guides, outils et 2 402 questions, en français et en arabe, utilisables hors ligne, avec
 barre d'onglets, bouton Retour Android, lecture à voix haute (cordova-plugin-tts-advanced) et
 publicité AdMob (admob-plus-cordova, consentement UMP). Il garde la structure du premier `www/`
 (`index.html`, `css/`, `js/`, `data/`, `i18n/`, `img/`, `fonts/`) et ajoute `pages/`.
@@ -290,10 +290,15 @@ C: La somme vaut 100.
 E: C'est la somme des 10 premiers nombres impairs, qui vaut 10² = 100.
 ```
 
-Quatre propositions exactement, une seule bonne réponse marquée `*` (l'ordre est mélangé automatiquement),
+Quatre propositions (cinq pour les sciences au format du concours de médecine), une seule bonne réponse marquée `*` (l'ordre est mélangé automatiquement),
 une correction `C:` et une explication `E:`. Une version arabe peut suivre après une ligne `AR:` : mêmes
 propositions, dans le même ordre, avec la bonne réponse à la même place.
 Le build refuse toute question mal formée.
+
+Pour montrer des questions corrigées sur une fiche concours, ajoutez dans une section un bloc
+`{ qcm: ['SVT-357', 'PHY-355'] }` : chaque question s'affiche avec ses propositions, la réponse et l'explication
+(dans sa langue, par exemple en français sur la fiche arabe), et la fiche reçoit les données structurées `Quiz`.
+Exemple : la fiche médecine (12 QCM).
 
 Niveau et matières (mise à jour du 9 novembre 2026) : les matières d'un concours (`practice.subjects`, examen
 blanc) suivent les épreuves de l'avis officiel, et la difficulté suit le diplôme exigé. `beginner` = niveau du
