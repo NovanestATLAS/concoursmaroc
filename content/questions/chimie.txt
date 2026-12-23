@@ -1838,7 +1838,7 @@ Q: محلول حمض الكلوريدريك تركيزه $C = 1{,}0 \times 10^{-
 - 1,0
 - 7,0
 - 2,0
-C: pH = 3,0.
+C: $\mathrm{pH} = 3{,}0$.
 E: حمض الكلوريدريك حمض قوي: تفاعله مع الماء كلي، إذن $[H_3O^+] = C = 1{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = -\log C = 3{,}0$.
 
 [CHI-354] acide-base | advanced
@@ -2004,10 +2004,10 @@ C: $C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$, pH = $pK_A$ = 4,8.
 E: À l'équivalence, $C_a V_a = C_b V_{bE}$, donc $C_a = \frac{0{,}10 \times 10}{20} = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$. À la demi-équivalence, $[AH] = [A^-]$, donc $\mathrm{pH} = pK_A = 4{,}8$. Le pH à l'équivalence, lui, est supérieur à 7.
 AR:
 Q: نعاير $V_a = 20\ \mathrm{mL}$ من حمض الإيثانويك ($pK_A = 4{,}8$) بمحلول هيدروكسيد الصوديوم تركيزه $C_b = 0{,}10\ \mathrm{mol \cdot L^{-1}}$. يتم الحصول على التكافؤ عند $V_{bE} = 10\ \mathrm{mL}$. تركيز الحمض وقيمة pH عند نصف التكافؤ هما:
-* $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ وpH = 4,8
-- $0{,}20\ \mathrm{mol \cdot L^{-1}}$ وpH = 4,8
-- $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ وpH = 7,0
-- $0{,}10\ \mathrm{mol \cdot L^{-1}}$ وpH = 2,4
-- $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ وpH = 8,7
-C: $C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$، وpH = $pK_A$ = 4,8.
+* $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 4{,}8$
+- $0{,}20\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 4{,}8$
+- $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 7{,}0$
+- $0{,}10\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 2{,}4$
+- $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 8{,}7$
+C: $C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$، و$\mathrm{pH} = pK_A = 4{,}8$.
 E: عند التكافؤ، $C_a V_a = C_b V_{bE}$، إذن $C_a = \frac{0{,}10 \times 10}{20} = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$. عند نصف التكافؤ، $[AH] = [A^-]$، إذن $\mathrm{pH} = pK_A = 4{,}8$. أما pH عند التكافؤ فيكون أكبر من 7.
