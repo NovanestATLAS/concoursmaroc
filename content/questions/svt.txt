@@ -1998,6 +1998,15 @@ Q: Au cours de la respiration cellulaire, l'essentiel de l'ATP produit à partir
 - De la photophosphorylation
 C: De la phosphorylation oxydative.
 E: Dans le bilan retenu au programme (38 ATP par glucose), la glycolyse fournit 2 ATP et le cycle de Krebs 2 ATP ; les 34 autres sont produits par l'ATP synthase, grâce au gradient de protons créé par le transfert des électrons des NADH,H⁺ et FADH₂ jusqu'au dioxygène.
+AR:
+Q: خلال التنفس الخلوي، يأتي معظم ATP المنتَج انطلاقًا من جزيئة كليكوز واحدة من:
+* الفسفرة التأكسدية، المقرونة بالسلسلة التنفسية في الغشاء الداخلي للميتوكوندري
+- انحلال الكليكوز في الجبلة الشفافة
+- حلقة كريبس مباشرة
+- التخمر اللبني
+- الفسفرة الضوئية
+C: من الفسفرة التأكسدية.
+E: في الحصيلة المعتمدة في المقرر (38 ATP لكل جزيئة كليكوز)، يُنتج انحلال الكليكوز 2 ATP وحلقة كريبس 2 ATP؛ أما الـ34 الأخرى فينتجها أنزيم ATP سنتاز، بفضل تدرج البروتونات الناتج عن انتقال إلكترونات NADH,H⁺ وFADH₂ حتى ثنائي الأكسجين.
 
 [SVT-352] fermentation | intermediate
 Q: Des levures sont placées dans un milieu glucosé privé de dioxygène. On observe :
@@ -2008,6 +2017,15 @@ Q: Des levures sont placées dans un milieu glucosé privé de dioxygène. On ob
 - Une consommation de CO₂
 C: Une fermentation alcoolique.
 E: Sans dioxygène, les levures réalisent la fermentation alcoolique : C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. Seule la glycolyse produit de l'ATP (2 par glucose) ; l'éthanol garde encore beaucoup d'énergie. La fermentation lactique (muscle, bactéries lactiques) donne de l'acide lactique sans CO₂.
+AR:
+Q: وُضعت خمائر في وسط غني بالكليكوز ومحروم من ثنائي الأكسجين. نلاحظ:
+* إنتاج الإيثانول وCO₂، بمردود ضعيف (2 ATP لكل جزيئة كليكوز)
+- إنتاج حمض اللبن وCO₂
+- إنتاج الماء وCO₂، مع 38 ATP لكل جزيئة كليكوز
+- توقفًا تامًا لإنتاج ATP
+- استهلاكًا لـCO₂
+C: تخمر كحولي.
+E: في غياب ثنائي الأكسجين، تُنجز الخمائر التخمر الكحولي: C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. وحده انحلال الكليكوز يُنتج ATP (2 لكل جزيئة كليكوز)؛ ويظل الإيثانول محتفظًا بقدر كبير من الطاقة. أما التخمر اللبني (العضلة، البكتيريا اللبنية) فيُعطي حمض اللبن دون CO₂.
 
 [SVT-353] muscle | intermediate
 Q: Lors de la contraction du muscle strié squelettique, les ions Ca²⁺ libérés par le réticulum sarcoplasmique :
@@ -2018,6 +2036,15 @@ Q: Lors de la contraction du muscle strié squelettique, les ions Ca²⁺ libér
 - Bloquent la formation des ponts actine-myosine
 C: Ils se fixent sur la troponine.
 E: La fixation du Ca²⁺ sur la troponine déplace la tropomyosine et démasque les sites de liaison de l'actine. Les têtes de myosine s'y fixent, pivotent (glissement des filaments) puis se détachent grâce à une nouvelle molécule d'ATP. Les filaments ne raccourcissent pas : ils glissent les uns sur les autres.
+AR:
+Q: أثناء تقلص العضلة الهيكلية المخططة، فإن أيونات Ca²⁺ المحررة من الشبكة الساركوبلازمية:
+* تتثبت على التروبونين، مما يُحرر مواقع تثبيت الميوزين على الأكتين
+- تتثبت على رؤوس الميوزين لحلمأة ATP
+- تُقصّر خييطات الأكتين
+- تُجدد ATP انطلاقًا من الفوسفوكرياتين
+- تمنع تكوّن القناطر بين الأكتين والميوزين
+C: تتثبت على التروبونين.
+E: يؤدي تثبت Ca²⁺ على التروبونين إلى إزاحة التروبوميوزين وكشف مواقع الارتباط على الأكتين. فتتثبت عليها رؤوس الميوزين، ثم تدور (انزلاق الخييطات) وتنفصل بفضل جزيئة ATP جديدة. لا تقصر الخييطات، بل تنزلق بعضها على بعض.
 
 [SVT-354] muscle | advanced
 Q: Au cours de la contraction d'un sarcomère :
@@ -2028,6 +2055,15 @@ Q: Au cours de la contraction d'un sarcomère :
 - Les filaments de myosine raccourcissent
 C: I et H diminuent, A ne change pas.
 E: La bande A correspond à la longueur des filaments épais de myosine, qui ne change pas. Les filaments fins d'actine glissent vers le centre du sarcomère : la bande I (actine seule) et la zone H (myosine seule) diminuent et les stries Z se rapprochent.
+AR:
+Q: أثناء تقلص قطعة عضلية (ساركومير):
+* يتناقص الشريط الفاتح I والمنطقة H، ويحافظ الشريط القاتم A على نفس الطول
+- يتناقص الشريطان A وI معًا
+- يتناقص الشريط A وحده
+- تتسع المنطقة H
+- تقصر خييطات الميوزين
+C: يتناقص I وH، ولا يتغير A.
+E: يوافق الشريط A طول الخييطات السميكة من الميوزين، وهو طول لا يتغير. تنزلق الخييطات الرقيقة من الأكتين نحو مركز القطعة العضلية: فيتناقص الشريط I (أكتين فقط) والمنطقة H (ميوزين فقط)، وتتقارب الحزوز Z.
 
 [SVT-355] expression | intermediate
 Q: Un ARNm a pour séquence 5'-AUG GCU UGG UAA-3'. Le peptide traduit compte :
@@ -2038,6 +2074,15 @@ Q: Un ARNm a pour séquence 5'-AUG GCU UGG UAA-3'. Le peptide traduit compte :
 - 1 acide aminé
 C: 3 acides aminés.
 E: AUG (méthionine, codon d'initiation), GCU (alanine) et UGG (tryptophane) sont traduits. UAA est un codon stop : il ne code aucun acide aminé et met fin à la traduction.
+AR:
+Q: متتالية ARNm هي: 5'-AUG GCU UGG UAA-3'. يضم الببتيد المترجَم:
+* 3 أحماض أمينية
+- 4 أحماض أمينية
+- 12 حمضًا أمينيًا
+- حمضين أمينيين
+- حمضًا أمينيًا واحدًا
+C: 3 أحماض أمينية.
+E: تُترجم الوحدات الرمزية AUG (الميثيونين، وحدة رمزية للبدء) وGCU (الألانين) وUGG (التريبتوفان). أما UAA فوحدة رمزية للتوقف: لا ترمز لأي حمض أميني وتُنهي الترجمة.
 
 [SVT-356] adn | intermediate
 Q: Une molécule d'ADN double brin contient 30 % d'adénine. Le pourcentage de guanine est :
@@ -2048,6 +2093,15 @@ Q: Une molécule d'ADN double brin contient 30 % d'adénine. Le pourcentage de g
 - 15 %
 C: 20 %.
 E: Par complémentarité, A = T = 30 %, donc A + T = 60 % et G + C = 40 %. Comme G = C, la guanine représente 20 % des bases.
+AR:
+Q: تحتوي جزيئة ADN ثنائية اللولب على 30% من الأدينين. النسبة المئوية للكوانين هي:
+* 20%
+- 30%
+- 40%
+- 70%
+- 15%
+C: 20%.
+E: بفعل التكامل، A = T = 30%، إذن A + T = 60% وG + C = 40%. وبما أن G = C، فإن الكوانين يمثل 20% من القواعد.
 
 [SVT-357] genetique | advanced
 Q: Chez la drosophile, on croise une femelle hétérozygote pour deux gènes liés avec un mâle double récessif. On obtient 40 % [A B], 40 % [a b], 10 % [A b] et 10 % [a B]. La distance entre les deux gènes vaut :
@@ -2058,6 +2112,15 @@ Q: Chez la drosophile, on croise une femelle hétérozygote pour deux gènes li�
 - 50 cM
 C: 20 centimorgans.
 E: C'est un test-cross : les phénotypes recombinés [A b] et [a B] représentent 10 + 10 = 20 % de la descendance, donc la distance est de 20 cM (1 % de recombinés = 1 cM). Les phénotypes parentaux, majoritaires, montrent que la femelle portait A et B sur le même chromosome.
+AR:
+Q: عند ذبابة الخل، نزاوج أنثى مختلفة الاقتران بالنسبة لمورثتين مرتبطتين مع ذكر ثنائي التنحي. نحصل على 40% [A B] و40% [a b] و10% [A b] و10% [a B]. المسافة بين المورثتين هي:
+* 20 cM
+- 10 cM
+- 40 cM
+- 80 cM
+- 50 cM
+C: 20 سنتيمورغان.
+E: يتعلق الأمر بتزاوج اختباري: تمثل المظاهر الخارجية الجديدة التركيب [A b] و[a B] ما مجموعه 10 + 10 = 20% من الخلف، إذن المسافة هي 20 cM (1% من التراكيب الجديدة = 1 cM). وتُبين المظاهر الأبوية، وهي الغالبة، أن الأنثى كانت تحمل A وB على نفس الصبغي.
 
 [SVT-358] genetique-humaine | intermediate
 Q: Dans une famille, deux parents sains ont une fille atteinte d'une maladie héréditaire. L'allèle responsable est :
@@ -2068,6 +2131,15 @@ Q: Dans une famille, deux parents sains ont une fille atteinte d'une maladie hé
 - Porté par le chromosome Y
 C: Récessif et autosomique.
 E: Des parents sains qui ont un enfant atteint sont porteurs d'un allèle récessif. S'il était porté par X, la fille atteinte (Xᵃ Xᵃ) aurait reçu un Xᵃ de son père, qui serait atteint (Xᵃ Y) : or il est sain, donc le gène est autosomique. Une fille ne porte pas de chromosome Y.
+AR:
+Q: في عائلة، أنجب أبوان سليمان بنتًا مصابة بمرض وراثي. الحليل المسؤول:
+* متنحٍّ وغير مرتبط بالجنس (محمول على صبغي لاجنسي)
+- سائد وغير مرتبط بالجنس
+- متنحٍّ ومرتبط بالصبغي X
+- سائد ومرتبط بالصبغي X
+- محمول على الصبغي Y
+C: متنحٍّ وغير مرتبط بالجنس.
+E: الأبوان السليمان اللذان ينجبان طفلًا مصابًا يحملان حليلًا متنحيًا. لو كان محمولًا على X، لكانت البنت المصابة (Xᵃ Xᵃ) قد ورثت Xᵃ من أبيها، فيكون مصابًا (Xᵃ Y)؛ والحال أنه سليم، إذن المورثة محمولة على صبغي لاجنسي. ثم إن البنت لا تحمل الصبغي Y.
 
 [SVT-359] genetique-populations | intermediate
 Q: Dans une population en équilibre de Hardy-Weinberg, 1 personne sur 10 000 est atteinte d'une maladie autosomique récessive. La fréquence des hétérozygotes est d'environ :
@@ -2078,6 +2150,15 @@ Q: Dans une population en équilibre de Hardy-Weinberg, 1 personne sur 10 000 es
 - 10 %
 C: Environ 2 %.
 E: Les malades sont homozygotes récessifs : q² = 1/10 000, donc q = 0,01 et p = 0,99. La fréquence des hétérozygotes vaut 2pq = 2 × 0,99 × 0,01 ≈ 0,02, soit environ 1 personne sur 50.
+AR:
+Q: في ساكنة في حالة توازن هاردي-واينبرغ، يصاب شخص واحد من كل 10 000 بمرض متنحٍّ غير مرتبط بالجنس. تردد الأفراد مختلفي الاقتران يقارب:
+* 2%
+- 1%
+- 0,01%
+- 0,5%
+- 10%
+C: حوالي 2%.
+E: المصابون متشابهو الاقتران متنحون: q² = 1/10 000، إذن q = 0,01 وp = 0,99. تردد مختلفي الاقتران هو 2pq = 2 × 0,99 × 0,01 ≈ 0,02، أي حوالي شخص واحد من كل 50.
 
 [SVT-360] immunologie | intermediate
 Q: Les cellules qui sécrètent les anticorps sont :
@@ -2088,6 +2169,15 @@ Q: Les cellules qui sécrètent les anticorps sont :
 - Les granulocytes neutrophiles
 C: Les plasmocytes.
 E: Après reconnaissance de l'antigène et activation (stimulée par les interleukines des LT4), les lymphocytes B se multiplient et se différencient en plasmocytes, qui sécrètent les anticorps, et en LB mémoire. Les LT cytotoxiques détruisent les cellules infectées ; les macrophages phagocytent et présentent l'antigène.
+AR:
+Q: الخلايا التي تفرز المضادات هي:
+* البلازميات، الناتجة عن تمايز اللمفاويات B
+- اللمفاويات T السامة
+- البلعميات الكبيرة
+- اللمفاويات T المساعدة (T4)
+- المحببات المتعادلة
+C: البلازميات.
+E: بعد التعرف على مولد المضاد والتنشيط (الذي تحفزه الأنترلوكينات المفرزة من طرف LT4)، تتكاثر اللمفاويات B وتتمايز إلى بلازميات تفرز المضادات، وإلى LB ذاكرة. تُدمّر اللمفاويات T السامة الخلايا المعفنة؛ أما البلعميات الكبيرة فتبلع مولد المضاد وتعرضه.
 
 [SVT-361] immunologie | advanced
 Q: L'infection par le VIH conduit à un déficit immunitaire surtout parce que le virus détruit :
@@ -2098,6 +2188,15 @@ Q: L'infection par le VIH conduit à un déficit immunitaire surtout parce que l
 - Uniquement les cellules de la moelle osseuse
 C: Les lymphocytes T4.
 E: Le VIH infecte les cellules qui portent le récepteur CD4, surtout les LT4. Or les LT4 sécrètent les interleukines qui activent les lymphocytes B et T8 : leur chute affaiblit les deux réponses spécifiques. Au stade sida, des maladies opportunistes apparaissent.
+AR:
+Q: يؤدي التعفن بفيروس VIH إلى نقص مناعي أساسًا لأن الفيروس يُدمّر:
+* اللمفاويات T4، التي تنشط في آن واحد الاستجابة الخلطية والاستجابة الخلوية
+- الكريات الحمراء
+- البلازميات فقط
+- الصفيحات الدموية
+- خلايا النخاع العظمي فقط
+C: اللمفاويات T4.
+E: يعفّن VIH الخلايا الحاملة للمستقبل CD4، وخاصة LT4. والحال أن LT4 تفرز الأنترلوكينات التي تنشط اللمفاويات B وT8: لذا فإن تناقصها يُضعف الاستجابتين النوعيتين معًا. وفي مرحلة السيدا تظهر الأمراض الانتهازية.
 
 [SVT-362] geologie | intermediate
 Q: Dans une chaîne de collision, la présence de granites d'anatexie traduit :
@@ -2108,3 +2207,12 @@ Q: Dans une chaîne de collision, la présence de granites d'anatexie traduit :
 - Le refroidissement rapide d'une lave basaltique en surface
 C: Une fusion partielle de la croûte.
 E: L'épaississement de la croûte lors de la collision élève la température. Au-delà du métamorphisme de haut degré (migmatites), la croûte fond partiellement (anatexie) : le magma granitique formé cristallise lentement en profondeur. Le métamorphisme haute pression – basse température caractérise plutôt la subduction.
+AR:
+Q: في سلسلة اصطدام، يدل وجود غرانيت الأناتيكسي على:
+* الانصهار الجزئي للقشرة القارية المتضخمة، التي بلغت درجة حرارة مرتفعة
+- تحول ضغط مرتفع – حرارة منخفضة
+- ترسب بحري عميق
+- تموضع أوفيوليت
+- التبرد السريع لحمم بازلتية على السطح
+C: انصهار جزئي للقشرة.
+E: يرفع تضخم القشرة أثناء الاصطدام درجة الحرارة. وبعد التحول ذي الدرجة العالية (الميغماتيت)، تنصهر القشرة جزئيًا (الأناتيكسي): فتتبلور الصهارة الغرانيتية المتكونة ببطء في العمق. أما تحول ضغط مرتفع – حرارة منخفضة فيميز بالأحرى مناطق الطمر.

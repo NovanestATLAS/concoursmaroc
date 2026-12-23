@@ -2065,6 +2065,15 @@ Q: Une onde progressive sinusoïdale de fréquence $N = 50\ \mathrm{Hz}$ se prop
 - Avec des fréquences différentes
 C: En opposition de phase.
 E: $\lambda = \frac{v}{N} = \frac{10}{50} = 0{,}20\ \mathrm{m}$. Alors $\frac{d}{\lambda} = \frac{0{,}30}{0{,}20} = 1{,}5$ : la distance vaut un nombre impair de demi-longueurs d'onde ($3 \times \frac{\lambda}{2}$), les deux points vibrent en opposition de phase.
+AR:
+Q: تنتشر موجة متوالية جيبية ترددها $N = 50\ \mathrm{Hz}$ على طول حبل بسرعة $v = 10\ \mathrm{m \cdot s^{-1}}$. نقطتان من الحبل تفصل بينهما مسافة $d = 30\ \mathrm{cm}$ تهتزان:
+* على تعاكس في الطور
+- على توافق في الطور
+- على تربيع في الطور
+- بوسعين مختلفين
+- بترددين مختلفين
+C: على تعاكس في الطور.
+E: $\lambda = \frac{v}{N} = \frac{10}{50} = 0{,}20\ \mathrm{m}$. إذن $\frac{d}{\lambda} = \frac{0{,}30}{0{,}20} = 1{,}5$: المسافة تساوي عددًا فرديًا من أنصاف طول الموجة ($3 \times \frac{\lambda}{2}$)، فتهتز النقطتان على تعاكس في الطور.
 
 [PHY-352] ondes-lumineuses | intermediate
 Q: Une radiation de longueur d'onde $\lambda_0 = 600\ \mathrm{nm}$ dans le vide pénètre dans un verre d'indice $n = 1{,}5$. Dans le verre :
@@ -2075,6 +2084,15 @@ Q: Une radiation de longueur d'onde $\lambda_0 = 600\ \mathrm{nm}$ dans le vide 
 - Sa célérité est multipliée par 1,5
 C: Même fréquence, $\lambda = 400\ \mathrm{nm}$.
 E: La fréquence est imposée par la source et ne dépend pas du milieu. La célérité devient $v = \frac{c}{n}$, donc $\lambda = \frac{v}{\nu} = \frac{\lambda_0}{n} = \frac{600}{1{,}5} = 400\ \mathrm{nm}$.
+AR:
+Q: يدخل إشعاع طول موجته في الفراغ $\lambda_0 = 600\ \mathrm{nm}$ إلى زجاج معامل انكساره $n = 1{,}5$. داخل الزجاج:
+* لا يتغير تردده ويصبح طول موجته $400\ \mathrm{nm}$
+- لا يتغير تردده ويصبح طول موجته $900\ \mathrm{nm}$
+- يُقسم تردده على 1,5 ولا يتغير طول موجته
+- يُقسم تردده وطول موجته على 1,5
+- تُضرب سرعة انتشاره في 1,5
+C: نفس التردد، و$\lambda = 400\ \mathrm{nm}$.
+E: يفرض المنبع التردد، فلا يتعلق بوسط الانتشار. تصبح السرعة $v = \frac{c}{n}$، إذن $\lambda = \frac{v}{\nu} = \frac{\lambda_0}{n} = \frac{600}{1{,}5} = 400\ \mathrm{nm}$.
 
 [PHY-353] nucleaire | intermediate
 Q: L'activité d'un échantillon radioactif passe de $8{,}0 \times 10^{6}\ \mathrm{Bq}$ à $1{,}0 \times 10^{6}\ \mathrm{Bq}$ en 24 heures. La demi-vie du radionucléide vaut :
@@ -2085,6 +2103,15 @@ Q: L'activité d'un échantillon radioactif passe de $8{,}0 \times 10^{6}\ \math
 - 24 heures
 C: $t_{1/2} = 8\ \mathrm{h}$.
 E: L'activité est divisée par $8 = 2^3$ : trois demi-vies se sont écoulées en 24 heures, donc $t_{1/2} = \frac{24}{3} = 8\ \mathrm{h}$.
+AR:
+Q: ينتقل نشاط عينة مشعة من $8{,}0 \times 10^{6}\ \mathrm{Bq}$ إلى $1{,}0 \times 10^{6}\ \mathrm{Bq}$ خلال 24 ساعة. عمر النصف للنويدة المشعة هو:
+* 8 ساعات
+- 3 ساعات
+- 12 ساعة
+- 6 ساعات
+- 24 ساعة
+C: $t_{1/2} = 8\ \mathrm{h}$.
+E: قُسم النشاط على $8 = 2^3$: أي انقضت ثلاثة أعمار نصف خلال 24 ساعة، إذن $t_{1/2} = \frac{24}{3} = 8\ \mathrm{h}$.
 
 [PHY-354] nucleaire | advanced
 Q: Le défaut de masse du noyau d'hélium 4 vaut $\Delta m = 0{,}0304\ \mathrm{u}$. Avec $1\ \mathrm{u} = 931{,}5\ \mathrm{MeV}/c^2$, son énergie de liaison par nucléon vaut environ :
@@ -2095,6 +2122,15 @@ Q: Le défaut de masse du noyau d'hélium 4 vaut $\Delta m = 0{,}0304\ \mathrm{u
 - $0{,}76\ \mathrm{MeV}$
 C: Environ $7{,}1\ \mathrm{MeV}$ par nucléon.
 E: $E_\ell = \Delta m \cdot c^2 = 0{,}0304 \times 931{,}5 \approx 28{,}3\ \mathrm{MeV}$. Le noyau compte $A = 4$ nucléons : $\frac{E_\ell}{A} \approx 7{,}1\ \mathrm{MeV}$ par nucléon. $28\ \mathrm{MeV}$ est l'énergie de liaison totale.
+AR:
+Q: النقص الكتلي لنواة الهيليوم 4 هو $\Delta m = 0{,}0304\ \mathrm{u}$. علمًا أن $1\ \mathrm{u} = 931{,}5\ \mathrm{MeV}/c^2$، فإن طاقة الربط بالنسبة لنوية تقارب:
+* $7{,}1\ \mathrm{MeV}$
+- $28\ \mathrm{MeV}$
+- $14\ \mathrm{MeV}$
+- $3{,}5\ \mathrm{MeV}$
+- $0{,}76\ \mathrm{MeV}$
+C: حوالي $7{,}1\ \mathrm{MeV}$ لكل نوية.
+E: $E_\ell = \Delta m \cdot c^2 = 0{,}0304 \times 931{,}5 \approx 28{,}3\ \mathrm{MeV}$. تضم النواة $A = 4$ نويات: $\frac{E_\ell}{A} \approx 7{,}1\ \mathrm{MeV}$ لكل نوية. أما $28\ \mathrm{MeV}$ فهي طاقة الربط الكلية.
 
 [PHY-355] electricite-rc | intermediate
 Q: Un condensateur de capacité $C = 10\ \mu\mathrm{F}$, initialement déchargé, se charge à travers un conducteur ohmique $R = 1{,}0\ \mathrm{k\Omega}$ sous une tension $E = 6{,}0\ \mathrm{V}$. À l'instant $t = \tau$, la tension aux bornes du condensateur vaut environ :
@@ -2105,6 +2141,15 @@ Q: Un condensateur de capacité $C = 10\ \mu\mathrm{F}$, initialement déchargé
 - $5{,}7\ \mathrm{V}$
 C: $u_C(\tau) \approx 0{,}63\,E \approx 3{,}8\ \mathrm{V}$.
 E: $\tau = RC = 10\ \mathrm{ms}$ et $u_C(t) = E\left(1 - e^{-t/\tau}\right)$. À $t = \tau$ : $u_C = E\,(1 - e^{-1}) \approx 0{,}63 \times 6{,}0 \approx 3{,}8\ \mathrm{V}$. $5{,}7\ \mathrm{V}$ correspond à $t = 3\tau$ (95 %) et $2{,}2\ \mathrm{V}$ à la décharge ($0{,}37\,E$).
+AR:
+Q: يُشحن مكثف سعته $C = 10\ \mu\mathrm{F}$، غير مشحون بدئيًا، عبر موصل أومي $R = 1{,}0\ \mathrm{k\Omega}$ تحت توتر $E = 6{,}0\ \mathrm{V}$. عند اللحظة $t = \tau$، يقارب التوتر بين مربطي المكثف:
+* $3{,}8\ \mathrm{V}$
+- $6{,}0\ \mathrm{V}$
+- $3{,}0\ \mathrm{V}$
+- $2{,}2\ \mathrm{V}$
+- $5{,}7\ \mathrm{V}$
+C: $u_C(\tau) \approx 0{,}63\,E \approx 3{,}8\ \mathrm{V}$.
+E: $\tau = RC = 10\ \mathrm{ms}$ و$u_C(t) = E\left(1 - e^{-t/\tau}\right)$. عند $t = \tau$: $u_C = E\,(1 - e^{-1}) \approx 0{,}63 \times 6{,}0 \approx 3{,}8\ \mathrm{V}$. توافق القيمة $5{,}7\ \mathrm{V}$ اللحظة $t = 3\tau$ (95%)، وتوافق $2{,}2\ \mathrm{V}$ التفريغ ($0{,}37\,E$).
 
 [PHY-356] electricite-rl | intermediate
 Q: Le courant dans une bobine d'inductance $L = 0{,}50\ \mathrm{H}$ et de résistance négligeable croît linéairement de $0$ à $0{,}20\ \mathrm{A}$ en $10\ \mathrm{ms}$. La tension aux bornes de la bobine vaut :
@@ -2115,9 +2160,27 @@ Q: Le courant dans une bobine d'inductance $L = 0{,}50\ \mathrm{H}$ et de résis
 - $0\ \mathrm{V}$
 C: $u = L\,\frac{di}{dt} = 10\ \mathrm{V}$.
 E: $\frac{di}{dt} = \frac{0{,}20}{0{,}010} = 20\ \mathrm{A \cdot s^{-1}}$, donc $u = L\,\frac{di}{dt} = 0{,}50 \times 20 = 10\ \mathrm{V}$. La tension serait nulle seulement en régime permanent (courant constant).
+AR:
+Q: يتزايد التيار في وشيعة معامل تحريضها $L = 0{,}50\ \mathrm{H}$ ومقاومتها مهملة تزايدًا خطيًا من $0$ إلى $0{,}20\ \mathrm{A}$ خلال $10\ \mathrm{ms}$. التوتر بين مربطي الوشيعة هو:
+* $10\ \mathrm{V}$
+- $1{,}0\ \mathrm{V}$
+- $0{,}10\ \mathrm{V}$
+- $100\ \mathrm{V}$
+- $0\ \mathrm{V}$
+C: $u = L\,\frac{di}{dt} = 10\ \mathrm{V}$.
+E: $\frac{di}{dt} = \frac{0{,}20}{0{,}010} = 20\ \mathrm{A \cdot s^{-1}}$، إذن $u = L\,\frac{di}{dt} = 0{,}50 \times 20 = 10\ \mathrm{V}$. لا ينعدم التوتر إلا في النظام الدائم (تيار ثابت).
 
 [PHY-357] electricite-rlc | intermediate
 Q: Un circuit idéal est formé d'une bobine $L = 0{,}10\ \mathrm{H}$ et d'un condensateur $C = 10\ \mu\mathrm{F}$. La période propre des oscillations électriques vaut environ :
+* $6{,}3\ \mathrm{ms}$
+- $1{,}0\ \mathrm{ms}$
+- $63\ \mathrm{ms}$
+- $2{,}0\ \mathrm{ms}$
+- $0{,}63\ \mathrm{ms}$
+C: $T_0 \approx 6{,}3\ \mathrm{ms}$.
+E: $T_0 = 2\pi\sqrt{LC} = 2\pi\sqrt{0{,}10 \times 10 \times 10^{-6}} = 2\pi \times 10^{-3} \approx 6{,}3 \times 10^{-3}\ \mathrm{s}$.
+AR:
+Q: تتكون دارة مثالية من وشيعة $L = 0{,}10\ \mathrm{H}$ ومكثف $C = 10\ \mu\mathrm{F}$. الدور الخاص للتذبذبات الكهربائية يقارب:
 * $6{,}3\ \mathrm{ms}$
 - $1{,}0\ \mathrm{ms}$
 - $63\ \mathrm{ms}$
@@ -2135,6 +2198,15 @@ Q: Un solide glisse sans frottement sur un plan incliné d'un angle $\alpha = 30
 - Elle dépend de la masse du solide
 C: $a = g\sin\alpha = 5{,}0\ \mathrm{m \cdot s^{-2}}$.
 E: La deuxième loi de Newton projetée sur la ligne de plus grande pente donne $m\,a = m\,g\sin\alpha$ (la réaction du plan lui est perpendiculaire). D'où $a = 10 \times 0{,}5 = 5{,}0\ \mathrm{m \cdot s^{-2}}$, quelle que soit la masse. $8{,}7$ serait $g\cos\alpha$.
+AR:
+Q: ينزلق جسم صلب دون احتكاك على مستوى مائل بزاوية $\alpha = 30^\circ$ بالنسبة للمستوى الأفقي ($g = 10\ \mathrm{m \cdot s^{-2}}$). تسارعه هو:
+* $5{,}0\ \mathrm{m \cdot s^{-2}}$
+- $10\ \mathrm{m \cdot s^{-2}}$
+- $8{,}7\ \mathrm{m \cdot s^{-2}}$
+- $2{,}5\ \mathrm{m \cdot s^{-2}}$
+- يتعلق بكتلة الجسم الصلب
+C: $a = g\sin\alpha = 5{,}0\ \mathrm{m \cdot s^{-2}}$.
+E: بإسقاط القانون الثاني لنيوتن على خط الميل الأكبر نحصل على $m\,a = m\,g\sin\alpha$ (تأثير المستوى عمودي عليه). ومنه $a = 10 \times 0{,}5 = 5{,}0\ \mathrm{m \cdot s^{-2}}$، كيفما كانت الكتلة. القيمة $8{,}7$ توافق $g\cos\alpha$.
 
 [PHY-359] mecanique-projectile | advanced
 Q: Un projectile est lancé depuis le sol avec une vitesse $v_0 = 20\ \mathrm{m \cdot s^{-1}}$ faisant un angle de $30^\circ$ avec l'horizontale. Frottements négligés, $g = 10\ \mathrm{m \cdot s^{-2}}$. La hauteur maximale atteinte vaut :
@@ -2145,6 +2217,15 @@ Q: Un projectile est lancé depuis le sol avec une vitesse $v_0 = 20\ \mathrm{m 
 - $2{,}5\ \mathrm{m}$
 C: $h = 5{,}0\ \mathrm{m}$.
 E: Au sommet, la composante verticale de la vitesse s'annule : $h = \frac{(v_0\sin\alpha)^2}{2g} = \frac{(20 \times 0{,}5)^2}{20} = 5{,}0\ \mathrm{m}$. $20\ \mathrm{m}$ serait la hauteur atteinte par un tir vertical.
+AR:
+Q: يُقذف جسم من سطح الأرض بسرعة $v_0 = 20\ \mathrm{m \cdot s^{-1}}$ تكوّن زاوية $30^\circ$ مع المستوى الأفقي. نهمل الاحتكاكات، و$g = 10\ \mathrm{m \cdot s^{-2}}$. الارتفاع الأقصى المحصل عليه هو:
+* $5{,}0\ \mathrm{m}$
+- $10\ \mathrm{m}$
+- $20\ \mathrm{m}$
+- $15\ \mathrm{m}$
+- $2{,}5\ \mathrm{m}$
+C: $h = 5{,}0\ \mathrm{m}$.
+E: عند القمة، تنعدم المركبة الرأسية للسرعة: $h = \frac{(v_0\sin\alpha)^2}{2g} = \frac{(20 \times 0{,}5)^2}{20} = 5{,}0\ \mathrm{m}$. أما $20\ \mathrm{m}$ فهو الارتفاع الذي يبلغه قذف رأسي.
 
 [PHY-360] mecanique-satellites | advanced
 Q: Un satellite décrit une orbite circulaire autour de la Terre. Si le rayon de l'orbite est multiplié par 4, sa période de révolution est :
@@ -2155,6 +2236,15 @@ Q: Un satellite décrit une orbite circulaire autour de la Terre. Si le rayon de
 - Inchangée
 C: Multipliée par 8.
 E: D'après la troisième loi de Kepler, $\frac{T^2}{r^3} = \frac{4\pi^2}{G M_T}$ est constant. Si $r$ est multiplié par 4, $r^3$ l'est par 64, donc $T^2$ par 64 et $T$ par $\sqrt{64} = 8$.
+AR:
+Q: يدور قمر اصطناعي في مدار دائري حول الأرض. إذا ضُرب شعاع المدار في 4، فإن دوره:
+* يُضرب في 8
+- يُضرب في 4
+- يُضرب في 2
+- يُضرب في 16
+- لا يتغير
+C: يُضرب في 8.
+E: حسب القانون الثالث لكيبلر، $\frac{T^2}{r^3} = \frac{4\pi^2}{G M_T}$ ثابت. إذا ضُرب $r$ في 4، يُضرب $r^3$ في 64، إذن يُضرب $T^2$ في 64 و$T$ في $\sqrt{64} = 8$.
 
 [PHY-361] oscillateurs | intermediate
 Q: Un pendule élastique horizontal (ressort de raideur $K$, solide de masse $m$) oscille sans frottement avec la période $T_0$. On remplace le solide par un solide de masse $4m$. La nouvelle période vaut :
@@ -2165,6 +2255,15 @@ Q: Un pendule élastique horizontal (ressort de raideur $K$, solide de masse $m$
 - $16T_0$
 C: $2T_0$.
 E: $T_0 = 2\pi\sqrt{\frac{m}{K}}$ : multiplier la masse par 4 multiplie la période par $\sqrt{4} = 2$. L'amplitude, elle, n'intervient pas.
+AR:
+Q: يتذبذب نواس مرن أفقي (نابض صلابته $K$، وجسم صلب كتلته $m$) دون احتكاك بالدور $T_0$. نعوض الجسم الصلب بجسم كتلته $4m$. الدور الجديد هو:
+* $2T_0$
+- $4T_0$
+- $\frac{T_0}{2}$
+- $T_0$
+- $16T_0$
+C: $2T_0$.
+E: $T_0 = 2\pi\sqrt{\frac{m}{K}}$: ضرب الكتلة في 4 يضرب الدور في $\sqrt{4} = 2$. أما الوسع فلا يتدخل.
 
 [PHY-362] ondes | beginner
 Q: Une onde ultrasonore de fréquence $40\ \mathrm{kHz}$ se propage dans l'air à $340\ \mathrm{m \cdot s^{-1}}$. Sa longueur d'onde vaut :
@@ -2175,3 +2274,12 @@ Q: Une onde ultrasonore de fréquence $40\ \mathrm{kHz}$ se propage dans l'air �
 - $1{,}2\ \mathrm{mm}$
 C: $\lambda = 8{,}5\ \mathrm{mm}$.
 E: $\lambda = \frac{v}{N} = \frac{340}{40 \times 10^{3}} = 8{,}5 \times 10^{-3}\ \mathrm{m}$, soit $8{,}5\ \mathrm{mm}$.
+AR:
+Q: تنتشر موجة فوق صوتية ترددها $40\ \mathrm{kHz}$ في الهواء بسرعة $340\ \mathrm{m \cdot s^{-1}}$. طول موجتها هو:
+* $8{,}5\ \mathrm{mm}$
+- $85\ \mathrm{mm}$
+- $0{,}85\ \mathrm{mm}$
+- $8{,}5\ \mathrm{m}$
+- $1{,}2\ \mathrm{mm}$
+C: $\lambda = 8{,}5\ \mathrm{mm}$.
+E: $\lambda = \frac{v}{N} = \frac{340}{40 \times 10^{3}} = 8{,}5 \times 10^{-3}\ \mathrm{m}$، أي $8{,}5\ \mathrm{mm}$.

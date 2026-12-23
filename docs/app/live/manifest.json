@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": 1,
- "version": "2026-12-21-bf270838",
+ "version": "2026-12-21-b4bcb1b1",
  "updated": "2026-12-21",
  "needs": [
   "js/annuaire.js",
@@ -17,9 +17,9 @@
  ],
  "packs": {
   "core": {
-   "file": "packs/core.9532f00624d9.json",
-   "sha256": "9532f00624d97bc04b94247dff86daeb94d147423ce06ad6ffde2583cf422a9c",
-   "bytes": 834632,
+   "file": "packs/core.177f2c5051eb.json",
+   "sha256": "177f2c5051eb19e2c6fb42870593236d316646ab18df35ca9478961babd1aac0",
+   "bytes": 835273,
    "files": 8,
    "prefixes": [
     "data/",
@@ -27,9 +27,9 @@
    ]
   },
   "questions": {
-   "file": "packs/questions.b82d05bddcaa.json",
-   "sha256": "b82d05bddcaad7b582dd1f76b03b6a099ed0676515a9d5a246a7e0e6ead65e0e",
-   "bytes": 2393015,
+   "file": "packs/questions.93297611c22d.json",
+   "sha256": "93297611c22db9e93ce9d25ff53b220e3b9cf1604fdf578d63da6060841f2019",
+   "bytes": 2429461,
    "files": 18,
    "prefixes": [
     "data/questions/"
@@ -45,9 +45,9 @@
    ]
   },
   "pages-ar": {
-   "file": "packs/pages-ar.878714021630.json",
-   "sha256": "8787140216308cf4b3c2c613a3f41ba79e6185e68312d35f5206ffcba2da82ea",
-   "bytes": 1612175,
+   "file": "packs/pages-ar.a4e7fdd6d819.json",
+   "sha256": "a4e7fdd6d81953cf22ee5ce2c467dd14814045a238ffdb742ad6a3c294d6cee0",
+   "bytes": 1613005,
    "files": 67,
    "prefixes": [
     "pages/ar/"
