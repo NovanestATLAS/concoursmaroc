@@ -2025,7 +2025,7 @@ Q: وُضعت خمائر في وسط غني بالكليكوز ومحروم من
 - توقفًا تامًا لإنتاج ATP
 - استهلاكًا لـCO₂
 C: تخمر كحولي.
-E: في غياب ثنائي الأكسجين، تُنجز الخمائر التخمر الكحولي: $C_6H_{12}O_6 \rightarrow 2\,C_2H_5OH + 2\,CO_2$. وحده انحلال الكليكوز يُنتج ATP (2 لكل جزيئة كليكوز)؛ ويظل الإيثانول محتفظًا بقدر كبير من الطاقة. أما التخمر اللبني (العضلة، البكتيريا اللبنية) فيُعطي حمض اللبن دون CO₂.
+E: في غياب ثنائي الأكسجين، تُنجز الخمائر التخمر الكحولي: ${C_6H_{12}O_6 \rightarrow 2\,C_2H_5OH + 2\,CO_2}$. وحده انحلال الكليكوز يُنتج ATP (2 لكل جزيئة كليكوز)؛ ويظل الإيثانول محتفظًا بقدر كبير من الطاقة. أما التخمر اللبني (العضلة، البكتيريا اللبنية) فيُعطي حمض اللبن دون CO₂.
 
 [SVT-353] muscle | intermediate
 Q: Lors de la contraction du muscle strié squelettique, les ions Ca²⁺ libérés par le réticulum sarcoplasmique :
@@ -2075,7 +2075,7 @@ Q: Un ARNm a pour séquence 5'-AUG GCU UGG UAA-3'. Le peptide traduit compte :
 C: 3 acides aminés.
 E: AUG (méthionine, codon d'initiation), GCU (alanine) et UGG (tryptophane) sont traduits. UAA est un codon stop : il ne code aucun acide aminé et met fin à la traduction.
 AR:
-Q: متتالية ARNm هي: $5'\text{-AUG GCU UGG UAA-}3'$. يضم الببتيد المترجَم:
+Q: متتالية ARNm هي: ${5'\text{-AUG GCU UGG UAA-}3'}$. يضم الببتيد المترجَم:
 * 3 أحماض أمينية
 - 4 أحماض أمينية
 - 12 حمضًا أمينيًا
@@ -2101,7 +2101,7 @@ Q: تحتوي جزيئة ADN ثنائية اللولب على 30% من الأد�
 - 70%
 - 15%
 C: 20%.
-E: بفعل التكامل، $A = T = 30\,\%$، إذن $A + T = 60\,\%$ و$G + C = 40\,\%$. وبما أن $G = C$، فإن الكوانين يمثل 20% من القواعد.
+E: بفعل التكامل، ${A = T = 30\,\%}$، إذن ${A + T = 60\,\%}$ و${G + C = 40\,\%}$. وبما أن ${G = C}$، فإن الكوانين يمثل 20% من القواعد.
 
 [SVT-357] genetique | advanced
 Q: Chez la drosophile, on croise une femelle hétérozygote pour deux gènes liés avec un mâle double récessif. On obtient 40 % [A B], 40 % [a b], 10 % [A b] et 10 % [a B]. La distance entre les deux gènes vaut :
@@ -2113,14 +2113,14 @@ Q: Chez la drosophile, on croise une femelle hétérozygote pour deux gènes li�
 C: 20 centimorgans.
 E: C'est un test-cross : les phénotypes recombinés [A b] et [a B] représentent 10 + 10 = 20 % de la descendance, donc la distance est de 20 cM (1 % de recombinés = 1 cM). Les phénotypes parentaux, majoritaires, montrent que la femelle portait A et B sur le même chromosome.
 AR:
-Q: عند ذبابة الخل، نزاوج أنثى مختلفة الاقتران بالنسبة لمورثتين مرتبطتين مع ذكر ثنائي التنحي. نحصل على: $[A\,B]$ بنسبة 40%، و$[a\,b]$ بنسبة 40%، و$[A\,b]$ بنسبة 10%، و$[a\,B]$ بنسبة 10%. المسافة بين المورثتين هي:
+Q: عند ذبابة الخل، نزاوج أنثى مختلفة الاقتران بالنسبة لمورثتين مرتبطتين مع ذكر ثنائي التنحي. نحصل على: ${[A\,B]}$ بنسبة 40%، و${[a\,b]}$ بنسبة 40%، و${[A\,b]}$ بنسبة 10%، و${[a\,B]}$ بنسبة 10%. المسافة بين المورثتين هي:
 * $20\ \mathrm{cM}$
 - $10\ \mathrm{cM}$
 - $40\ \mathrm{cM}$
 - $80\ \mathrm{cM}$
 - $50\ \mathrm{cM}$
 C: 20 سنتيمورغان.
-E: يتعلق الأمر بتزاوج اختباري: تمثل المظاهر الخارجية الجديدة التركيب $[A\,b]$ و$[a\,B]$ ما مجموعه 10 + 10 = 20% من الخلف، إذن المسافة هي $20\ \mathrm{cM}$ (1% من التراكيب الجديدة يوافق $1\ \mathrm{cM}$). وتُبين المظاهر الأبوية، وهي الغالبة، أن الأنثى كانت تحمل A وB على نفس الصبغي.
+E: يتعلق الأمر بتزاوج اختباري: تمثل المظاهر الخارجية الجديدة التركيب ${[A\,b]}$ و${[a\,B]}$ ما مجموعه 10 + 10 = 20% من الخلف، إذن المسافة هي ${20\ \mathrm{cM}}$ (1% من التراكيب الجديدة يوافق ${1\ \mathrm{cM}}$). وتُبين المظاهر الأبوية، وهي الغالبة، أن الأنثى كانت تحمل A وB على نفس الصبغي.
 
 [SVT-358] genetique-humaine | intermediate
 Q: Dans une famille, deux parents sains ont une fille atteinte d'une maladie héréditaire. L'allèle responsable est :
@@ -2139,7 +2139,7 @@ Q: في عائلة، أنجب أبوان سليمان بنتًا مصابة بم
 - سائد ومرتبط بالصبغي X
 - محمول على الصبغي Y
 C: متنحٍّ وغير مرتبط بالجنس.
-E: الأبوان السليمان اللذان ينجبان طفلًا مصابًا يحملان حليلًا متنحيًا. لو كان محمولًا على X، لكانت البنت المصابة ($X^a X^a$) قد ورثت Xᵃ من أبيها، فيكون مصابًا ($X^a Y$)؛ والحال أنه سليم، إذن المورثة محمولة على صبغي لاجنسي. ثم إن البنت لا تحمل الصبغي Y.
+E: الأبوان السليمان اللذان ينجبان طفلًا مصابًا يحملان حليلًا متنحيًا. لو كان محمولًا على X، لكانت البنت المصابة (${X^a X^a}$) قد ورثت Xᵃ من أبيها، فيكون مصابًا (${X^a Y}$)؛ والحال أنه سليم، إذن المورثة محمولة على صبغي لاجنسي. ثم إن البنت لا تحمل الصبغي Y.
 
 [SVT-359] genetique-populations | intermediate
 Q: Dans une population en équilibre de Hardy-Weinberg, 1 personne sur 10 000 est atteinte d'une maladie autosomique récessive. La fréquence des hétérozygotes est d'environ :
@@ -2158,7 +2158,7 @@ Q: في ساكنة في حالة توازن هاردي-واينبرغ، يصاب
 - 0,5%
 - 10%
 C: حوالي 2%.
-E: المصابون متشابهو الاقتران متنحون: $q^2 = \frac{1}{10\,000}$، إذن $q = 0{,}01$ و$p = 0{,}99$. تردد مختلفي الاقتران هو $2pq = 2 \times 0{,}99 \times 0{,}01 \approx 0{,}02$، أي حوالي شخص واحد من كل 50.
+E: المصابون متشابهو الاقتران متنحون: ${q^2 = \frac{1}{10\,000}}$، إذن ${q = 0{,}01}$ و${p = 0{,}99}$. تردد مختلفي الاقتران هو ${2pq = 2 \times 0{,}99 \times 0{,}01 \approx 0{,}02}$، أي حوالي شخص واحد من كل 50.
 
 [SVT-360] immunologie | intermediate
 Q: Les cellules qui sécrètent les anticorps sont :

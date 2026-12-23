@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": 1,
- "version": "2026-12-21-ce6d4a23",
+ "version": "2026-12-21-d21aa8ae",
  "updated": "2026-12-21",
  "needs": [
   "js/annuaire.js",
@@ -27,9 +27,9 @@
    ]
   },
   "questions": {
-   "file": "packs/questions.361c55a15945.json",
-   "sha256": "361c55a159455c8ae40085f58340fb28ce0718fa189222eecb0e14aaa79a2f42",
-   "bytes": 2429910,
+   "file": "packs/questions.511537512366.json",
+   "sha256": "51153751236682b2bf45e841350c84e536944734323792a01fe6d36cdf7c9b81",
+   "bytes": 2430534,
    "files": 18,
    "prefixes": [
     "data/questions/"
@@ -45,9 +45,9 @@
    ]
   },
   "pages-ar": {
-   "file": "packs/pages-ar.c46f256b13fd.json",
-   "sha256": "c46f256b13fd3278708eb3cbd86d7ef089cf9a41bb0f79c6393ca9a9cc1610fc",
-   "bytes": 1634767,
+   "file": "packs/pages-ar.98b1ceeddde4.json",
+   "sha256": "98b1ceeddde4bd83328d9993aaf2e52fa8df405f02cdc730017293d92066d381",
+   "bytes": 1635097,
    "files": 67,
    "prefixes": [
     "pages/ar/"

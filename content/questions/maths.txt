@@ -2566,14 +2566,14 @@ Q: La suite $(u_n)$ est définie par $u_0 = 2$ et $u_{n+1} = \frac{1}{2}u_n + 3$
 C: $v_{n+1} = \frac{1}{2}v_n$ et $\lim u_n = 6$.
 E: $v_{n+1} = u_{n+1} - 6 = \frac{1}{2}u_n - 3 = \frac{1}{2}(u_n - 6) = \frac{1}{2}v_n$. Donc $v_n = -4\left(\frac{1}{2}\right)^n$, qui tend vers 0, et $u_n = 6 + v_n$ tend vers 6.
 AR:
-Q: المتتالية $(u_n)$ معرفة بما يلي: $u_0 = 2$ و$u_{n+1} = \frac{1}{2}u_n + 3$. نضع $v_n = u_n - 6$. إذن:
+Q: المتتالية ${(u_n)}$ معرفة بما يلي: ${u_0 = 2}$ و${u_{n+1} = \frac{1}{2}u_n + 3}$. نضع ${v_n = u_n - 6}$. إذن:
 * $(v_n)$ هندسية أساسها $\frac{1}{2}$ و$(u_n)$ متقاربة نحو 6
 - $(v_n)$ حسابية أساسها 3 و$(u_n)$ متباعدة
 - $(v_n)$ هندسية أساسها 2 و$(u_n)$ متقاربة نحو 6
 - $(v_n)$ هندسية أساسها $\frac{1}{2}$ و$(u_n)$ متقاربة نحو 0
 - $(v_n)$ ثابتة وتساوي $-4$
-C: $v_{n+1} = \frac{1}{2}v_n$ و$\lim u_n = 6$.
-E: $v_{n+1} = u_{n+1} - 6 = \frac{1}{2}u_n - 3 = \frac{1}{2}(u_n - 6) = \frac{1}{2}v_n$. إذن $v_n = -4\left(\frac{1}{2}\right)^n$، التي تؤول إلى 0، و$u_n = 6 + v_n$ تؤول إلى 6.
+C: ${v_{n+1} = \frac{1}{2}v_n}$ و${\lim u_n = 6}$.
+E: ${v_{n+1} = u_{n+1} - 6 = \frac{1}{2}u_n - 3}$، أي ${v_{n+1} = \frac{1}{2}(u_n - 6) = \frac{1}{2}v_n}$. إذن ${v_n = -4\left(\frac{1}{2}\right)^n}$، التي تؤول إلى 0، و${u_n = 6 + v_n}$ تؤول إلى 6.
 
 [MAT-352] limites | intermediate
 Q: $\lim_{x \to +\infty} \frac{\ln x}{x^2}$ vaut :
@@ -2585,14 +2585,14 @@ Q: $\lim_{x \to +\infty} \frac{\ln x}{x^2}$ vaut :
 C: $0$.
 E: Par croissances comparées, $\lim_{x \to +\infty} \frac{\ln x}{x^n} = 0$ pour tout entier $n \geq 1$ : la puissance l'emporte sur le logarithme.
 AR:
-Q: قيمة $\lim_{x \to +\infty} \frac{\ln x}{x^2}$ هي:
+Q: قيمة ${\lim_{x \to +\infty} \frac{\ln x}{x^2}}$ هي:
 * $0$
 - $+\infty$
 - $1$
 - $\frac{1}{2}$
 - $-\infty$
-C: $0$.
-E: حسب النهايات المرجعية (التزايد المقارن)، $\lim_{x \to +\infty} \frac{\ln x}{x^n} = 0$ لكل عدد صحيح طبيعي $n \geq 1$: القوة تتغلب على اللوغاريتم.
+C: ${0}$.
+E: حسب النهايات المرجعية (التزايد المقارن)، ${\lim_{x \to +\infty} \frac{\ln x}{x^n} = 0}$ لكل عدد صحيح طبيعي ${n \geq 1}$: القوة تتغلب على اللوغاريتم.
 
 [MAT-353] derivation | intermediate
 Q: La dérivée de la fonction $f(x) = x\,e^{-x}$ est :
@@ -2604,14 +2604,14 @@ Q: La dérivée de la fonction $f(x) = x\,e^{-x}$ est :
 C: $f'(x) = (1 - x)\,e^{-x}$.
 E: $(uv)' = u'v + uv'$ avec $u = x$ et $v = e^{-x}$ : $f'(x) = e^{-x} - x\,e^{-x} = (1 - x)\,e^{-x}$. $f$ est croissante sur $]-\infty ; 1]$, décroissante ensuite, et son maximum vaut $f(1) = \frac{1}{e}$.
 AR:
-Q: مشتقة الدالة $f(x) = x\,e^{-x}$ هي:
+Q: مشتقة الدالة ${f(x) = x\,e^{-x}}$ هي:
 * $f'(x) = (1 - x)\,e^{-x}$
 - $f'(x) = -x\,e^{-x}$
 - $f'(x) = (1 + x)\,e^{-x}$
 - $f'(x) = e^{-x}$
 - $f'(x) = (x - 1)\,e^{-x}$
-C: $f'(x) = (1 - x)\,e^{-x}$.
-E: $(uv)' = u'v + uv'$ مع $u = x$ و$v = e^{-x}$: $f'(x) = e^{-x} - x\,e^{-x} = (1 - x)\,e^{-x}$. الدالة $f$ تزايدية على $]-\infty ; 1]$ وتناقصية بعد ذلك، وقيمتها القصوى هي $f(1) = \frac{1}{e}$.
+C: ${f'(x) = (1 - x)\,e^{-x}}$.
+E: ${(uv)' = u'v + uv'}$ مع ${u = x}$ و${v = e^{-x}}$: ${f'(x) = e^{-x} - x\,e^{-x} = (1 - x)\,e^{-x}}$. الدالة ${f}$ تزايدية على ${]-\infty ; 1]}$ وتناقصية بعد ذلك، وقيمتها القصوى هي ${f(1) = \frac{1}{e}}$.
 
 [MAT-354] logarithme | intermediate
 Q: L'ensemble des solutions de l'équation $\ln(x - 1) + \ln(x + 1) = \ln 3$ est :
@@ -2623,14 +2623,14 @@ Q: L'ensemble des solutions de l'équation $\ln(x - 1) + \ln(x + 1) = \ln 3$ est
 C: $S = \{2\}$.
 E: L'équation n'a de sens que pour $x > 1$. Elle s'écrit $\ln\big((x - 1)(x + 1)\big) = \ln 3$, soit $x^2 - 1 = 3$ et $x = 2$ ou $x = -2$. Seul $2$ vérifie $x > 1$.
 AR:
-Q: مجموعة حلول المعادلة $\ln(x - 1) + \ln(x + 1) = \ln 3$ هي:
+Q: مجموعة حلول المعادلة ${\ln(x - 1) + \ln(x + 1) = \ln 3}$ هي:
 * $\{2\}$
 - $\{-2 ; 2\}$
 - $\{\sqrt{3}\}$
 - $\{-2\}$
 - $\emptyset$
-C: $S = \{2\}$.
-E: لا يكون للمعادلة معنى إلا إذا كان $x > 1$. تُكتب $\ln\big((x - 1)(x + 1)\big) = \ln 3$، أي $x^2 - 1 = 3$، ومنه $x = 2$ أو $x = -2$. وحده $2$ يحقق $x > 1$.
+C: ${S = \{2\}}$.
+E: لا يكون للمعادلة معنى إلا إذا كان ${x > 1}$. تُكتب ${\ln\big((x - 1)(x + 1)\big) = \ln 3}$، أي ${x^2 - 1 = 3}$، ومنه ${x = 2}$ أو ${x = -2}$. وحده ${2}$ يحقق ${x > 1}$.
 
 [MAT-355] exponentielle | intermediate
 Q: Les solutions de l'équation $e^{2x} - 3e^{x} + 2 = 0$ sont :
@@ -2642,14 +2642,14 @@ Q: Les solutions de l'équation $e^{2x} - 3e^{x} + 2 = 0$ sont :
 C: $x = 0$ ou $x = \ln 2$.
 E: On pose $X = e^x > 0$ : $X^2 - 3X + 2 = 0$ a pour racines $X = 1$ et $X = 2$. Donc $e^x = 1$, soit $x = 0$, ou $e^x = 2$, soit $x = \ln 2$.
 AR:
-Q: حلول المعادلة $e^{2x} - 3e^{x} + 2 = 0$ هي:
+Q: حلول المعادلة ${e^{2x} - 3e^{x} + 2 = 0}$ هي:
 * $0$ و$\ln 2$
 - $1$ و$2$
 - $0$ و$2$
 - $\ln 2$ فقط
 - $-\ln 2$ و$0$
-C: $x = 0$ أو $x = \ln 2$.
-E: نضع $X = e^x > 0$: للمعادلة $X^2 - 3X + 2 = 0$ جذران هما $X = 1$ و$X = 2$. إذن $e^x = 1$، أي $x = 0$، أو $e^x = 2$، أي $x = \ln 2$.
+C: ${x = 0}$ أو ${x = \ln 2}$.
+E: نضع ${X = e^x > 0}$: للمعادلة ${X^2 - 3X + 2 = 0}$ جذران هما ${X = 1}$ و${X = 2}$. إذن ${e^x = 1}$، أي ${x = 0}$، أو ${e^x = 2}$، أي ${x = \ln 2}$.
 
 [MAT-356] integrales | intermediate
 Q: L'intégrale $\int_0^1 x\,e^{x}\,\mathrm{d}x$ vaut :
@@ -2661,14 +2661,14 @@ Q: L'intégrale $\int_0^1 x\,e^{x}\,\mathrm{d}x$ vaut :
 C: $1$.
 E: Intégration par parties avec $u = x$ et $v' = e^x$ : $\int_0^1 x\,e^x\,\mathrm{d}x = \big[x\,e^x\big]_0^1 - \int_0^1 e^x\,\mathrm{d}x = e - (e - 1) = 1$.
 AR:
-Q: قيمة التكامل $\int_0^1 x\,e^{x}\,\mathrm{d}x$ هي:
+Q: قيمة التكامل ${\int_0^1 x\,e^{x}\,\mathrm{d}x}$ هي:
 * $1$
 - $e$
 - $e - 1$
 - $2e - 1$
 - $0$
-C: $1$.
-E: مكاملة بالأجزاء مع $u = x$ و$v' = e^x$: $\int_0^1 x\,e^x\,\mathrm{d}x = \big[x\,e^x\big]_0^1 - \int_0^1 e^x\,\mathrm{d}x = e - (e - 1) = 1$.
+C: ${1}$.
+E: مكاملة بالأجزاء مع ${u = x}$ و${v' = e^x}$: ${\int_0^1 x\,e^x\,\mathrm{d}x = \big[x\,e^x\big]_0^1 - \int_0^1 e^x\,\mathrm{d}x}$، أي ${\int_0^1 x\,e^x\,\mathrm{d}x = e - (e - 1) = 1}$.
 
 [MAT-357] integrales | advanced
 Q: L'aire, en unités d'aire, du domaine limité par la courbe de $f(x) = \frac{1}{x}$, l'axe des abscisses et les droites $x = 1$ et $x = e^2$ vaut :
@@ -2680,14 +2680,14 @@ Q: L'aire, en unités d'aire, du domaine limité par la courbe de $f(x) = \frac{
 C: $2$.
 E: $f$ est positive sur $[1 ; e^2]$, donc l'aire vaut $\int_1^{e^2} \frac{\mathrm{d}x}{x} = \big[\ln x\big]_1^{e^2} = \ln(e^2) - \ln 1 = 2$.
 AR:
-Q: مساحة الحيز المحصور بين منحنى الدالة $f(x) = \frac{1}{x}$ ومحور الأفاصيل والمستقيمين $x = 1$ و$x = e^2$، بوحدة المساحة، هي:
+Q: مساحة الحيز المحصور بين منحنى الدالة ${f(x) = \frac{1}{x}}$ ومحور الأفاصيل والمستقيمين ${x = 1}$ و${x = e^2}$، بوحدة المساحة، هي:
 * $2$
 - $e^2 - 1$
 - $1$
 - $\frac{1}{2}$
 - $e^2$
-C: $2$.
-E: الدالة $f$ موجبة على $[1 ; e^2]$، إذن المساحة هي $\int_1^{e^2} \frac{\mathrm{d}x}{x} = \big[\ln x\big]_1^{e^2} = \ln(e^2) - \ln 1 = 2$.
+C: ${2}$.
+E: الدالة ${f}$ موجبة على ${[1 ; e^2]}$، إذن المساحة هي ${\int_1^{e^2} \frac{\mathrm{d}x}{x} = \big[\ln x\big]_1^{e^2} = \ln(e^2) - \ln 1 = 2}$.
 
 [MAT-358] complexes | intermediate
 Q: Le module et un argument du nombre complexe $z = 1 + i\sqrt{3}$ sont :
@@ -2699,14 +2699,14 @@ Q: Le module et un argument du nombre complexe $z = 1 + i\sqrt{3}$ sont :
 C: $|z| = 2$, $\arg z \equiv \frac{\pi}{3}\ [2\pi]$.
 E: $|z| = \sqrt{1^2 + (\sqrt{3})^2} = 2$ et $z = 2\left(\frac{1}{2} + i\frac{\sqrt{3}}{2}\right)$ : $\cos\theta = \frac{1}{2}$ et $\sin\theta = \frac{\sqrt{3}}{2}$, donc $\theta \equiv \frac{\pi}{3}\ [2\pi]$.
 AR:
-Q: معيار وعمدة العدد العقدي $z = 1 + i\sqrt{3}$ هما:
+Q: معيار وعمدة العدد العقدي ${z = 1 + i\sqrt{3}}$ هما:
 * $|z| = 2$ و$\arg z \equiv \frac{\pi}{3}\ [2\pi]$
 - $|z| = 4$ و$\arg z \equiv \frac{\pi}{3}\ [2\pi]$
 - $|z| = 2$ و$\arg z \equiv \frac{\pi}{6}\ [2\pi]$
 - $|z| = \sqrt{2}$ و$\arg z \equiv \frac{\pi}{4}\ [2\pi]$
 - $|z| = 2$ و$\arg z \equiv -\frac{\pi}{3}\ [2\pi]$
-C: $|z| = 2$، و$\arg z \equiv \frac{\pi}{3}\ [2\pi]$.
-E: $|z| = \sqrt{1^2 + (\sqrt{3})^2} = 2$ و$z = 2\left(\frac{1}{2} + i\frac{\sqrt{3}}{2}\right)$: $\cos\theta = \frac{1}{2}$ و$\sin\theta = \frac{\sqrt{3}}{2}$، إذن $\theta \equiv \frac{\pi}{3}\ [2\pi]$.
+C: ${|z| = 2}$، و${\arg z \equiv \frac{\pi}{3}\ [2\pi]}$.
+E: ${|z| = \sqrt{1^2 + (\sqrt{3})^2} = 2}$ و${z = 2\left(\frac{1}{2} + i\frac{\sqrt{3}}{2}\right)}$: ${\cos\theta = \frac{1}{2}}$ و${\sin\theta = \frac{\sqrt{3}}{2}}$، إذن ${\theta \equiv \frac{\pi}{3}\ [2\pi]}$.
 
 [MAT-359] complexes | advanced
 Q: Le nombre complexe $(1 + i)^{8}$ est égal à :
@@ -2718,14 +2718,14 @@ Q: Le nombre complexe $(1 + i)^{8}$ est égal à :
 C: $16$.
 E: $(1 + i)^2 = 1 + 2i + i^2 = 2i$, donc $(1 + i)^8 = (2i)^4 = 16\,i^4 = 16$. Avec la forme exponentielle : $(1 + i)^8 = \left(\sqrt{2}\,e^{i\pi/4}\right)^8 = 16\,e^{2i\pi} = 16$.
 AR:
-Q: العدد العقدي $(1 + i)^{8}$ يساوي:
+Q: العدد العقدي ${(1 + i)^{8}}$ يساوي:
 * $16$
 - $-16$
 - $16i$
 - $256$
 - $8i$
-C: $16$.
-E: $(1 + i)^2 = 1 + 2i + i^2 = 2i$، إذن $(1 + i)^8 = (2i)^4 = 16\,i^4 = 16$. وبالكتابة الأسية: $(1 + i)^8 = \left(\sqrt{2}\,e^{i\pi/4}\right)^8 = 16\,e^{2i\pi} = 16$.
+C: ${16}$.
+E: ${(1 + i)^2 = 1 + 2i + i^2 = 2i}$، إذن ${(1 + i)^8 = (2i)^4 = 16\,i^4 = 16}$. وبالكتابة الأسية: ${(1 + i)^8 = \left(\sqrt{2}\,e^{i\pi/4}\right)^8 = 16\,e^{2i\pi} = 16}$.
 
 [MAT-360] probabilites | intermediate
 Q: Une urne contient 3 boules rouges et 2 boules vertes. On tire simultanément 2 boules au hasard. La probabilité d'obtenir deux boules de la même couleur vaut :
@@ -2743,8 +2743,8 @@ Q: يحتوي كيس على 3 كرات حمراء وكرتين خضراوين. �
 - $\frac{1}{10}$
 - $\frac{3}{5}$
 - $\frac{13}{25}$
-C: $\frac{4}{10} = \frac{2}{5}$.
-E: عدد السحبات الممكنة هو $\binom{5}{2} = 10$: منها $\binom{3}{2} = 3$ تعطي كرتين حمراوين و$\binom{2}{2} = 1$ تعطي كرتين خضراوين. $P = \frac{3 + 1}{10} = \frac{2}{5}$. أما $\frac{13}{25}$ فهي نتيجة سحب متتابع بإحلال.
+C: ${\frac{4}{10} = \frac{2}{5}}$.
+E: عدد السحبات الممكنة هو ${\binom{5}{2} = 10}$: منها ${\binom{3}{2} = 3}$ تعطي كرتين حمراوين و${\binom{2}{2} = 1}$ تعطي كرتين خضراوين. ${P = \frac{3 + 1}{10} = \frac{2}{5}}$. أما ${\frac{13}{25}}$ فهي نتيجة سحب متتابع بإحلال.
 
 [MAT-361] probabilites | advanced
 Q: On lance 4 fois une pièce équilibrée. La probabilité d'obtenir exactement 2 fois « pile » vaut :
@@ -2762,8 +2762,8 @@ Q: نرمي قطعة نقدية متوازنة 4 مرات. احتمال الحص
 - $\frac{1}{4}$
 - $\frac{1}{16}$
 - $\frac{5}{16}$
-C: $\frac{3}{8}$.
-E: عدد مرات ظهور «الوجه» يتبع القانون الحداني ذا الوسيطين $n = 4$ و$p = \frac{1}{2}$: $P(X = 2) = \binom{4}{2}\left(\frac{1}{2}\right)^4 = \frac{6}{16} = \frac{3}{8}$.
+C: ${\frac{3}{8}}$.
+E: عدد مرات ظهور «الوجه» يتبع القانون الحداني ذا الوسيطين ${n = 4}$ و${p = \frac{1}{2}}$: ${P(X = 2) = \binom{4}{2}\left(\frac{1}{2}\right)^4 = \frac{6}{16} = \frac{3}{8}}$.
 
 [MAT-362] equations-differentielles | intermediate
 Q: La solution de l'équation différentielle $y' = -2y$ qui vérifie $y(0) = 3$ est :
@@ -2775,11 +2775,11 @@ Q: La solution de l'équation différentielle $y' = -2y$ qui vérifie $y(0) = 3$
 C: $y(x) = 3e^{-2x}$.
 E: Les solutions de $y' = ay$ sont les fonctions $x \mapsto C\,e^{ax}$. Ici $a = -2$ et $y(0) = C = 3$, donc $y(x) = 3e^{-2x}$.
 AR:
-Q: حل المعادلة التفاضلية $y' = -2y$ الذي يحقق $y(0) = 3$ هو:
+Q: حل المعادلة التفاضلية ${y' = -2y}$ الذي يحقق ${y(0) = 3}$ هو:
 * $y(x) = 3e^{-2x}$
 - $y(x) = -2e^{3x}$
 - $y(x) = 3e^{2x}$
 - $y(x) = e^{-2x} + 2$
 - $y(x) = 3 - 6x$
-C: $y(x) = 3e^{-2x}$.
-E: حلول المعادلة $y' = ay$ هي الدوال $x \mapsto C\,e^{ax}$. هنا $a = -2$ و$y(0) = C = 3$، إذن $y(x) = 3e^{-2x}$.
+C: ${y(x) = 3e^{-2x}}$.
+E: حلول المعادلة ${y' = ay}$ هي الدوال ${x \mapsto C\,e^{ax}}$. هنا ${a = -2}$ و${y(0) = C = 3}$، إذن ${y(x) = 3e^{-2x}}$.

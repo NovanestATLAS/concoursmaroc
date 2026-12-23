@@ -1794,14 +1794,14 @@ Q: Le temps de demi-réaction $t_{1/2}$ d'une transformation chimique est la dur
 C: $x(t_{1/2}) = \frac{x_f}{2}$.
 E: Par définition, $t_{1/2}$ est la durée nécessaire pour que l'avancement atteigne la moitié de l'avancement final $x_f$ (égal à $x_{max}$ si la transformation est totale). Il permet d'estimer la durée de la transformation et de choisir une méthode de suivi adaptée.
 AR:
-Q: زمن نصف التفاعل $t_{1/2}$ لتحول كيميائي هو المدة التي في نهايتها:
+Q: زمن نصف التفاعل ${t_{1/2}}$ لتحول كيميائي هو المدة التي في نهايتها:
 * يبلغ التقدم نصف قيمته النهائية
 - تنقضي نصف المدة الكلية للتحول
 - تنعدم السرعة الحجمية للتفاعل
 - يُقسم تركيز كل متفاعل على اثنين
 - ينتهي التحول
-C: $x(t_{1/2}) = \frac{x_f}{2}$.
-E: حسب التعريف، $t_{1/2}$ هو المدة اللازمة لكي يبلغ التقدم نصف التقدم النهائي $x_f$ (الذي يساوي $x_{max}$ إذا كان التحول كليًا). ويُمكّن من تقدير مدة التحول واختيار طريقة تتبع ملائمة.
+C: ${x(t_{1/2}) = \frac{x_f}{2}}$.
+E: حسب التعريف، ${t_{1/2}}$ هو المدة اللازمة لكي يبلغ التقدم نصف التقدم النهائي ${x_f}$ (الذي يساوي ${x_{max}}$ إذا كان التحول كليًا). ويُمكّن من تقدير مدة التحول واختيار طريقة تتبع ملائمة.
 
 [CHI-352] cinetique | intermediate
 Q: Parmi ces actions, laquelle ralentit une réaction en solution aqueuse ?
@@ -1832,14 +1832,14 @@ Q: Une solution d'acide chlorhydrique a une concentration $C = 1{,}0 \times 10^{
 C: pH = 3,0.
 E: L'acide chlorhydrique est un acide fort : sa réaction avec l'eau est totale, donc $[H_3O^+] = C = 1{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$ et $\mathrm{pH} = -\log C = 3{,}0$.
 AR:
-Q: محلول حمض الكلوريدريك تركيزه $C = 1{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$. قيمة pH هذا المحلول هي:
+Q: محلول حمض الكلوريدريك تركيزه ${C = 1{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}}$. قيمة pH هذا المحلول هي:
 * 3,0
 - 11
 - 1,0
 - 7,0
 - 2,0
-C: $\mathrm{pH} = 3{,}0$.
-E: حمض الكلوريدريك حمض قوي: تفاعله مع الماء كلي، إذن $[H_3O^+] = C = 1{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = -\log C = 3{,}0$.
+C: ${\mathrm{pH} = 3{,}0}$.
+E: حمض الكلوريدريك حمض قوي: تفاعله مع الماء كلي، إذن ${[H_3O^+] = C = 1{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}}$ و${\mathrm{pH} = -\log C = 3{,}0}$.
 
 [CHI-354] acide-base | advanced
 Q: Une solution d'acide éthanoïque de concentration $C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ a un pH de 3,4. Le taux d'avancement final de la réaction de l'acide avec l'eau vaut environ ($10^{-0{,}4} \approx 0{,}40$) :
@@ -1851,14 +1851,14 @@ Q: Une solution d'acide éthanoïque de concentration $C = 1{,}0 \times 10^{-2}\
 C: $\tau \approx 0{,}04$.
 E: $[H_3O^+] = 10^{-3{,}4} = 10^{-0{,}4} \times 10^{-3} \approx 4{,}0 \times 10^{-4}\ \mathrm{mol \cdot L^{-1}}$. $\tau = \frac{[H_3O^+]}{C} = \frac{4{,}0 \times 10^{-4}}{1{,}0 \times 10^{-2}} = 0{,}04$ : l'acide éthanoïque est un acide faible, très peu dissocié.
 AR:
-Q: محلول حمض الإيثانويك تركيزه $C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ وقيمة pH له 3,4. نسبة التقدم النهائي لتفاعل الحمض مع الماء تقارب ($10^{-0{,}4} \approx 0{,}40$):
+Q: محلول حمض الإيثانويك تركيزه ${C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$ وقيمة pH له 3,4. نسبة التقدم النهائي لتفاعل الحمض مع الماء تقارب (${10^{-0{,}4} \approx 0{,}40}$):
 * 4%
 - 40%
 - 0,4%
 - 100%
 - 34%
-C: $\tau \approx 0{,}04$.
-E: $[H_3O^+] = 10^{-3{,}4} = 10^{-0{,}4} \times 10^{-3} \approx 4{,}0 \times 10^{-4}\ \mathrm{mol \cdot L^{-1}}$. و$\tau = \frac{[H_3O^+]}{C} = \frac{4{,}0 \times 10^{-4}}{1{,}0 \times 10^{-2}} = 0{,}04$: حمض الإيثانويك حمض ضعيف، تفككه ضئيل جدًا.
+C: ${\tau \approx 0{,}04}$.
+E: ${[H_3O^+] = 10^{-3{,}4} = 10^{-0{,}4} \times 10^{-3}}$، أي ${[H_3O^+] \approx 4{,}0 \times 10^{-4}\ \mathrm{mol \cdot L^{-1}}}$. و${\tau = \frac{[H_3O^+]}{C} = \frac{4{,}0 \times 10^{-4}}{1{,}0 \times 10^{-2}} = 0{,}04}$: حمض الإيثانويك حمض ضعيف، تفككه ضئيل جدًا.
 
 [CHI-355] acide-base | intermediate
 Q: Pour un couple $AH/A^-$ de $pK_A = 4{,}8$, dans une solution de pH = 6,8 :
@@ -1870,14 +1870,14 @@ Q: Pour un couple $AH/A^-$ de $pK_A = 4{,}8$, dans une solution de pH = 6,8 :
 C: $[A^-] = 100\,[AH]$.
 E: $\mathrm{pH} = pK_A + \log\frac{[A^-]}{[AH]}$, donc $\log\frac{[A^-]}{[AH]} = 6{,}8 - 4{,}8 = 2$ et $[A^-] = 10^2\,[AH]$. Quand $\mathrm{pH} > pK_A$, la base prédomine.
 AR:
-Q: بالنسبة للمزدوجة $AH/A^-$ ذات $pK_A = 4{,}8$، في محلول قيمة pH له 6,8:
+Q: بالنسبة للمزدوجة ${AH/A^-}$ ذات ${pK_A = 4{,}8}$، في محلول قيمة pH له 6,8:
 * تهيمن الصفة القاعدية و$[A^-] = 100\,[AH]$
 - تهيمن الصفة الحمضية و$[AH] = 100\,[A^-]$
 - للصفتين نفس التركيز
 - تهيمن الصفة القاعدية و$[A^-] = 2\,[AH]$
 - توجد الصفة الحمضية وحدها
-C: $[A^-] = 100\,[AH]$.
-E: $\mathrm{pH} = pK_A + \log\frac{[A^-]}{[AH]}$، إذن $\log\frac{[A^-]}{[AH]} = 6{,}8 - 4{,}8 = 2$ و$[A^-] = 10^2\,[AH]$. عندما يكون $\mathrm{pH} > pK_A$ تهيمن القاعدة.
+C: ${[A^-] = 100\,[AH]}$.
+E: ${\mathrm{pH} = pK_A + \log\frac{[A^-]}{[AH]}}$، إذن ${\log\frac{[A^-]}{[AH]} = 6{,}8 - 4{,}8 = 2}$ و${[A^-] = 10^2\,[AH]}$. عندما يكون ${\mathrm{pH} > pK_A}$ تهيمن القاعدة.
 
 [CHI-356] equilibre | intermediate
 Q: La constante d'équilibre d'une réaction vaut $K = 4$. À un instant donné, le quotient de réaction du système vaut $Q_r = 10$. Le système :
@@ -1889,14 +1889,14 @@ Q: La constante d'équilibre d'une réaction vaut $K = 4$. À un instant donné,
 C: $Q_r > K$ : sens inverse.
 E: Critère d'évolution spontanée : si $Q_r < K$, le système évolue dans le sens direct ; si $Q_r > K$, dans le sens inverse, jusqu'à ce que $Q_r$ atteigne $K$ ; si $Q_r = K$, il est à l'équilibre.
 AR:
-Q: ثابتة التوازن لتفاعل هي $K = 4$. في لحظة معينة، خارج التفاعل للمجموعة هو $Q_r = 10$. المجموعة:
+Q: ثابتة التوازن لتفاعل هي ${K = 4}$. في لحظة معينة، خارج التفاعل للمجموعة هو ${Q_r = 10}$. المجموعة:
 * تتطور تلقائيًا في المنحى المعاكس
 - تتطور تلقائيًا في المنحى المباشر
 - في حالة توازن
 - لا تتطور، لأن التفاعل كلي
 - تتطور إلى أن يصبح $Q_r = 0$
-C: $Q_r > K$: المنحى المعاكس.
-E: معيار التطور التلقائي: إذا كان $Q_r < K$، تتطور المجموعة في المنحى المباشر؛ وإذا كان $Q_r > K$، تتطور في المنحى المعاكس إلى أن يبلغ $Q_r$ القيمة $K$؛ وإذا كان $Q_r = K$، فهي في حالة توازن.
+C: ${Q_r > K}$: المنحى المعاكس.
+E: معيار التطور التلقائي: إذا كان ${Q_r < K}$، تتطور المجموعة في المنحى المباشر؛ وإذا كان ${Q_r > K}$، تتطور في المنحى المعاكس إلى أن يبلغ ${Q_r}$ القيمة ${K}$؛ وإذا كان ${Q_r = K}$، فهي في حالة توازن.
 
 [CHI-357] esterification | intermediate
 Q: On mélange 1 mol d'acide éthanoïque et 1 mol d'éthanol. La constante d'équilibre vaut $K = 4$. À l'équilibre, la quantité d'ester formée vaut :
@@ -1908,14 +1908,14 @@ Q: On mélange 1 mol d'acide éthanoïque et 1 mol d'éthanol. La constante d'é
 C: $x_{eq} = \frac{2}{3}\ \mathrm{mol}$.
 E: $K = \frac{x^2}{(1 - x)^2} = 4$, donc $\frac{x}{1 - x} = 2$ et $x = \frac{2}{3}\ \mathrm{mol}$. Le rendement, environ 67 %, est typique d'un alcool primaire en mélange équimolaire.
 AR:
-Q: نمزج 1 mol من حمض الإيثانويك و1 mol من الإيثانول. ثابتة التوازن هي $K = 4$. عند التوازن، كمية الإستر المتكونة هي:
+Q: نمزج 1 mol من حمض الإيثانويك و1 mol من الإيثانول. ثابتة التوازن هي ${K = 4}$. عند التوازن، كمية الإستر المتكونة هي:
 * $\frac{2}{3}\ \mathrm{mol}$
 - 1 mol
 - 0,5 mol
 - $\frac{1}{3}\ \mathrm{mol}$
 - 0,25 mol
-C: $x_{eq} = \frac{2}{3}\ \mathrm{mol}$.
-E: $K = \frac{x^2}{(1 - x)^2} = 4$، إذن $\frac{x}{1 - x} = 2$ و$x = \frac{2}{3}\ \mathrm{mol}$. المردود، حوالي 67%، نموذجي لكحول أولي في خليط متساوي المولات.
+C: ${x_{eq} = \frac{2}{3}\ \mathrm{mol}}$.
+E: ${K = \frac{x^2}{(1 - x)^2} = 4}$، إذن ${\frac{x}{1 - x} = 2}$ و${x = \frac{2}{3}\ \mathrm{mol}}$. المردود، حوالي 67%، نموذجي لكحول أولي في خليط متساوي المولات.
 
 [CHI-358] esterification | intermediate
 Q: Pour obtenir un ester avec un rendement proche de 100 %, on peut remplacer l'acide carboxylique par :
@@ -1946,14 +1946,14 @@ Q: Dans une pile cuivre-zinc ($Cu^{2+}/Cu$ et $Zn^{2+}/Zn$) qui débite, on obse
 C: $Zn \to Zn^{2+} + 2e^-$ au pôle négatif.
 E: Les électrons partent du zinc (pôle −, anode : $Zn \to Zn^{2+} + 2e^-$) vers le cuivre (pôle +, cathode : $Cu^{2+} + 2e^- \to Cu$). La masse de l'électrode de cuivre augmente et $[Cu^{2+}]$ diminue.
 AR:
-Q: في عمود نحاس-زنك ($Cu^{2+}/Cu$ و$Zn^{2+}/Zn$) أثناء اشتغاله، نلاحظ:
+Q: في عمود نحاس-زنك (${Cu^{2+}/Cu}$ و${Zn^{2+}/Zn}$) أثناء اشتغاله، نلاحظ:
 * أكسدة الزنك عند الأنود، الذي هو القطب السالب
 - اختزال الزنك عند الكاتود
 - أكسدة النحاس عند القطب الموجب
 - تناقص كتلة إلكترود النحاس
 - تزايد تركيز أيونات $Cu^{2+}$
-C: $Zn \to Zn^{2+} + 2e^-$ عند القطب السالب.
-E: تنتقل الإلكترونات من الزنك (القطب −، الأنود: $Zn \to Zn^{2+} + 2e^-$) نحو النحاس (القطب +، الكاتود: $Cu^{2+} + 2e^- \to Cu$). تتزايد كتلة إلكترود النحاس ويتناقص $[Cu^{2+}]$.
+C: ${Zn \to Zn^{2+} + 2e^-}$ عند القطب السالب.
+E: تنتقل الإلكترونات من الزنك (القطب −، الأنود: ${Zn \to Zn^{2+} + 2e^-}$) نحو النحاس (القطب +، الكاتود: ${Cu^{2+} + 2e^- \to Cu}$). تتزايد كتلة إلكترود النحاس ويتناقص ${[Cu^{2+}]}$.
 
 [CHI-360] piles | advanced
 Q: Une pile débite un courant constant $I = 0{,}50\ \mathrm{A}$ pendant $3\,860\ \mathrm{s}$. Avec $F = 96\,500\ \mathrm{C \cdot mol^{-1}}$, la quantité d'électrons échangés vaut :
@@ -1965,14 +1965,14 @@ Q: Une pile débite un courant constant $I = 0{,}50\ \mathrm{A}$ pendant $3\,860
 C: $n(e^-) = 2{,}0 \times 10^{-2}\ \mathrm{mol}$.
 E: $Q = I\,\Delta t = 0{,}50 \times 3\,860 = 1\,930\ \mathrm{C}$, puis $n(e^-) = \frac{Q}{F} = \frac{1\,930}{96\,500} = 2{,}0 \times 10^{-2}\ \mathrm{mol}$. Pour une électrode de zinc ($Zn \to Zn^{2+} + 2e^-$), cela correspond à $1{,}0 \times 10^{-2}\ \mathrm{mol}$ de zinc consommé.
 AR:
-Q: يُزود عمود تيارًا ثابتًا شدته $I = 0{,}50\ \mathrm{A}$ خلال $3\,860\ \mathrm{s}$. علمًا أن $F = 96\,500\ \mathrm{C \cdot mol^{-1}}$، فإن كمية مادة الإلكترونات المتبادلة هي:
+Q: يُزود عمود تيارًا ثابتًا شدته ${I = 0{,}50\ \mathrm{A}}$ خلال ${3\,860\ \mathrm{s}}$. علمًا أن ${F = 96\,500\ \mathrm{C \cdot mol^{-1}}}$، فإن كمية مادة الإلكترونات المتبادلة هي:
 * $2{,}0 \times 10^{-2}\ \mathrm{mol}$
 - $1{,}0 \times 10^{-2}\ \mathrm{mol}$
 - $4{,}0 \times 10^{-2}\ \mathrm{mol}$
 - $1\,930\ \mathrm{mol}$
 - $0{,}20\ \mathrm{mol}$
-C: $n(e^-) = 2{,}0 \times 10^{-2}\ \mathrm{mol}$.
-E: $Q = I\,\Delta t = 0{,}50 \times 3\,860 = 1\,930\ \mathrm{C}$، ثم $n(e^-) = \frac{Q}{F} = \frac{1\,930}{96\,500} = 2{,}0 \times 10^{-2}\ \mathrm{mol}$. بالنسبة لإلكترود الزنك ($Zn \to Zn^{2+} + 2e^-$)، يوافق ذلك استهلاك $1{,}0 \times 10^{-2}\ \mathrm{mol}$ من الزنك.
+C: ${n(e^-) = 2{,}0 \times 10^{-2}\ \mathrm{mol}}$.
+E: ${Q = I\,\Delta t = 0{,}50 \times 3\,860 = 1\,930\ \mathrm{C}}$، ثم ${n(e^-) = \frac{Q}{F} = \frac{1\,930}{96\,500} = 2{,}0 \times 10^{-2}\ \mathrm{mol}}$. بالنسبة لإلكترود الزنك (${Zn \to Zn^{2+} + 2e^-}$)، يوافق ذلك استهلاك ${1{,}0 \times 10^{-2}\ \mathrm{mol}}$ من الزنك.
 
 [CHI-361] electrolyse | intermediate
 Q: Au cours d'une électrolyse :
@@ -2003,11 +2003,11 @@ Q: On dose $V_a = 20\ \mathrm{mL}$ d'acide éthanoïque ($pK_A = 4{,}8$) par une
 C: $C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$, pH = $pK_A$ = 4,8.
 E: À l'équivalence, $C_a V_a = C_b V_{bE}$, donc $C_a = \frac{0{,}10 \times 10}{20} = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$. À la demi-équivalence, $[AH] = [A^-]$, donc $\mathrm{pH} = pK_A = 4{,}8$. Le pH à l'équivalence, lui, est supérieur à 7.
 AR:
-Q: نعاير $V_a = 20\ \mathrm{mL}$ من حمض الإيثانويك ($pK_A = 4{,}8$) بمحلول هيدروكسيد الصوديوم تركيزه $C_b = 0{,}10\ \mathrm{mol \cdot L^{-1}}$. يتم الحصول على التكافؤ عند $V_{bE} = 10\ \mathrm{mL}$. تركيز الحمض وقيمة pH عند نصف التكافؤ هما:
+Q: نعاير ${V_a = 20\ \mathrm{mL}}$ من حمض الإيثانويك (${pK_A = 4{,}8}$) بمحلول هيدروكسيد الصوديوم تركيزه ${C_b = 0{,}10\ \mathrm{mol \cdot L^{-1}}}$. يتم الحصول على التكافؤ عند ${V_{bE} = 10\ \mathrm{mL}}$. تركيز الحمض وقيمة pH عند نصف التكافؤ هما:
 * $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 4{,}8$
 - $0{,}20\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 4{,}8$
 - $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 7{,}0$
 - $0{,}10\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 2{,}4$
 - $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 8{,}7$
-C: $C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$، و$\mathrm{pH} = pK_A = 4{,}8$.
-E: عند التكافؤ، $C_a V_a = C_b V_{bE}$، إذن $C_a = \frac{0{,}10 \times 10}{20} = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$. عند نصف التكافؤ، $[AH] = [A^-]$، إذن $\mathrm{pH} = pK_A = 4{,}8$. أما pH عند التكافؤ فيكون أكبر من 7.
+C: ${C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$، و${\mathrm{pH} = pK_A = 4{,}8}$.
+E: عند التكافؤ، ${C_a V_a = C_b V_{bE}}$، إذن ${C_a = \frac{0{,}10 \times 10}{20}}$، أي ${C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$. عند نصف التكافؤ، ${[AH] = [A^-]}$، إذن ${\mathrm{pH} = pK_A = 4{,}8}$. أما pH عند التكافؤ فيكون أكبر من 7.
