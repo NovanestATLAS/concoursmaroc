@@ -1,7 +1,7 @@
 {
  "format": 1,
  "shell": 1,
- "version": "2026-12-21-42b42c19",
+ "version": "2026-12-21-08aad1e0",
  "updated": "2026-12-21",
  "needs": [
   "js/annuaire.js",
@@ -17,9 +17,9 @@
  ],
  "packs": {
   "core": {
-   "file": "packs/core.7b643448e4c8.json",
-   "sha256": "7b643448e4c8989add501e23ee500cbcb32661bf56f7dc535eef7ec56417cecc",
-   "bytes": 835297,
+   "file": "packs/core.31a133a02590.json",
+   "sha256": "31a133a025909dd2153a75ad07483a2ad364e1e6814807be22eecb791aed1139",
+   "bytes": 861738,
    "files": 8,
    "prefixes": [
     "data/",
@@ -27,28 +27,28 @@
    ]
   },
   "questions": {
-   "file": "packs/questions.6ae183b039d3.json",
-   "sha256": "6ae183b039d363654525c0146f46aa1e05eb68b945bc515ea9cc10bcfbeb7ac9",
-   "bytes": 2430632,
+   "file": "packs/questions.a2bc05eeec37.json",
+   "sha256": "a2bc05eeec3750c74e69ffb7d9c9fd99c03b13ccd909058f87b0b416f3b94560",
+   "bytes": 2565671,
    "files": 18,
    "prefixes": [
     "data/questions/"
    ]
   },
   "pages-fr": {
-   "file": "packs/pages-fr.13fa90d5e9a5.json",
-   "sha256": "13fa90d5e9a585367ff9fb9fba608b7cfa5a0960b6681b53f26bc8586ca10668",
-   "bytes": 2587582,
+   "file": "packs/pages-fr.bd663f00feb7.json",
+   "sha256": "bd663f00feb77bbbee6989414028e64ecc9b8fc863e9157ac7a2a49d82f89893",
+   "bytes": 2587545,
    "files": 78,
    "prefixes": [
     "pages/"
    ]
   },
   "pages-ar": {
-   "file": "packs/pages-ar.9adacf896434.json",
-   "sha256": "9adacf896434311ae35747f4cf3ea45b1e024f2e377b3b4330cd3737e45c1694",
-   "bytes": 1638753,
-   "files": 67,
+   "file": "packs/pages-ar.925a2ab2f2d7.json",
+   "sha256": "925a2ab2f2d777e37925d9616d4c13901563ba4a5a2049fbb7084e23d34b9595",
+   "bytes": 3259489,
+   "files": 71,
    "prefixes": [
     "pages/ar/"
    ]

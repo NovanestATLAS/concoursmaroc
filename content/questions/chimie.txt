@@ -2011,3 +2011,278 @@ Q: نعاير ${V_a = 20\ \mathrm{mL}}$ من حمض الإيثانويك (${pK_A
 - $5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ و$\mathrm{pH} = 8{,}7$
 C: ${C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$، و${\mathrm{pH} = pK_A = 4{,}8}$.
 E: عند التكافؤ، ${C_a V_a = C_b V_{bE}}$، إذن ${C_a = \frac{0{,}10 \times 10}{20}}$، أي ${C_a = 5{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$. عند نصف التكافؤ، ${[AH] = [A^-]}$، إذن ${\mathrm{pH} = pK_A = 4{,}8}$. أما pH عند التكافؤ فيكون أكبر من 7.
+
+# ---------------------------------------------------------------------------
+# lot-2026-12-annales : un « sujet » complet de chimie (14 questions) au format
+# du concours commun de médecine : 5 propositions, la proposition E « Aucune des
+# propositions n'est correcte » toujours en dernier (drapeau keep). Même
+# répartition que le sujet de juillet 2025 (cinétique, équilibre, acides et
+# bases, oxydoréduction et avancement) ; espèces chimiques, valeurs et énoncés
+# réécrits, corrections rédigées pour le site.
+@source src-annales-medecine
+
+[CHI-363] cinetique | beginner | keep
+Q: À température constante, on ajoute de l'eau distillée à un mélange réactionnel en cours d'évolution (tous les réactifs sont en solution). Cette dilution :
+- Augmente la vitesse de la réaction
+- Ne modifie pas la vitesse de la réaction
+* Diminue la vitesse de la réaction
+- Modifie la valeur de la constante d'équilibre
+- Aucune des propositions n'est correcte
+C: Elle diminue la vitesse.
+E: La concentration des réactifs est un facteur cinétique : en diluant, on diminue les concentrations, donc la fréquence des chocs efficaces entre entités réactives, et la réaction ralentit. La constante d'équilibre ne dépend que de la température.
+AR:
+Q: عند درجة حرارة ثابتة، نضيف ماءً مقطرًا إلى خليط تفاعلي في طور التطور (جميع المتفاعلات في محلول). هذا التخفيف:
+- يزيد سرعة التفاعل
+- لا يغير سرعة التفاعل
+* يُنقص سرعة التفاعل
+- يغير قيمة ثابتة التوازن
+- لا يوجد أي اقتراح صحيح
+C: يُنقص السرعة.
+E: تركيز المتفاعلات عامل حركي: بالتخفيف تنخفض التراكيز، فينخفض تردد الاصطدامات الفعالة بين الأنواع المتفاعلة ويتباطأ التفاعل. أما ثابتة التوازن فلا تتعلق إلا بدرجة الحرارة.
+
+[CHI-364] cinetique | intermediate | keep
+Q: Le temps de demi-réaction $t_{1/2}$ d'une transformation chimique est la durée au bout de laquelle :
+- La vitesse de la réaction devient nulle
+- La moitié du réactif en excès a été consommée
+- L'avancement vaut le double de l'avancement final
+* L'avancement atteint la moitié de sa valeur finale
+- Aucune des propositions n'est correcte
+C: $x(t_{1/2}) = \frac{x_f}{2}$.
+E: Par définition, $t_{1/2}$ est la durée nécessaire pour que l'avancement atteigne la moitié de sa valeur finale $x_f$ (égale à $x_{max}$ si la transformation est totale). On le lit sur la courbe $x = f(t)$ ; il permet de choisir une méthode de suivi adaptée et diminue quand la température augmente.
+AR:
+Q: زمن نصف التفاعل ${t_{1/2}}$ لتحول كيميائي هو المدة اللازمة لكي:
+- تنعدم سرعة التفاعل
+- يُستهلك نصف المتفاعل المستعمل بوفرة
+- يصبح التقدم ضعف التقدم النهائي
+* يبلغ التقدم نصف قيمته النهائية
+- لا يوجد أي اقتراح صحيح
+C: ${x(t_{1/2}) = \frac{x_f}{2}}$.
+E: حسب التعريف، ${t_{1/2}}$ هو المدة اللازمة لكي يبلغ التقدم نصف قيمته النهائية ${x_f}$ (التي تساوي ${x_{max}}$ إذا كان التحول كليًا). نقرؤه على المنحنى ${x = f(t)}$، ويتناقص كلما ارتفعت درجة الحرارة.
+
+[CHI-365] cinetique | advanced | keep
+Q: Une transformation se déroule dans un volume constant $V = 200\ \mathrm{mL}$. À la date $t = 5\ \mathrm{min}$, la tangente à la courbe $x = f(t)$ a pour coefficient directeur $0{,}40\ \mathrm{mmol \cdot min^{-1}}$. La vitesse volumique de réaction à cette date vaut :
+- $8{,}0 \times 10^{-5}\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$
+* $2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$
+- $0{,}40\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$
+- $2{,}0\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$
+- Aucune des propositions n'est correcte
+C: $v = 2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$.
+E: $v = \frac{1}{V}\frac{dx}{dt} = \frac{0{,}40 \times 10^{-3}}{0{,}200} = 2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$. Le volume doit être en litres et l'avancement en moles ; la valeur $8{,}0 \times 10^{-5}$ vient d'une multiplication par $V$ au lieu d'une division.
+AR:
+Q: يجري تحول في حجم ثابت ${V = 200\ \mathrm{mL}}$. عند اللحظة ${t = 5\ \mathrm{min}}$، المعامل الموجه للمماس للمنحنى ${x = f(t)}$ يساوي ${0{,}40\ \mathrm{mmol \cdot min^{-1}}}$. السرعة الحجمية للتفاعل عند هذه اللحظة تساوي:
+- $8{,}0 \times 10^{-5}\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$
+* $2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$
+- $0{,}40\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$
+- $2{,}0\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}$
+- لا يوجد أي اقتراح صحيح
+C: ${v = 2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}}$.
+E: ${v = \frac{1}{V}\frac{dx}{dt} = \frac{0{,}40 \times 10^{-3}}{0{,}200} = 2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1} \cdot min^{-1}}}$. يجب التعبير عن الحجم باللتر وعن التقدم بالمول؛ القيمة ${8{,}0 \times 10^{-5}}$ ناتجة عن الضرب في $V$ بدل القسمة عليه.
+
+[CHI-366] cinetique | advanced | keep
+Q: À $t = 0$, on mélange $20\ \mathrm{mL}$ d'eau oxygénée à $0{,}10\ \mathrm{mol \cdot L^{-1}}$ et $30\ \mathrm{mL}$ d'iodure de potassium à $0{,}10\ \mathrm{mol \cdot L^{-1}}$, en milieu acide (ions $\mathrm{H_3O^+}$ en excès). Réaction : $\mathrm{H_2O_2 + 2\,I^- + 2\,H_3O^+ \rightarrow I_2 + 4\,H_2O}$. Le réactif limitant et l'avancement maximal sont :
+* $\mathrm{I^-}$ et $x_{max} = 1{,}5\ \mathrm{mmol}$
+- $\mathrm{H_2O_2}$ et $x_{max} = 2{,}0\ \mathrm{mmol}$
+- $\mathrm{I^-}$ et $x_{max} = 3{,}0\ \mathrm{mmol}$
+- $\mathrm{H_2O_2}$ et $x_{max} = 1{,}0\ \mathrm{mmol}$
+- Aucune des propositions n'est correcte
+C: $\mathrm{I^-}$ est limitant, $x_{max} = 1{,}5\ \mathrm{mmol}$.
+E: $n_0(\mathrm{H_2O_2}) = 0{,}10 \times 20 \times 10^{-3} = 2{,}0\ \mathrm{mmol}$ et $n_0(\mathrm{I^-}) = 0{,}10 \times 30 \times 10^{-3} = 3{,}0\ \mathrm{mmol}$. L'eau oxygénée s'épuise pour $x = 2{,}0\ \mathrm{mmol}$, les ions iodure pour $3{,}0 - 2x = 0$, soit $x = 1{,}5\ \mathrm{mmol}$. La plus petite valeur l'emporte : $\mathrm{I^-}$ est limitant malgré sa quantité initiale plus grande, à cause du coefficient 2.
+AR:
+Q: عند ${t = 0}$، نمزج ${20\ \mathrm{mL}}$ من الماء الأكسجيني تركيزه ${0{,}10\ \mathrm{mol \cdot L^{-1}}}$ و${30\ \mathrm{mL}}$ من محلول يودور البوتاسيوم تركيزه ${0{,}10\ \mathrm{mol \cdot L^{-1}}}$، في وسط حمضي (أيونات ${\mathrm{H_3O^+}}$ بوفرة). التفاعل: ${\mathrm{H_2O_2 + 2\,I^- + 2\,H_3O^+ \rightarrow I_2 + 4\,H_2O}}$. المتفاعل المحد والتقدم الأقصى هما:
+* $\mathrm{I^-}$ و$x_{max} = 1{,}5\ \mathrm{mmol}$
+- $\mathrm{H_2O_2}$ و$x_{max} = 2{,}0\ \mathrm{mmol}$
+- $\mathrm{I^-}$ و$x_{max} = 3{,}0\ \mathrm{mmol}$
+- $\mathrm{H_2O_2}$ و$x_{max} = 1{,}0\ \mathrm{mmol}$
+- لا يوجد أي اقتراح صحيح
+C: ${\mathrm{I^-}}$ هو المتفاعل المحد، و${x_{max} = 1{,}5\ \mathrm{mmol}}$.
+E: ${n_0(\mathrm{H_2O_2}) = 2{,}0\ \mathrm{mmol}}$ و${n_0(\mathrm{I^-}) = 3{,}0\ \mathrm{mmol}}$. يختفي الماء الأكسجيني عند ${x = 2{,}0\ \mathrm{mmol}}$، وتختفي أيونات اليودور عندما ${3{,}0 - 2x = 0}$، أي ${x = 1{,}5\ \mathrm{mmol}}$. القيمة الأصغر هي المعتمدة: ${\mathrm{I^-}}$ هو المحد رغم أن كميته البدئية أكبر، بسبب المعامل 2.
+
+[CHI-367] equilibre | intermediate | keep
+Q: Une solution d'acide méthanoïque de concentration $C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ a un pH égal à 2,9. On donne $10^{-0{,}9} \approx 0{,}13$. Le taux d'avancement final de la réaction de l'acide avec l'eau vaut :
+- $1{,}3\ \%$
+- $29\ \%$
+* $13\ \%$
+- $100\ \%$
+- Aucune des propositions n'est correcte
+C: $\tau \approx 13\ \%$.
+E: $\tau = \frac{x_f}{x_{max}} = \frac{[\mathrm{H_3O^+}]_f}{C} = \frac{10^{-2{,}9}}{10^{-2}} = 10^{-0{,}9} \approx 0{,}13$. Comme $\tau < 1$, la transformation est limitée : l'acide méthanoïque est un acide faible.
+AR:
+Q: محلول لحمض الميثانويك تركيزه ${C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$ له pH يساوي 2,9. نعطي ${10^{-0{,}9} \approx 0{,}13}$. نسبة التقدم النهائي لتفاعل الحمض مع الماء تساوي:
+- $1{,}3\ \%$
+- $29\ \%$
+* $13\ \%$
+- $100\ \%$
+- لا يوجد أي اقتراح صحيح
+C: ${\tau \approx 13\ \%}$.
+E: ${\tau = \frac{x_f}{x_{max}} = \frac{[\mathrm{H_3O^+}]_f}{C} = \frac{10^{-2{,}9}}{10^{-2}} = 10^{-0{,}9} \approx 0{,}13}$. بما أن ${\tau < 1}$ فالتحول محدود: حمض الميثانويك حمض ضعيف.
+
+[CHI-368] equilibre | advanced | keep
+Q: Pour une solution d'acide méthanoïque de concentration $C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$, on mesure $[\mathrm{H_3O^+}]_f \approx 1{,}26 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$. On donne $\log 1{,}8 \approx 0{,}26$. Le $pK_A$ du couple $\mathrm{HCOOH/HCOO^-}$ vaut environ :
+- $2{,}9$
+- $4{,}8$
+- $5{,}8$
+* $3{,}7$
+- Aucune des propositions n'est correcte
+C: $pK_A \approx 3{,}7$.
+E: $K_A = \frac{[\mathrm{H_3O^+}]_f^2}{C - [\mathrm{H_3O^+}]_f} = \frac{(1{,}26 \times 10^{-3})^2}{8{,}74 \times 10^{-3}} \approx \frac{1{,}59 \times 10^{-6}}{8{,}74 \times 10^{-3}} \approx 1{,}8 \times 10^{-4}$, donc $pK_A = 4 - \log 1{,}8 \approx 3{,}7$. La valeur 2,9 est le pH, pas le $pK_A$ ; 4,8 est le $pK_A$ de l'acide éthanoïque.
+AR:
+Q: بالنسبة لمحلول حمض الميثانويك تركيزه ${C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$، نقيس ${[\mathrm{H_3O^+}]_f \approx 1{,}26 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}}$. نعطي ${\log 1{,}8 \approx 0{,}26}$. قيمة ${pK_A}$ للمزدوجة ${\mathrm{HCOOH/HCOO^-}}$ تساوي تقريبًا:
+- $2{,}9$
+- $4{,}8$
+- $5{,}8$
+* $3{,}7$
+- لا يوجد أي اقتراح صحيح
+C: ${pK_A \approx 3{,}7}$.
+E: ${K_A = \frac{[\mathrm{H_3O^+}]_f^2}{C - [\mathrm{H_3O^+}]_f} = \frac{(1{,}26 \times 10^{-3})^2}{8{,}74 \times 10^{-3}} \approx 1{,}8 \times 10^{-4}}$، إذن ${pK_A = 4 - \log 1{,}8 \approx 3{,}7}$. القيمة 2,9 هي pH وليست ${pK_A}$؛ و4,8 هي ${pK_A}$ لحمض الإيثانويك.
+
+[CHI-369] equilibre | intermediate | keep
+Q: La constante d'équilibre associée à une réaction vaut $K = 2{,}0$ à $25\ ^\circ\mathrm{C}$. Dans l'état initial du système, le quotient de réaction vaut $Q_{r,i} = 0{,}50$. Le système :
+- Évolue spontanément dans le sens inverse
+* Évolue spontanément dans le sens direct
+- Est déjà à l'équilibre
+- Ne peut pas évoluer car $K > 1$
+- Aucune des propositions n'est correcte
+C: Sens direct, car $Q_{r,i} < K$.
+E: Critère d'évolution spontanée : le quotient de réaction tend vers $K$. Ici $Q_{r,i} = 0{,}50 < K = 2{,}0$, donc $Q_r$ doit augmenter : les produits se forment, le système évolue dans le sens direct jusqu'à $Q_{r,\acute{e}q} = K$.
+AR:
+Q: ثابتة التوازن المقرونة بتفاعل تساوي ${K = 2{,}0}$ عند ${25\ ^\circ\mathrm{C}}$. في الحالة البدئية للمجموعة، خارج التفاعل يساوي ${Q_{r,i} = 0{,}50}$. المجموعة:
+- تتطور تلقائيًا في المنحى المعاكس
+* تتطور تلقائيًا في المنحى المباشر
+- توجد أصلًا في حالة توازن
+- لا يمكن أن تتطور لأن $K > 1$
+- لا يوجد أي اقتراح صحيح
+C: المنحى المباشر، لأن ${Q_{r,i} < K}$.
+E: معيار التطور التلقائي: يؤول خارج التفاعل نحو $K$. هنا ${Q_{r,i} = 0{,}50 < K = 2{,}0}$، إذن يجب أن يتزايد ${Q_r}$: تتكون النواتج وتتطور المجموعة في المنحى المباشر حتى ${Q_{r,\acute{e}q} = K}$.
+
+[CHI-370] esterification | intermediate | keep
+Q: On réalise l'estérification d'une mole d'acide éthanoïque par une mole d'éthanol, en présence d'acide sulfurique. Le rendement à l'équilibre est d'environ 67 %. Parmi les modifications suivantes, laquelle permet d'augmenter ce rendement ?
+- Ajouter davantage d'acide sulfurique (catalyseur)
+- Élever la température du mélange
+- Ajouter de l'eau au mélange initial
+- Diminuer la quantité initiale d'éthanol
+* Aucune des propositions n'est correcte
+C: Aucune : il faudrait utiliser un réactif en excès ou éliminer l'eau (ou l'ester) au fur et à mesure.
+E: Le catalyseur et la température accélèrent la réaction sans changer sa limite (la constante $K \approx 4$ de l'estérification dépend très peu de la température). Ajouter de l'eau déplace l'équilibre vers l'hydrolyse et diminue le rendement ; réduire la quantité d'éthanol, réactif en défaut, le diminue aussi. Pour améliorer le rendement, on met un réactif en excès ou on élimine un produit.
+AR:
+Q: ننجز أسترة مول واحد من حمض الإيثانويك بمول واحد من الإيثانول، بوجود حمض الكبريتيك. المردود عند التوازن حوالي 67 %. أي التغييرات التالية يمكّن من رفع هذا المردود؟
+- إضافة مزيد من حمض الكبريتيك (الحفاز)
+- رفع درجة حرارة الخليط
+- إضافة الماء إلى الخليط البدئي
+- تقليص الكمية البدئية للإيثانول
+* لا يوجد أي اقتراح صحيح
+C: لا شيء منها: ينبغي استعمال أحد المتفاعلين بوفرة أو إزالة الماء (أو الإستر) تدريجيًا.
+E: الحفاز ودرجة الحرارة يسرّعان التفاعل دون تغيير حدّه (ثابتة التوازن ${K \approx 4}$ للأسترة تكاد لا تتعلق بدرجة الحرارة). إضافة الماء تزيح التوازن نحو الحلمأة وتُنقص المردود، وتقليص كمية الإيثانول يُنقصه كذلك. لرفع المردود نستعمل متفاعلًا بوفرة أو نزيل أحد النواتج.
+
+[CHI-371] esterification | advanced | keep
+Q: On mélange 2,0 mol d'acide éthanoïque et 1,0 mol d'éthanol. La constante d'équilibre de l'estérification vaut $K = 4$. On donne $\sqrt{48} \approx 6{,}93$. La quantité d'ester formée à l'équilibre vaut environ :
+- $0{,}67\ \mathrm{mol}$
+- $0{,}50\ \mathrm{mol}$
+- $1{,}0\ \mathrm{mol}$
+* $0{,}85\ \mathrm{mol}$
+- Aucune des propositions n'est correcte
+C: $x_{\acute{e}q} \approx 0{,}85\ \mathrm{mol}$.
+E: À l'équilibre : $K = \frac{x^2}{(2{,}0 - x)(1{,}0 - x)} = 4$, soit $3x^2 - 12x + 8 = 0$. Les racines sont $x = \frac{12 \pm \sqrt{48}}{6}$ ; seule $x = \frac{12 - 6{,}93}{6} \approx 0{,}85\ \mathrm{mol}$ est inférieure à $x_{max} = 1{,}0\ \mathrm{mol}$. Le rendement passe de 67 % (mélange équimolaire) à 85 % grâce à l'excès d'acide.
+AR:
+Q: نمزج 2,0 mol من حمض الإيثانويك و1,0 mol من الإيثانول. ثابتة التوازن للأسترة ${K = 4}$. نعطي ${\sqrt{48} \approx 6{,}93}$. كمية الإستر المتكونة عند التوازن تساوي تقريبًا:
+- $0{,}67\ \mathrm{mol}$
+- $0{,}50\ \mathrm{mol}$
+- $1{,}0\ \mathrm{mol}$
+* $0{,}85\ \mathrm{mol}$
+- لا يوجد أي اقتراح صحيح
+C: ${x_{\acute{e}q} \approx 0{,}85\ \mathrm{mol}}$.
+E: عند التوازن: ${K = \frac{x^2}{(2{,}0 - x)(1{,}0 - x)} = 4}$، أي ${3x^2 - 12x + 8 = 0}$. الجذران هما ${x = \frac{12 \pm \sqrt{48}}{6}}$؛ وحده ${x = \frac{12 - 6{,}93}{6} \approx 0{,}85\ \mathrm{mol}}$ أصغر من ${x_{max} = 1{,}0\ \mathrm{mol}}$. ينتقل المردود من 67 % (خليط متساوي المولات) إلى 85 % بفضل وفرة الحمض.
+
+[CHI-372] acide-base | intermediate | keep
+Q: On considère une solution aqueuse d'hydroxyde de sodium de concentration $C = 2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$ à $25\ ^\circ\mathrm{C}$ ($K_e = 10^{-14}$, $\log 2 = 0{,}3$). Son pH vaut :
+* $11{,}3$
+- $2{,}7$
+- $12{,}0$
+- $11{,}7$
+- Aucune des propositions n'est correcte
+C: $\mathrm{pH} = 11{,}3$.
+E: L'hydroxyde de sodium est une base forte : $[\mathrm{HO^-}] = C = 2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$. Alors $\mathrm{pH} = 14 + \log C = 14 + \log 2 - 3 = 11{,}3$. La valeur 2,7 est $-\log[\mathrm{HO^-}]$, souvent prise par erreur pour le pH.
+AR:
+Q: نعتبر محلولًا مائيًا لهيدروكسيد الصوديوم تركيزه ${C = 2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}}$ عند ${25\ ^\circ\mathrm{C}}$ (${K_e = 10^{-14}}$، ${\log 2 = 0{,}3}$). قيمة pH هذا المحلول:
+* $11{,}3$
+- $2{,}7$
+- $12{,}0$
+- $11{,}7$
+- لا يوجد أي اقتراح صحيح
+C: ${\mathrm{pH} = 11{,}3}$.
+E: هيدروكسيد الصوديوم قاعدة قوية: ${[\mathrm{HO^-}] = C = 2{,}0 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}}$. إذن ${\mathrm{pH} = 14 + \log C = 14 + \log 2 - 3 = 11{,}3}$. القيمة 2,7 هي ${-\log[\mathrm{HO^-}]}$ وكثيرًا ما تؤخذ خطأً على أنها pH.
+
+[CHI-373] acide-base | advanced | keep
+Q: Une solution d'ammoniac de concentration $C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$ a un pH de 10,6 à $25\ ^\circ\mathrm{C}$ ($K_e = 10^{-14}$, $10^{-0{,}4} \approx 0{,}40$). Le taux d'avancement final de la réaction de l'ammoniac avec l'eau vaut :
+- $40\ \%$
+- $0{,}4\ \%$
+* $4{,}0\ \%$
+- $10{,}6\ \%$
+- Aucune des propositions n'est correcte
+C: $\tau \approx 4{,}0\ \%$.
+E: $\mathrm{NH_3 + H_2O \rightleftharpoons NH_4^+ + HO^-}$. $[\mathrm{HO^-}]_f = \frac{K_e}{[\mathrm{H_3O^+}]} = 10^{-14 + 10{,}6} = 10^{-3{,}4} \approx 4{,}0 \times 10^{-4}\ \mathrm{mol \cdot L^{-1}}$. Donc $\tau = \frac{[\mathrm{HO^-}]_f}{C} = \frac{4{,}0 \times 10^{-4}}{1{,}0 \times 10^{-2}} = 0{,}040$ : l'ammoniac est une base faible.
+AR:
+Q: محلول للأمونياك تركيزه ${C = 1{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$ له pH يساوي 10,6 عند ${25\ ^\circ\mathrm{C}}$ (${K_e = 10^{-14}}$، ${10^{-0{,}4} \approx 0{,}40}$). نسبة التقدم النهائي لتفاعل الأمونياك مع الماء تساوي:
+- $40\ \%$
+- $0{,}4\ \%$
+* $4{,}0\ \%$
+- $10{,}6\ \%$
+- لا يوجد أي اقتراح صحيح
+C: ${\tau \approx 4{,}0\ \%}$.
+E: ${\mathrm{NH_3 + H_2O \rightleftharpoons NH_4^+ + HO^-}}$. ${[\mathrm{HO^-}]_f = \frac{K_e}{[\mathrm{H_3O^+}]} = 10^{-3{,}4} \approx 4{,}0 \times 10^{-4}\ \mathrm{mol \cdot L^{-1}}}$. إذن ${\tau = \frac{[\mathrm{HO^-}]_f}{C} = \frac{4{,}0 \times 10^{-4}}{1{,}0 \times 10^{-2}} = 0{,}040}$: الأمونياك قاعدة ضعيفة.
+
+[CHI-374] acide-base | advanced | keep
+Q: Le $pK_A$ du couple $\mathrm{NH_4^+/NH_3}$ vaut 9,2. Dans une solution de pH = 10,2, le rapport $\frac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]}$ vaut :
+- $0{,}1$
+- $1$
+- $100$
+* $10$
+- Aucune des propositions n'est correcte
+C: $\frac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]} = 10$.
+E: $\mathrm{pH} = pK_A + \log\frac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]}$, donc $\log\frac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]} = 10{,}2 - 9{,}2 = 1$ et le rapport vaut 10. Pour $\mathrm{pH} > pK_A$, c'est la forme basique qui prédomine.
+AR:
+Q: قيمة ${pK_A}$ للمزدوجة ${\mathrm{NH_4^+/NH_3}}$ هي 9,2. في محلول pH يساوي 10,2، تساوي النسبة ${\frac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]}}$:
+- $0{,}1$
+- $1$
+- $100$
+* $10$
+- لا يوجد أي اقتراح صحيح
+C: ${\frac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]} = 10}$.
+E: ${\mathrm{pH} = pK_A + \log\frac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]}}$، إذن ${\log\frac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]} = 10{,}2 - 9{,}2 = 1}$ والنسبة تساوي 10. عندما يكون ${\mathrm{pH} > pK_A}$ يكون الشكل القاعدي هو المهيمن.
+
+[CHI-375] oxydoreduction | intermediate | keep
+Q: En milieu acide, les ions permanganate oxydent les ions fer (II). Couples : $\mathrm{MnO_4^-/Mn^{2+}}$ et $\mathrm{Fe^{3+}/Fe^{2+}}$. L'équation de la réaction est :
+- $\mathrm{MnO_4^- + Fe^{2+} + 8\,H^+ \rightarrow Mn^{2+} + Fe^{3+} + 4\,H_2O}$
+* $\mathrm{MnO_4^- + 5\,Fe^{2+} + 8\,H^+ \rightarrow Mn^{2+} + 5\,Fe^{3+} + 4\,H_2O}$
+- $\mathrm{Mn^{2+} + 5\,Fe^{3+} + 4\,H_2O \rightarrow MnO_4^- + 5\,Fe^{2+} + 8\,H^+}$
+- $\mathrm{MnO_4^- + 5\,Fe^{3+} + 8\,H^+ \rightarrow Mn^{2+} + 5\,Fe^{2+} + 4\,H_2O}$
+- Aucune des propositions n'est correcte
+C: $\mathrm{MnO_4^- + 5\,Fe^{2+} + 8\,H^+ \rightarrow Mn^{2+} + 5\,Fe^{3+} + 4\,H_2O}$.
+E: Demi-équations : $\mathrm{MnO_4^- + 8\,H^+ + 5\,e^- \rightarrow Mn^{2+} + 4\,H_2O}$ et $\mathrm{Fe^{2+} \rightarrow Fe^{3+} + e^-}$, à multiplier par 5 pour échanger le même nombre d'électrons. L'équation sans le coefficient 5 n'est pas équilibrée en charges ; la troisième est la réaction inverse, la quatrième fait réagir l'oxydant du second couple au lieu de son réducteur.
+AR:
+Q: في وسط حمضي، تؤكسد أيونات البرمنغنات أيونات الحديد II. المزدوجتان: ${\mathrm{MnO_4^-/Mn^{2+}}}$ و${\mathrm{Fe^{3+}/Fe^{2+}}}$. معادلة التفاعل هي:
+- $\mathrm{MnO_4^- + Fe^{2+} + 8\,H^+ \rightarrow Mn^{2+} + Fe^{3+} + 4\,H_2O}$
+* $\mathrm{MnO_4^- + 5\,Fe^{2+} + 8\,H^+ \rightarrow Mn^{2+} + 5\,Fe^{3+} + 4\,H_2O}$
+- $\mathrm{Mn^{2+} + 5\,Fe^{3+} + 4\,H_2O \rightarrow MnO_4^- + 5\,Fe^{2+} + 8\,H^+}$
+- $\mathrm{MnO_4^- + 5\,Fe^{3+} + 8\,H^+ \rightarrow Mn^{2+} + 5\,Fe^{2+} + 4\,H_2O}$
+- لا يوجد أي اقتراح صحيح
+C: ${\mathrm{MnO_4^- + 5\,Fe^{2+} + 8\,H^+ \rightarrow Mn^{2+} + 5\,Fe^{3+} + 4\,H_2O}}$.
+E: نصفا المعادلتين: ${\mathrm{MnO_4^- + 8\,H^+ + 5\,e^- \rightarrow Mn^{2+} + 4\,H_2O}}$ و${\mathrm{Fe^{2+} \rightarrow Fe^{3+} + e^-}}$، وتُضرب الثانية في 5 لتبادل نفس عدد الإلكترونات. المعادلة بدون المعامل 5 غير متوازنة من حيث الشحن؛ والثالثة هي التفاعل المعاكس، والرابعة تُفاعل مؤكسد المزدوجة الثانية بدل مختزلها.
+
+[CHI-376] oxydoreduction | advanced | keep
+Q: On dose $V_1 = 10{,}0\ \mathrm{mL}$ d'une solution d'ions $\mathrm{Fe^{2+}}$ par une solution acidifiée de permanganate de potassium de concentration $C_2 = 2{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$. L'équivalence est obtenue pour $V_{2E} = 8{,}0\ \mathrm{mL}$. La concentration des ions fer (II) vaut :
+- $1{,}6 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$
+- $4{,}0 \times 10^{-1}\ \mathrm{mol \cdot L^{-1}}$
+- $3{,}2 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$
+- $1{,}6 \times 10^{-1}\ \mathrm{mol \cdot L^{-1}}$
+* Aucune des propositions n'est correcte
+C: $C_1 = 8{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$, valeur absente des propositions A à D.
+E: À l'équivalence, $\frac{n(\mathrm{Fe^{2+}})}{5} = n(\mathrm{MnO_4^-})$, soit $C_1 V_1 = 5\,C_2 V_{2E}$. Donc $C_1 = \frac{5 \times 2{,}0 \times 10^{-2} \times 8{,}0}{10{,}0} = 8{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$. Sans le coefficient 5, on trouverait $1{,}6 \times 10^{-2}$ ; en l'appliquant deux fois, $4{,}0 \times 10^{-1}$.
+AR:
+Q: نعاير ${V_1 = 10{,}0\ \mathrm{mL}}$ من محلول أيونات ${\mathrm{Fe^{2+}}}$ بمحلول محمض لبرمنغنات البوتاسيوم تركيزه ${C_2 = 2{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$. نحصل على التكافؤ عند ${V_{2E} = 8{,}0\ \mathrm{mL}}$. تركيز أيونات الحديد II يساوي:
+- $1{,}6 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}$
+- $4{,}0 \times 10^{-1}\ \mathrm{mol \cdot L^{-1}}$
+- $3{,}2 \times 10^{-3}\ \mathrm{mol \cdot L^{-1}}$
+- $1{,}6 \times 10^{-1}\ \mathrm{mol \cdot L^{-1}}$
+* لا يوجد أي اقتراح صحيح
+C: ${C_1 = 8{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$، وهي قيمة غير واردة في الاقتراحات من A إلى D.
+E: عند التكافؤ ${\frac{n(\mathrm{Fe^{2+}})}{5} = n(\mathrm{MnO_4^-})}$، أي ${C_1 V_1 = 5\,C_2 V_{2E}}$. إذن ${C_1 = \frac{5 \times 2{,}0 \times 10^{-2} \times 8{,}0}{10{,}0} = 8{,}0 \times 10^{-2}\ \mathrm{mol \cdot L^{-1}}}$. بدون المعامل 5 نجد ${1{,}6 \times 10^{-2}}$، وبتطبيقه مرتين ${4{,}0 \times 10^{-1}}$.

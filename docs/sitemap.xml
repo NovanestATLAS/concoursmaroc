@@ -380,21 +380,33 @@
     <loc>https://www.maroc-concour.com/qcm/mathematiques-bac/</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/mathematiques-bac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/mathematiques-bac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/mathematiques-bac/"/>
   </url>
   <url>
     <loc>https://www.maroc-concour.com/qcm/physique-bac/</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/physique-bac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/physique-bac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/physique-bac/"/>
   </url>
   <url>
     <loc>https://www.maroc-concour.com/qcm/chimie-bac/</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/chimie-bac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/chimie-bac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/chimie-bac/"/>
   </url>
   <url>
     <loc>https://www.maroc-concour.com/qcm/svt-biologie/</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/svt-biologie/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/svt-biologie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/svt-biologie/"/>
   </url>
   <url>
     <loc>https://www.maroc-concour.com/qcm/francais/</loc>
@@ -437,7 +449,7 @@
   </url>
   <url>
     <loc>https://www.maroc-concour.com/qcm/architecture-art/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -966,6 +978,38 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/calcul-raisonnement-numerique/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/calcul-raisonnement-numerique/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/calcul-raisonnement-numerique/"/>
+  </url>
+  <url>
+    <loc>https://www.maroc-concour.com/ar/qcm/mathematiques-bac/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/mathematiques-bac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/mathematiques-bac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/mathematiques-bac/"/>
+  </url>
+  <url>
+    <loc>https://www.maroc-concour.com/ar/qcm/physique-bac/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/physique-bac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/physique-bac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/physique-bac/"/>
+  </url>
+  <url>
+    <loc>https://www.maroc-concour.com/ar/qcm/chimie-bac/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/chimie-bac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/chimie-bac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/chimie-bac/"/>
+  </url>
+  <url>
+    <loc>https://www.maroc-concour.com/ar/qcm/svt-biologie/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maroc-concour.com/qcm/svt-biologie/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.maroc-concour.com/ar/qcm/svt-biologie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maroc-concour.com/ar/qcm/svt-biologie/"/>
   </url>
   <url>
     <loc>https://www.maroc-concour.com/ar/qcm/langue-arabe/</loc>

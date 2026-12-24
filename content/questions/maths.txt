@@ -2783,3 +2783,279 @@ Q: حل المعادلة التفاضلية ${y' = -2y}$ الذي يحقق ${y(0
 - $y(x) = 3 - 6x$
 C: ${y(x) = 3e^{-2x}}$.
 E: حلول المعادلة ${y' = ay}$ هي الدوال ${x \mapsto C\,e^{ax}}$. هنا ${a = -2}$ و${y(0) = C = 3}$، إذن ${y(x) = 3e^{-2x}}$.
+
+# ---------------------------------------------------------------------------
+# lot-2026-12-annales : un « sujet » complet de mathématiques (14 questions) au
+# format du concours commun de médecine : 5 propositions, la proposition E
+# « Aucune des propositions n'est correcte » toujours en dernier (drapeau keep).
+# Même répartition par chapitre que le sujet de juillet 2025 (intégrales, suite,
+# complexes, continuité, dérivation, exponentielle, probabilités, géométrie dans
+# l'espace) ; fonctions, valeurs et énoncés réécrits, corrections rédigées pour
+# le site.
+@source src-annales-medecine
+
+[MAT-363] integrales | intermediate | keep
+Q: Que vaut l'intégrale $I = \int_0^{2\pi} |\sin x|\,dx$ ?
+- $0$
+- $2$
+- $2\pi$
+* $4$
+- Aucune des propositions n'est correcte
+C: $I = 4$.
+E: Sur $[0 ; \pi]$, $\sin x \geq 0$ et $\int_0^{\pi} \sin x\,dx = [-\cos x]_0^{\pi} = 2$. Sur $[\pi ; 2\pi]$, $|\sin x| = -\sin x$ et l'intégrale vaut aussi 2. Donc $I = 4$. La réponse 0 est l'intégrale de $\sin x$ sans valeur absolue : les aires positives et négatives se compensent.
+AR:
+Q: ما قيمة التكامل ${I = \int_0^{2\pi} |\sin x|\,dx}$؟
+- $0$
+- $2$
+- $2\pi$
+* $4$
+- لا يوجد أي اقتراح صحيح
+C: ${I = 4}$.
+E: على المجال ${[0 ; \pi]}$ لدينا ${\sin x \geq 0}$ و${\int_0^{\pi} \sin x\,dx = [-\cos x]_0^{\pi} = 2}$. وعلى ${[\pi ; 2\pi]}$ لدينا ${|\sin x| = -\sin x}$ ويساوي التكامل 2 أيضًا. إذن ${I = 4}$. الجواب 0 هو تكامل ${\sin x}$ دون القيمة المطلقة: تتعادل المساحات الموجبة والسالبة.
+
+[MAT-364] integrales | advanced | keep
+Q: Que vaut l'intégrale $J = \int_0^1 \frac{x}{(1+x^2)^2}\,dx$ ?
+- $\frac{1}{2}$
+* $\frac{1}{4}$
+- $\frac{\ln 2}{2}$
+- $\frac{1}{8}$
+- Aucune des propositions n'est correcte
+C: $J = \frac{1}{4}$.
+E: La fonction $x \mapsto \frac{x}{(1+x^2)^2}$ est de la forme $\frac{1}{2}\,u'\,u^{-2}$ avec $u = 1 + x^2$. Une primitive est $-\frac{1}{2(1+x^2)}$. Donc $J = -\frac{1}{4} + \frac{1}{2} = \frac{1}{4}$. La valeur $\frac{\ln 2}{2}$ serait l'intégrale de $\frac{x}{1+x^2}$.
+AR:
+Q: ما قيمة التكامل ${J = \int_0^1 \frac{x}{(1+x^2)^2}\,dx}$؟
+- $\frac{1}{2}$
+* $\frac{1}{4}$
+- $\frac{\ln 2}{2}$
+- $\frac{1}{8}$
+- لا يوجد أي اقتراح صحيح
+C: ${J = \frac{1}{4}}$.
+E: الدالة ${x \mapsto \frac{x}{(1+x^2)^2}}$ على الشكل ${\frac{1}{2}\,u'\,u^{-2}}$ مع ${u = 1 + x^2}$. دالة أصلية لها هي ${-\frac{1}{2(1+x^2)}}$. إذن ${J = -\frac{1}{4} + \frac{1}{2} = \frac{1}{4}}$. القيمة ${\frac{\ln 2}{2}}$ هي تكامل ${\frac{x}{1+x^2}}$.
+
+[MAT-365] suites | advanced | keep
+Q: Soit la suite définie par $U_0 = 0$ et, pour tout $n \geq 0$, $U_{n+1} = \sqrt{6 + U_n}$. On admet qu'elle est croissante et majorée par 3. Sa limite est :
+- $\sqrt{6}$
+- $2$
+* $3$
+- La suite diverge
+- Aucune des propositions n'est correcte
+C: $\lim U_n = 3$.
+E: Croissante et majorée, la suite converge vers un réel $\ell \geq 0$. La fonction $x \mapsto \sqrt{6+x}$ étant continue, $\ell = \sqrt{6 + \ell}$, soit $\ell^2 - \ell - 6 = 0$, d'où $\ell = 3$ ou $\ell = -2$. Comme $\ell \geq 0$, $\ell = 3$. $\sqrt{6}$ n'est que la valeur de $U_1$.
+AR:
+Q: نعتبر المتتالية المعرفة بـ${U_0 = 0}$ ولكل ${n \geq 0}$: ${U_{n+1} = \sqrt{6 + U_n}}$. نقبل أنها تزايدية ومكبورة بالعدد 3. نهايتها هي:
+- $\sqrt{6}$
+- $2$
+* $3$
+- المتتالية متباعدة
+- لا يوجد أي اقتراح صحيح
+C: ${\lim U_n = 3}$.
+E: بما أنها تزايدية ومكبورة، فهي متقاربة نحو عدد حقيقي ${\ell \geq 0}$. وبما أن الدالة ${x \mapsto \sqrt{6+x}}$ متصلة، فإن ${\ell = \sqrt{6 + \ell}}$، أي ${\ell^2 - \ell - 6 = 0}$، ومنه ${\ell = 3}$ أو ${\ell = -2}$. وبما أن ${\ell \geq 0}$ فإن ${\ell = 3}$. أما $\sqrt{6}$ فهي فقط قيمة ${U_1}$.
+
+[MAT-366] complexes | intermediate | keep
+Q: Le module et un argument du nombre complexe $z = 1 - i\sqrt{3}$ sont :
+* $|z| = 2$ et $\arg z = -\frac{\pi}{3}$
+- $|z| = 2$ et $\arg z = \frac{\pi}{3}$
+- $|z| = 4$ et $\arg z = -\frac{\pi}{3}$
+- $|z| = \sqrt{2}$ et $\arg z = -\frac{\pi}{6}$
+- Aucune des propositions n'est correcte
+C: $|z| = 2$, $\arg z \equiv -\frac{\pi}{3}\ [2\pi]$.
+E: $|z| = \sqrt{1^2 + (\sqrt{3})^2} = 2$, puis $z = 2\left(\frac{1}{2} - i\frac{\sqrt{3}}{2}\right)$ : $\cos\theta = \frac{1}{2}$ et $\sin\theta = -\frac{\sqrt{3}}{2}$, donc $\theta = -\frac{\pi}{3}$. Le signe négatif de la partie imaginaire exclut $\frac{\pi}{3}$ ; $|z| = 4$ oublie la racine carrée.
+AR:
+Q: معيار وعمدة للعدد العقدي ${z = 1 - i\sqrt{3}}$ هما:
+* $|z| = 2$ و$\arg z = -\frac{\pi}{3}$
+- $|z| = 2$ و$\arg z = \frac{\pi}{3}$
+- $|z| = 4$ و$\arg z = -\frac{\pi}{3}$
+- $|z| = \sqrt{2}$ و$\arg z = -\frac{\pi}{6}$
+- لا يوجد أي اقتراح صحيح
+C: ${|z| = 2}$ و${\arg z \equiv -\frac{\pi}{3}\ [2\pi]}$.
+E: ${|z| = \sqrt{1^2 + (\sqrt{3})^2} = 2}$، ثم ${z = 2\left(\frac{1}{2} - i\frac{\sqrt{3}}{2}\right)}$: ${\cos\theta = \frac{1}{2}}$ و${\sin\theta = -\frac{\sqrt{3}}{2}}$، إذن ${\theta = -\frac{\pi}{3}}$. إشارة الجزء التخيلي السالبة تستبعد $\frac{\pi}{3}$، و${|z| = 4}$ تُهمل الجذر المربع.
+
+[MAT-367] complexes | advanced | keep
+Q: Que vaut $(1 + i)^8$ ?
+- $16\,i$
+- $-16$
+- $8$
+- $256$
+* Aucune des propositions n'est correcte
+C: $(1+i)^8 = 16$, valeur absente des propositions A à D.
+E: $(1+i)^2 = 1 + 2i + i^2 = 2i$, donc $(1+i)^8 = (2i)^4 = 16\,i^4 = 16$. Avec la forme exponentielle : $1 + i = \sqrt{2}\,e^{i\pi/4}$ et $(1+i)^8 = (\sqrt{2})^8 e^{2i\pi} = 16$. La valeur 256 vient de $2^8$ au lieu de $(\sqrt{2})^8$.
+AR:
+Q: ما قيمة ${(1 + i)^8}$؟
+- $16\,i$
+- $-16$
+- $8$
+- $256$
+* لا يوجد أي اقتراح صحيح
+C: ${(1+i)^8 = 16}$، وهي قيمة غير واردة في الاقتراحات من A إلى D.
+E: ${(1+i)^2 = 1 + 2i + i^2 = 2i}$، إذن ${(1+i)^8 = (2i)^4 = 16\,i^4 = 16}$. بالشكل الأسي: ${1 + i = \sqrt{2}\,e^{i\pi/4}}$ و${(1+i)^8 = (\sqrt{2})^8 e^{2i\pi} = 16}$. القيمة 256 تأتي من ${2^8}$ بدل ${(\sqrt{2})^8}$.
+
+[MAT-368] complexes | advanced | keep
+Q: Soit $\omega = e^{\frac{2i\pi}{7}}$. Que vaut $S = \omega + \omega^2 + \omega^3 + \omega^4 + \omega^5 + \omega^6$ ?
+- $0$
+- $1$
+- $7$
+* $-1$
+- Aucune des propositions n'est correcte
+C: $S = -1$.
+E: $\omega \neq 1$ et $\omega^7 = 1$. La somme géométrique donne $1 + \omega + \dots + \omega^6 = \frac{1 - \omega^7}{1 - \omega} = 0$ : la somme des sept racines septièmes de l'unité est nulle. En retirant le terme 1, on obtient $S = -1$. La réponse 0 oublie que la somme demandée ne contient pas le terme $\omega^0 = 1$.
+AR:
+Q: ليكن ${\omega = e^{\frac{2i\pi}{7}}}$. ما قيمة ${S = \omega + \omega^2 + \omega^3 + \omega^4 + \omega^5 + \omega^6}$؟
+- $0$
+- $1$
+- $7$
+* $-1$
+- لا يوجد أي اقتراح صحيح
+C: ${S = -1}$.
+E: لدينا ${\omega \neq 1}$ و${\omega^7 = 1}$. مجموع المتتالية الهندسية يعطي ${1 + \omega + \dots + \omega^6 = \frac{1 - \omega^7}{1 - \omega} = 0}$: مجموع الجذور السابعة السبعة للوحدة منعدم. بحذف الحد 1 نحصل على ${S = -1}$. الجواب 0 يُغفل أن المجموع المطلوب لا يتضمن الحد ${\omega^0 = 1}$.
+
+[MAT-369] continuite | intermediate | keep
+Q: On définit $f(x) = \frac{\sqrt{4 + x} - 2}{x}$ pour $x \neq 0$ (et $x \geq -4$), et $f(0) = a$. Pour quelle valeur de $a$ la fonction $f$ est-elle continue en 0 ?
+- $0$
+- $\frac{1}{2}$
+* $\frac{1}{4}$
+- $2$
+- Aucune des propositions n'est correcte
+C: $a = \frac{1}{4}$.
+E: Avec l'expression conjuguée : $\frac{\sqrt{4+x} - 2}{x} = \frac{(4 + x) - 4}{x\left(\sqrt{4+x} + 2\right)} = \frac{1}{\sqrt{4+x} + 2}$, qui tend vers $\frac{1}{4}$ quand $x \to 0$. On peut aussi reconnaître le nombre dérivé de $\sqrt{4+x}$ en 0 : $\frac{1}{2\sqrt{4}} = \frac{1}{4}$.
+AR:
+Q: نعرف ${f(x) = \frac{\sqrt{4 + x} - 2}{x}}$ من أجل ${x \neq 0}$ (و${x \geq -4}$)، و${f(0) = a}$. من أجل أي قيمة لـ$a$ تكون الدالة $f$ متصلة في 0؟
+- $0$
+- $\frac{1}{2}$
+* $\frac{1}{4}$
+- $2$
+- لا يوجد أي اقتراح صحيح
+C: ${a = \frac{1}{4}}$.
+E: باستعمال المرافق: ${\frac{\sqrt{4+x} - 2}{x} = \frac{(4 + x) - 4}{x\left(\sqrt{4+x} + 2\right)} = \frac{1}{\sqrt{4+x} + 2}}$، التي تؤول إلى $\frac{1}{4}$ عندما يؤول $x$ إلى 0. يمكن أيضًا التعرف على العدد المشتق لـ${\sqrt{4+x}}$ في 0: ${\frac{1}{2\sqrt{4}} = \frac{1}{4}}$.
+
+[MAT-370] derivation | intermediate | keep
+Q: Quelle est la valeur maximale sur $\mathbb{R}$ de la fonction $f(x) = \sin x + \sqrt{3}\cos x$ ?
+- $1 + \sqrt{3}$
+* $2$
+- $\sqrt{3}$
+- $4$
+- Aucune des propositions n'est correcte
+C: Le maximum vaut 2.
+E: $f(x) = 2\left(\frac{1}{2}\sin x + \frac{\sqrt{3}}{2}\cos x\right) = 2\sin\left(x + \frac{\pi}{3}\right)$, dont le maximum est 2, atteint pour $x = \frac{\pi}{6} + 2k\pi$. La valeur $1 + \sqrt{3}$ supposerait que $\sin x$ et $\cos x$ valent 1 en même temps, ce qui est impossible.
+AR:
+Q: ما القيمة القصوى على $\mathbb{R}$ للدالة ${f(x) = \sin x + \sqrt{3}\cos x}$؟
+- $1 + \sqrt{3}$
+* $2$
+- $\sqrt{3}$
+- $4$
+- لا يوجد أي اقتراح صحيح
+C: القيمة القصوى تساوي 2.
+E: ${f(x) = 2\left(\frac{1}{2}\sin x + \frac{\sqrt{3}}{2}\cos x\right) = 2\sin\left(x + \frac{\pi}{3}\right)}$، وقيمتها القصوى 2، تُبلغ من أجل ${x = \frac{\pi}{6} + 2k\pi}$. القيمة ${1 + \sqrt{3}}$ تفترض أن ${\sin x}$ و${\cos x}$ يساويان 1 في آن واحد، وهذا مستحيل.
+
+[MAT-371] derivation | advanced | keep
+Q: Soit $f(x) = x\,e^{-x}$ définie sur $\mathbb{R}$. Le maximum de $f$ vaut :
+- $e$
+- $0$
+* $\frac{1}{e}$
+- $-\frac{1}{e}$
+- Aucune des propositions n'est correcte
+C: $\max f = f(1) = \frac{1}{e}$.
+E: $f'(x) = e^{-x} - x\,e^{-x} = (1 - x)\,e^{-x}$, du signe de $1 - x$ : $f$ est croissante sur $]-\infty ; 1]$ et décroissante sur $[1 ; +\infty[$. Le maximum est $f(1) = e^{-1} = \frac{1}{e} \approx 0{,}37$.
+AR:
+Q: لتكن ${f(x) = x\,e^{-x}}$ معرفة على $\mathbb{R}$. القيمة القصوى للدالة $f$ تساوي:
+- $e$
+- $0$
+* $\frac{1}{e}$
+- $-\frac{1}{e}$
+- لا يوجد أي اقتراح صحيح
+C: ${\max f = f(1) = \frac{1}{e}}$.
+E: ${f'(x) = e^{-x} - x\,e^{-x} = (1 - x)\,e^{-x}}$، وإشارتها هي إشارة ${1 - x}$: الدالة $f$ تزايدية على ${]-\infty ; 1]}$ وتناقصية على ${[1 ; +\infty[}$. القيمة القصوى هي ${f(1) = e^{-1} = \frac{1}{e} \approx 0{,}37}$.
+
+[MAT-372] exponentielle | intermediate | keep
+Q: Résoudre dans $\mathbb{R}$ l'équation $\frac{e^{3x+1}}{\sqrt{e^{2x-2}}} = e^{x}$. La solution est :
+* $x = -2$
+- $x = 2$
+- $x = \frac{1}{2}$
+- $x = -1$
+- Aucune des propositions n'est correcte
+C: $x = -2$.
+E: $\sqrt{e^{2x-2}} = e^{x-1}$, donc le membre de gauche vaut $e^{(3x+1)-(x-1)} = e^{2x+2}$. L'équation devient $e^{2x+2} = e^{x}$, soit $2x + 2 = x$ par stricte croissance de l'exponentielle : $x = -2$.
+AR:
+Q: حل في $\mathbb{R}$ المعادلة ${\frac{e^{3x+1}}{\sqrt{e^{2x-2}}} = e^{x}}$. الحل هو:
+* $x = -2$
+- $x = 2$
+- $x = \frac{1}{2}$
+- $x = -1$
+- لا يوجد أي اقتراح صحيح
+C: ${x = -2}$.
+E: ${\sqrt{e^{2x-2}} = e^{x-1}}$، إذن يساوي الطرف الأول ${e^{(3x+1)-(x-1)} = e^{2x+2}}$. تصبح المعادلة ${e^{2x+2} = e^{x}}$، أي ${2x + 2 = x}$ لأن الدالة الأسية تزايدية قطعًا: ${x = -2}$.
+
+[MAT-373] probabilites | intermediate | keep
+Q: On lance trois fois de suite une pièce de monnaie équilibrée. Quelle est la probabilité d'obtenir au moins une fois « pile » ?
+- $\frac{1}{8}$
+- $\frac{3}{8}$
+- $\frac{1}{2}$
+* $\frac{7}{8}$
+- Aucune des propositions n'est correcte
+C: $\frac{7}{8}$.
+E: L'événement contraire est « obtenir face aux trois lancers », de probabilité $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$ (lancers indépendants). Donc $p = 1 - \frac{1}{8} = \frac{7}{8}$. La valeur $\frac{3}{8}$ est la probabilité d'obtenir exactement une fois pile.
+AR:
+Q: نرمي قطعة نقدية متوازنة ثلاث مرات متتالية. ما احتمال الحصول على «ظهر» (pile) مرة واحدة على الأقل؟
+- $\frac{1}{8}$
+- $\frac{3}{8}$
+- $\frac{1}{2}$
+* $\frac{7}{8}$
+- لا يوجد أي اقتراح صحيح
+C: $\frac{7}{8}$.
+E: الحدث المضاد هو «الحصول على الوجه الآخر في الرميات الثلاث»، واحتماله ${\left(\frac{1}{2}\right)^3 = \frac{1}{8}}$ (رميات مستقلة). إذن ${p = 1 - \frac{1}{8} = \frac{7}{8}}$. القيمة $\frac{3}{8}$ هي احتمال الحصول على «ظهر» مرة واحدة بالضبط.
+
+[MAT-374] probabilites | advanced | keep
+Q: Une urne contient 8 jetons indiscernables au toucher : 5 blancs numérotés de 1 à 5 et 3 verts numérotés de 1 à 3. On tire simultanément 2 jetons. On note A : « les deux jetons ont la même couleur » et B : « la somme des deux numéros est paire ». La probabilité $P_A(B)$ vaut :
+- $\frac{13}{28}$
+* $\frac{5}{13}$
+- $\frac{5}{28}$
+- $\frac{4}{13}$
+- Aucune des propositions n'est correcte
+C: $P_A(B) = \frac{5}{13}$.
+E: Il y a $\binom{8}{2} = 28$ tirages. $A$ en compte $\binom{5}{2} + \binom{3}{2} = 10 + 3 = 13$. Une somme est paire quand les deux numéros ont la même parité : blancs impairs $\{1, 3, 5\}$ : 3 paires, blancs pairs $\{2, 4\}$ : 1 paire, verts impairs $\{1, 3\}$ : 1 paire, soit 5 tirages dans $A \cap B$. Donc $P_A(B) = \frac{5}{13}$ ; $\frac{5}{28}$ est $P(A \cap B)$ et $\frac{13}{28}$ est $P(A)$.
+AR:
+Q: يحتوي صندوق على 8 بيدقات لا يمكن التمييز بينها باللمس: 5 بيضاء مرقمة من 1 إلى 5 و3 خضراء مرقمة من 1 إلى 3. نسحب عشوائيًا وفي آن واحد بيدقتين. نعتبر الحدثين A: «البيدقتان من نفس اللون» وB: «مجموع الرقمين زوجي». الاحتمال ${P_A(B)}$ يساوي:
+- $\frac{13}{28}$
+* $\frac{5}{13}$
+- $\frac{5}{28}$
+- $\frac{4}{13}$
+- لا يوجد أي اقتراح صحيح
+C: ${P_A(B) = \frac{5}{13}}$.
+E: عدد السحبات ${\binom{8}{2} = 28}$. يضم الحدث $A$ ما مجموعه ${\binom{5}{2} + \binom{3}{2} = 13}$ سحبة. يكون المجموع زوجيًا عندما يكون للرقمين نفس الزوجية: البيضاء الفردية ${\{1, 3, 5\}}$: 3 أزواج، البيضاء الزوجية ${\{2, 4\}}$: زوج واحد، الخضراء الفردية ${\{1, 3\}}$: زوج واحد، أي 5 سحبات في ${A \cap B}$. إذن ${P_A(B) = \frac{5}{13}}$؛ و$\frac{5}{28}$ هي ${P(A \cap B)}$ و$\frac{13}{28}$ هي ${P(A)}$.
+
+[MAT-375] geometrie-espace | intermediate | keep
+Q: Dans un repère orthonormé de l'espace, la distance du point $A(1 ; 2 ; -1)$ au plan $(P) : 2x - y + 2z + 3 = 0$ vaut :
+- $1$
+- $3$
+* $\frac{1}{3}$
+- $\frac{1}{9}$
+- Aucune des propositions n'est correcte
+C: $d(A, P) = \frac{1}{3}$.
+E: $d(A, P) = \frac{|2 \times 1 - 2 + 2 \times (-1) + 3|}{\sqrt{2^2 + (-1)^2 + 2^2}} = \frac{|1|}{3} = \frac{1}{3}$. La valeur $\frac{1}{9}$ vient d'une division par la somme des carrés au lieu de sa racine.
+AR:
+Q: في معلم متعامد ممنظم للفضاء، المسافة بين النقطة ${A(1 ; 2 ; -1)}$ والمستوى ${(P) : 2x - y + 2z + 3 = 0}$ تساوي:
+- $1$
+- $3$
+* $\frac{1}{3}$
+- $\frac{1}{9}$
+- لا يوجد أي اقتراح صحيح
+C: ${d(A, P) = \frac{1}{3}}$.
+E: ${d(A, P) = \frac{|2 \times 1 - 2 + 2 \times (-1) + 3|}{\sqrt{2^2 + (-1)^2 + 2^2}} = \frac{1}{3}}$. القيمة $\frac{1}{9}$ ناتجة عن القسمة على مجموع المربعات بدل جذره المربع.
+
+[MAT-376] geometrie-espace | advanced | keep
+Q: On donne les points $A(1 ; 0 ; 2)$, $B(2 ; 1 ; 3)$, $C(0 ; 2 ; 1)$ et $D(2 ; 4 ; 3)$. Existe-t-il des réels $x$ et $y$ tels que $\overrightarrow{AD} = x\,\overrightarrow{AB} + y\,\overrightarrow{AC}$ ?
+* Oui, pour $x = 2$ et $y = 1$
+- Oui, pour $x = 1$ et $y = 2$
+- Oui, pour $x = 1$ et $y = 1$
+- Non, les points A, B, C et D ne sont pas coplanaires
+- Aucune des propositions n'est correcte
+C: Oui : $\overrightarrow{AD} = 2\,\overrightarrow{AB} + \overrightarrow{AC}$.
+E: $\overrightarrow{AB} = (1 ; 1 ; 1)$, $\overrightarrow{AC} = (-1 ; 2 ; -1)$ et $\overrightarrow{AD} = (1 ; 4 ; 1)$. Le système $x - y = 1$, $x + 2y = 4$, $x - y = 1$ donne $y = 1$ et $x = 2$ ; la troisième équation est vérifiée. Les points A, B, C et D sont donc coplanaires. Avec $x = 1$ et $y = 2$, on obtiendrait $(-1 ; 5 ; -1)$.
+AR:
+Q: نعتبر النقط ${A(1 ; 0 ; 2)}$ و${B(2 ; 1 ; 3)}$ و${C(0 ; 2 ; 1)}$ و${D(2 ; 4 ; 3)}$. هل يوجد عددان حقيقيان $x$ و$y$ بحيث ${\overrightarrow{AD} = x\,\overrightarrow{AB} + y\,\overrightarrow{AC}}$؟
+* نعم، من أجل $x = 2$ و$y = 1$
+- نعم، من أجل $x = 1$ و$y = 2$
+- نعم، من أجل $x = 1$ و$y = 1$
+- لا، النقط A وB وC وD غير مستوائية
+- لا يوجد أي اقتراح صحيح
+C: نعم: ${\overrightarrow{AD} = 2\,\overrightarrow{AB} + \overrightarrow{AC}}$.
+E: ${\overrightarrow{AB} = (1 ; 1 ; 1)}$ و${\overrightarrow{AC} = (-1 ; 2 ; -1)}$ و${\overrightarrow{AD} = (1 ; 4 ; 1)}$. النظمة ${x - y = 1}$ و${x + 2y = 4}$ و${x - y = 1}$ تعطي ${y = 1}$ و${x = 2}$، والمعادلة الثالثة محققة. إذن النقط A وB وC وD مستوائية. ومن أجل ${x = 1}$ و${y = 2}$ نحصل على ${(-1 ; 5 ; -1)}$.

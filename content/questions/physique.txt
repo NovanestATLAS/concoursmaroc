@@ -2283,3 +2283,279 @@ Q: تنتشر موجة فوق صوتية ترددها ${40\ \mathrm{kHz}}$ في 
 - $1{,}2\ \mathrm{mm}$
 C: ${\lambda = 8{,}5\ \mathrm{mm}}$.
 E: ${\lambda = \frac{v}{N} = \frac{340}{40 \times 10^{3}} = 8{,}5 \times 10^{-3}\ \mathrm{m}}$، أي ${8{,}5\ \mathrm{mm}}$.
+
+# ---------------------------------------------------------------------------
+# lot-2026-12-annales : un « sujet » complet de physique (14 questions) au
+# format du concours commun de médecine : 5 propositions, la proposition E
+# « Aucune des propositions n'est correcte » toujours en dernier (drapeau keep),
+# questions groupées par exercice comme dans les sujets officiels (pendule
+# élastique, dipôle RL, radioactivité, ondes lumineuses). Inspiré de la
+# structure du sujet de juillet 2025 ; contextes, valeurs et énoncés réécrits,
+# corrections rédigées pour le site.
+@source src-annales-medecine
+
+[PHY-363] oscillateurs | intermediate | keep
+Q: Un pendule élastique horizontal est formé d'un solide de masse $m = 400\ \mathrm{g}$ et d'un ressort de raideur $K$ ; les frottements sont négligés. L'enregistrement de l'abscisse $x(t)$ du centre d'inertie donne une période propre $T_0 = 0{,}4\ \mathrm{s}$ et une amplitude $X_m = 2{,}0\ \mathrm{cm}$, avec $x = +X_m$ à $t = 0$. L'équation horaire du mouvement (en mètres) est :
+- $x = 2{,}0 \times 10^{-2} \cos(5\pi t + \pi)$
+* $x = 2{,}0 \times 10^{-2} \cos(5\pi t)$
+- $x = 2{,}0 \times 10^{-2} \cos(10\pi t)$
+- $x = 4{,}0 \times 10^{-2} \cos(5\pi t)$
+- Aucune des propositions n'est correcte
+C: $x = 2{,}0 \times 10^{-2} \cos(5\pi t)$.
+E: La solution s'écrit $x = X_m \cos\left(\frac{2\pi}{T_0} t + \varphi\right)$ avec $\frac{2\pi}{T_0} = \frac{2\pi}{0{,}4} = 5\pi\ \mathrm{rad \cdot s^{-1}}$. À $t = 0$, $x = X_m$ impose $\cos\varphi = 1$, donc $\varphi = 0$. La phase $\pi$ correspondrait à un départ en $x = -X_m$, et $4{,}0\ \mathrm{cm}$ est l'amplitude crête à crête.
+AR:
+Q: يتكون نواس مرن أفقي من جسم صلب كتلته ${m = 400\ \mathrm{g}}$ ونابض صلابته $K$؛ نهمل الاحتكاكات. يعطي تسجيل أفصول مركز القصور ${x(t)}$ دورًا خاصًا ${T_0 = 0{,}4\ \mathrm{s}}$ ووسعًا ${X_m = 2{,}0\ \mathrm{cm}}$، مع ${x = +X_m}$ عند ${t = 0}$. المعادلة الزمنية للحركة (بالمتر) هي:
+- $x = 2{,}0 \times 10^{-2} \cos(5\pi t + \pi)$
+* $x = 2{,}0 \times 10^{-2} \cos(5\pi t)$
+- $x = 2{,}0 \times 10^{-2} \cos(10\pi t)$
+- $x = 4{,}0 \times 10^{-2} \cos(5\pi t)$
+- لا يوجد أي اقتراح صحيح
+C: ${x = 2{,}0 \times 10^{-2} \cos(5\pi t)}$.
+E: يُكتب الحل على الشكل ${x = X_m \cos\left(\frac{2\pi}{T_0} t + \varphi\right)}$ مع ${\frac{2\pi}{T_0} = \frac{2\pi}{0{,}4} = 5\pi\ \mathrm{rad \cdot s^{-1}}}$. عند ${t = 0}$، يفرض ${x = X_m}$ أن ${\cos\varphi = 1}$، إذن ${\varphi = 0}$. الطور $\pi$ يوافق انطلاقًا من ${x = -X_m}$، و${4{,}0\ \mathrm{cm}}$ هي المسافة بين القيمتين القصويين.
+
+[PHY-364] oscillateurs | intermediate | keep
+Q: Un pendule élastique horizontal (solide de masse $m = 400\ \mathrm{g}$, frottements négligés) oscille avec une période propre $T_0 = 0{,}4\ \mathrm{s}$. On prend $\pi^2 = 10$. La raideur du ressort vaut :
+- $25\ \mathrm{N \cdot m^{-1}}$
+- $40\ \mathrm{N \cdot m^{-1}}$
+- $250\ \mathrm{N \cdot m^{-1}}$
+* $100\ \mathrm{N \cdot m^{-1}}$
+- Aucune des propositions n'est correcte
+C: $K = 100\ \mathrm{N \cdot m^{-1}}$.
+E: $T_0 = 2\pi\sqrt{\frac{m}{K}}$ donne $K = \frac{4\pi^2 m}{T_0^2} = \frac{4 \times 10 \times 0{,}4}{0{,}16} = \frac{16}{0{,}16} = 100\ \mathrm{N \cdot m^{-1}}$. Attention à convertir la masse en kilogrammes : avec $m = 400$, on trouverait un résultat mille fois trop grand.
+AR:
+Q: يتذبذب نواس مرن أفقي (جسم صلب كتلته ${m = 400\ \mathrm{g}}$، مع إهمال الاحتكاكات) بدور خاص ${T_0 = 0{,}4\ \mathrm{s}}$. نأخذ ${\pi^2 = 10}$. صلابة النابض تساوي:
+- $25\ \mathrm{N \cdot m^{-1}}$
+- $40\ \mathrm{N \cdot m^{-1}}$
+- $250\ \mathrm{N \cdot m^{-1}}$
+* $100\ \mathrm{N \cdot m^{-1}}$
+- لا يوجد أي اقتراح صحيح
+C: ${K = 100\ \mathrm{N \cdot m^{-1}}}$.
+E: من ${T_0 = 2\pi\sqrt{\frac{m}{K}}}$ نستنتج ${K = \frac{4\pi^2 m}{T_0^2} = \frac{4 \times 10 \times 0{,}4}{0{,}16} = 100\ \mathrm{N \cdot m^{-1}}}$. انتبه إلى تحويل الكتلة إلى الكيلوغرام: بأخذ ${m = 400}$ نحصل على نتيجة أكبر ألف مرة.
+
+[PHY-365] oscillateurs | advanced | keep
+Q: Un pendule élastique horizontal sans frottement oscille avec une période propre $T_0 = 0{,}4\ \mathrm{s}$ et une amplitude $X_m = 2{,}0\ \mathrm{cm}$. La vitesse du solide lors de son passage par la position d'équilibre vaut environ :
+- $0\ \mathrm{m \cdot s^{-1}}$
+- $0{,}10\ \mathrm{m \cdot s^{-1}}$
+* $0{,}31\ \mathrm{m \cdot s^{-1}}$
+- $3{,}1\ \mathrm{m \cdot s^{-1}}$
+- Aucune des propositions n'est correcte
+C: $V_m = \frac{2\pi}{T_0} X_m \approx 0{,}31\ \mathrm{m \cdot s^{-1}}$.
+E: La vitesse $v = -\frac{2\pi}{T_0} X_m \sin\left(\frac{2\pi}{T_0} t\right)$ est maximale en valeur absolue au passage par $x = 0$ : $V_m = 5\pi \times 2{,}0 \times 10^{-2} = 0{,}1\pi \approx 0{,}31\ \mathrm{m \cdot s^{-1}}$. La vitesse est nulle aux élongations extrêmes, pas à l'équilibre.
+AR:
+Q: يتذبذب نواس مرن أفقي دون احتكاك بدور خاص ${T_0 = 0{,}4\ \mathrm{s}}$ ووسع ${X_m = 2{,}0\ \mathrm{cm}}$. سرعة الجسم عند مروره بموضع التوازن تساوي تقريبًا:
+- $0\ \mathrm{m \cdot s^{-1}}$
+- $0{,}10\ \mathrm{m \cdot s^{-1}}$
+* $0{,}31\ \mathrm{m \cdot s^{-1}}$
+- $3{,}1\ \mathrm{m \cdot s^{-1}}$
+- لا يوجد أي اقتراح صحيح
+C: ${V_m = \frac{2\pi}{T_0} X_m \approx 0{,}31\ \mathrm{m \cdot s^{-1}}}$.
+E: السرعة ${v = -\frac{2\pi}{T_0} X_m \sin\left(\frac{2\pi}{T_0} t\right)}$ تكون قصوية (بالقيمة المطلقة) عند المرور بـ${x = 0}$: ${V_m = 5\pi \times 2{,}0 \times 10^{-2} = 0{,}1\pi \approx 0{,}31\ \mathrm{m \cdot s^{-1}}}$. تنعدم السرعة عند الوسعين القصويين، وليس عند موضع التوازن.
+
+[PHY-366] oscillateurs | advanced | keep
+Q: Un pendule élastique horizontal sans frottement (raideur $K = 100\ \mathrm{N \cdot m^{-1}}$) oscille avec une amplitude $X_m = 2{,}0\ \mathrm{cm}$. Son énergie mécanique vaut :
+- $10\ \mathrm{mJ}$
+- $2{,}0\ \mathrm{mJ}$
+- $40\ \mathrm{mJ}$
+- $0{,}20\ \mathrm{J}$
+* Aucune des propositions n'est correcte
+C: $E_m = 20\ \mathrm{mJ}$, valeur absente des propositions A à D.
+E: Sans frottement, l'énergie mécanique se conserve et vaut l'énergie potentielle élastique à l'élongation maximale : $E_m = \frac{1}{2} K X_m^2 = \frac{1}{2} \times 100 \times (2{,}0 \times 10^{-2})^2 = 2{,}0 \times 10^{-2}\ \mathrm{J} = 20\ \mathrm{mJ}$. Le piège $40\ \mathrm{mJ}$ vient de l'oubli du facteur $\frac{1}{2}$, et $10\ \mathrm{mJ}$ d'un facteur $\frac{1}{4}$.
+AR:
+Q: يتذبذب نواس مرن أفقي دون احتكاك (صلابة النابض ${K = 100\ \mathrm{N \cdot m^{-1}}}$) بوسع ${X_m = 2{,}0\ \mathrm{cm}}$. طاقته الميكانيكية تساوي:
+- $10\ \mathrm{mJ}$
+- $2{,}0\ \mathrm{mJ}$
+- $40\ \mathrm{mJ}$
+- $0{,}20\ \mathrm{J}$
+* لا يوجد أي اقتراح صحيح
+C: ${E_m = 20\ \mathrm{mJ}}$، وهي قيمة غير واردة في الاقتراحات من A إلى D.
+E: في غياب الاحتكاك تنحفظ الطاقة الميكانيكية، وتساوي طاقة الوضع المرنة عند الاستطالة القصوى: ${E_m = \frac{1}{2} K X_m^2 = \frac{1}{2} \times 100 \times (2{,}0 \times 10^{-2})^2 = 20\ \mathrm{mJ}}$. القيمة ${40\ \mathrm{mJ}}$ ناتجة عن نسيان المعامل $\frac{1}{2}$، و${10\ \mathrm{mJ}}$ عن معامل $\frac{1}{4}$.
+
+[PHY-367] electricite-rl | intermediate | keep
+Q: À $t = 0$, on ferme un circuit formé d'un générateur idéal de f.é.m. $E$, d'une bobine d'inductance $L$ et de résistance négligeable, et d'un conducteur ohmique de résistance $R$, montés en série. L'équation différentielle vérifiée par l'intensité $i(t)$ est :
+* $\frac{di}{dt} = \frac{E}{L} - \frac{R}{L}\,i$
+- $\frac{di}{dt} = \frac{E}{R} - \frac{L}{R}\,i$
+- $\frac{di}{dt} = \frac{E}{L} + \frac{R}{L}\,i$
+- $\frac{di}{dt} = \frac{R}{L} - \frac{E}{L}\,i$
+- Aucune des propositions n'est correcte
+C: $\frac{di}{dt} = \frac{E}{L} - \frac{R}{L}\,i$.
+E: La loi d'additivité des tensions donne $E = L\frac{di}{dt} + R\,i$, d'où $\frac{di}{dt} = \frac{E}{L} - \frac{R}{L}\,i$. En régime permanent, $\frac{di}{dt} = 0$ et l'intensité vaut $I_p = \frac{E}{R}$.
+AR:
+Q: عند ${t = 0}$، نغلق دارة مكونة من مولد مثالي قوته الكهرمحركة $E$، ووشيعة معامل تحريضها $L$ ومقاومتها مهملة، وموصل أومي مقاومته $R$، مركبة على التوالي. المعادلة التفاضلية التي تحققها شدة التيار ${i(t)}$ هي:
+* $\frac{di}{dt} = \frac{E}{L} - \frac{R}{L}\,i$
+- $\frac{di}{dt} = \frac{E}{R} - \frac{L}{R}\,i$
+- $\frac{di}{dt} = \frac{E}{L} + \frac{R}{L}\,i$
+- $\frac{di}{dt} = \frac{R}{L} - \frac{E}{L}\,i$
+- لا يوجد أي اقتراح صحيح
+C: ${\frac{di}{dt} = \frac{E}{L} - \frac{R}{L}\,i}$.
+E: يعطي قانون إضافية التوترات ${E = L\frac{di}{dt} + R\,i}$، ومنه ${\frac{di}{dt} = \frac{E}{L} - \frac{R}{L}\,i}$. في النظام الدائم ${\frac{di}{dt} = 0}$ وتساوي الشدة ${I_p = \frac{E}{R}}$.
+
+[PHY-368] electricite-rl | advanced | keep
+Q: Dans un circuit série (générateur idéal $E = 10\ \mathrm{V}$, bobine idéale d'inductance $L$, conducteur ohmique $R$), la courbe $\frac{di}{dt} = f(i)$ enregistrée après la fermeture de l'interrupteur est une droite qui coupe l'axe des ordonnées à $200\ \mathrm{A \cdot s^{-1}}$ et l'axe des abscisses à $0{,}20\ \mathrm{A}$. On en déduit :
+- $L = 0{,}5\ \mathrm{H}$ et $R = 50\ \Omega$
+- $L = 50\ \mathrm{mH}$ et $R = 2\ \Omega$
+- $L = 20\ \mathrm{mH}$ et $R = 50\ \Omega$
+* $L = 50\ \mathrm{mH}$ et $R = 50\ \Omega$
+- Aucune des propositions n'est correcte
+C: $L = 50\ \mathrm{mH}$ et $R = 50\ \Omega$.
+E: D'après $\frac{di}{dt} = \frac{E}{L} - \frac{R}{L}\,i$, l'ordonnée à l'origine vaut $\frac{E}{L} = 200$, donc $L = \frac{10}{200} = 5{,}0 \times 10^{-2}\ \mathrm{H}$. L'intersection avec l'axe des abscisses correspond au régime permanent : $I_p = \frac{E}{R} = 0{,}20\ \mathrm{A}$, donc $R = \frac{10}{0{,}20} = 50\ \Omega$.
+AR:
+Q: في دارة على التوالي (مولد مثالي ${E = 10\ \mathrm{V}}$، وشيعة مثالية معامل تحريضها $L$، موصل أومي $R$)، المنحنى ${\frac{di}{dt} = f(i)}$ المسجل بعد غلق قاطع التيار مستقيم يقطع محور الأراتيب عند ${200\ \mathrm{A \cdot s^{-1}}}$ ومحور الأفاصيل عند ${0{,}20\ \mathrm{A}}$. نستنتج أن:
+- $L = 0{,}5\ \mathrm{H}$ و$R = 50\ \Omega$
+- $L = 50\ \mathrm{mH}$ و$R = 2\ \Omega$
+- $L = 20\ \mathrm{mH}$ و$R = 50\ \Omega$
+* $L = 50\ \mathrm{mH}$ و$R = 50\ \Omega$
+- لا يوجد أي اقتراح صحيح
+C: ${L = 50\ \mathrm{mH}}$ و${R = 50\ \Omega}$.
+E: حسب ${\frac{di}{dt} = \frac{E}{L} - \frac{R}{L}\,i}$، الأرتوب عند الأصل يساوي ${\frac{E}{L} = 200}$، إذن ${L = \frac{10}{200} = 5{,}0 \times 10^{-2}\ \mathrm{H}}$. نقطة التقاطع مع محور الأفاصيل توافق النظام الدائم: ${I_p = \frac{E}{R} = 0{,}20\ \mathrm{A}}$، إذن ${R = \frac{10}{0{,}20} = 50\ \Omega}$.
+
+[PHY-369] electricite-rl | intermediate | keep
+Q: Un dipôle RL est formé d'une bobine idéale d'inductance $L = 50\ \mathrm{mH}$ et d'un conducteur ohmique de résistance $R = 50\ \Omega$. Sa constante de temps vaut :
+- $0{,}1\ \mathrm{s}$
+* $1\ \mathrm{ms}$
+- $2{,}5\ \mathrm{ms}$
+- $1\ \mathrm{s}$
+- Aucune des propositions n'est correcte
+C: $\tau = \frac{L}{R} = 1\ \mathrm{ms}$.
+E: Pour un dipôle RL, $\tau = \frac{L}{R} = \frac{5{,}0 \times 10^{-2}}{50} = 1{,}0 \times 10^{-3}\ \mathrm{s}$. Ne pas confondre avec le dipôle RC, où $\tau = RC$. Au bout de $5\tau = 5\ \mathrm{ms}$, le régime permanent est pratiquement atteint.
+AR:
+Q: يتكون ثنائي القطب RL من وشيعة مثالية معامل تحريضها ${L = 50\ \mathrm{mH}}$ وموصل أومي مقاومته ${R = 50\ \Omega}$. ثابتة الزمن تساوي:
+- $0{,}1\ \mathrm{s}$
+* $1\ \mathrm{ms}$
+- $2{,}5\ \mathrm{ms}$
+- $1\ \mathrm{s}$
+- لا يوجد أي اقتراح صحيح
+C: ${\tau = \frac{L}{R} = 1\ \mathrm{ms}}$.
+E: بالنسبة لثنائي القطب RL، ${\tau = \frac{L}{R} = \frac{5{,}0 \times 10^{-2}}{50} = 1{,}0 \times 10^{-3}\ \mathrm{s}}$. لا ينبغي الخلط مع ثنائي القطب RC حيث ${\tau = RC}$. بعد ${5\tau = 5\ \mathrm{ms}}$ يكون النظام الدائم قد تحقق عمليًا.
+
+[PHY-370] electricite-rl | intermediate | keep
+Q: Une bobine idéale d'inductance $L = 50\ \mathrm{mH}$ est montée en série avec un conducteur ohmique $R = 50\ \Omega$ et un générateur idéal de f.é.m. $E = 10\ \mathrm{V}$. En régime permanent, l'énergie magnétique emmagasinée dans la bobine vaut :
+- $10\ \mathrm{mJ}$
+- $2{,}0\ \mathrm{mJ}$
+- $0{,}50\ \mathrm{J}$
+* $1{,}0\ \mathrm{mJ}$
+- Aucune des propositions n'est correcte
+C: $E_m = \frac{1}{2} L I_p^2 = 1{,}0\ \mathrm{mJ}$.
+E: En régime permanent, $I_p = \frac{E}{R} = \frac{10}{50} = 0{,}20\ \mathrm{A}$. Alors $E_m = \frac{1}{2} \times 5{,}0 \times 10^{-2} \times (0{,}20)^2 = 1{,}0 \times 10^{-3}\ \mathrm{J}$. La valeur $2{,}0\ \mathrm{mJ}$ oublie le facteur $\frac{1}{2}$.
+AR:
+Q: ركبت وشيعة مثالية معامل تحريضها ${L = 50\ \mathrm{mH}}$ على التوالي مع موصل أومي ${R = 50\ \Omega}$ ومولد مثالي قوته الكهرمحركة ${E = 10\ \mathrm{V}}$. في النظام الدائم، الطاقة المغنطيسية المخزونة في الوشيعة تساوي:
+- $10\ \mathrm{mJ}$
+- $2{,}0\ \mathrm{mJ}$
+- $0{,}50\ \mathrm{J}$
+* $1{,}0\ \mathrm{mJ}$
+- لا يوجد أي اقتراح صحيح
+C: ${E_m = \frac{1}{2} L I_p^2 = 1{,}0\ \mathrm{mJ}}$.
+E: في النظام الدائم ${I_p = \frac{E}{R} = \frac{10}{50} = 0{,}20\ \mathrm{A}}$. إذن ${E_m = \frac{1}{2} \times 5{,}0 \times 10^{-2} \times (0{,}20)^2 = 1{,}0 \times 10^{-3}\ \mathrm{J}}$. القيمة ${2{,}0\ \mathrm{mJ}}$ تُهمل المعامل $\frac{1}{2}$.
+
+[PHY-371] nucleaire | intermediate | keep
+Q: Pour une scintigraphie osseuse, on prépare une dose de technétium 99m (demi-vie $t_{1/2} = 6\ \mathrm{h}$) d'activité $A_0 = 800\ \mathrm{MBq}$. Son activité 24 heures plus tard vaut :
+- $200\ \mathrm{MBq}$
+- $100\ \mathrm{MBq}$
+* $50\ \mathrm{MBq}$
+- $25\ \mathrm{MBq}$
+- Aucune des propositions n'est correcte
+C: $A = 50\ \mathrm{MBq}$.
+E: $24\ \mathrm{h}$ représentent $\frac{24}{6} = 4$ demi-vies. L'activité est divisée par $2^4 = 16$ : $A = \frac{800}{16} = 50\ \mathrm{MBq}$. La valeur $200\ \mathrm{MBq}$ correspond à une division par 4, comme si l'activité diminuait linéairement.
+AR:
+Q: لإنجاز تصوير ومضاني للعظام، نحضر جرعة من التكنيسيوم 99m (عمر النصف ${t_{1/2} = 6\ \mathrm{h}}$) نشاطها ${A_0 = 800\ \mathrm{MBq}}$. نشاطها بعد 24 ساعة يساوي:
+- $200\ \mathrm{MBq}$
+- $100\ \mathrm{MBq}$
+* $50\ \mathrm{MBq}$
+- $25\ \mathrm{MBq}$
+- لا يوجد أي اقتراح صحيح
+C: ${A = 50\ \mathrm{MBq}}$.
+E: تمثل ${24\ \mathrm{h}}$ ما مجموعه ${\frac{24}{6} = 4}$ أعمار نصف. يُقسم النشاط على ${2^4 = 16}$: ${A = \frac{800}{16} = 50\ \mathrm{MBq}}$. القيمة ${200\ \mathrm{MBq}}$ توافق قسمة على 4، كما لو كان النشاط يتناقص خطيًا.
+
+[PHY-372] nucleaire | advanced | keep
+Q: Le technétium 99m a une demi-vie $t_{1/2} = 6\ \mathrm{h}$. On donne $\ln 2 = 0{,}69$ et $\ln 5 = 1{,}61$. La durée au bout de laquelle l'activité d'un échantillon est divisée par 5 vaut :
+* $14\ \mathrm{h}$
+- $4{,}7\ \mathrm{h}$
+- $9{,}7\ \mathrm{h}$
+- $30\ \mathrm{h}$
+- Aucune des propositions n'est correcte
+C: $t = t_{1/2} \times \frac{\ln 5}{\ln 2} = 14\ \mathrm{h}$.
+E: $A = A_0 e^{-\lambda t}$ avec $\frac{A_0}{A} = 5$ donne $t = \frac{\ln 5}{\lambda} = \frac{t_{1/2} \ln 5}{\ln 2} = \frac{6 \times 1{,}61}{0{,}69} = 6 \times 2{,}33 = 14\ \mathrm{h}$. Contrôle : c'est entre 2 demi-vies (12 h, activité divisée par 4) et 3 demi-vies (18 h, divisée par 8). La valeur $30\ \mathrm{h}$ revient à multiplier $t_{1/2}$ par 5.
+AR:
+Q: عمر النصف للتكنيسيوم 99m هو ${t_{1/2} = 6\ \mathrm{h}}$. نعطي ${\ln 2 = 0{,}69}$ و${\ln 5 = 1{,}61}$. المدة التي يُقسم بعدها نشاط عينة على 5 تساوي:
+* $14\ \mathrm{h}$
+- $4{,}7\ \mathrm{h}$
+- $9{,}7\ \mathrm{h}$
+- $30\ \mathrm{h}$
+- لا يوجد أي اقتراح صحيح
+C: ${t = t_{1/2} \times \frac{\ln 5}{\ln 2} = 14\ \mathrm{h}}$.
+E: من ${A = A_0 e^{-\lambda t}}$ مع ${\frac{A_0}{A} = 5}$ نجد ${t = \frac{\ln 5}{\lambda} = \frac{t_{1/2} \ln 5}{\ln 2} = \frac{6 \times 1{,}61}{0{,}69} = 14\ \mathrm{h}}$. للتحقق: القيمة محصورة بين عمري نصف (12 h، قسمة على 4) وثلاثة أعمار نصف (18 h، قسمة على 8). القيمة ${30\ \mathrm{h}}$ تعني ضرب ${t_{1/2}}$ في 5.
+
+[PHY-373] nucleaire | advanced | keep
+Q: Un échantillon de technétium 99m ($t_{1/2} = 6\ \mathrm{h}$) a une activité $A_0 = 800\ \mathrm{MBq}$. On donne $\frac{0{,}69}{21\,600} \approx 3{,}2 \times 10^{-5}\ \mathrm{s^{-1}}$. Le nombre de noyaux radioactifs qu'il contient est environ :
+- $2{,}5 \times 10^{10}$
+- $4{,}0 \times 10^{12}$
+* $2{,}5 \times 10^{13}$
+- $2{,}6 \times 10^{4}$
+- Aucune des propositions n'est correcte
+C: $N_0 = \frac{A_0}{\lambda} \approx 2{,}5 \times 10^{13}$ noyaux.
+E: $\lambda = \frac{\ln 2}{t_{1/2}}$ avec $t_{1/2} = 6 \times 3\,600 = 21\,600\ \mathrm{s}$, soit $\lambda \approx 3{,}2 \times 10^{-5}\ \mathrm{s^{-1}}$. Alors $N_0 = \frac{A_0}{\lambda} = \frac{8{,}0 \times 10^{8}}{3{,}2 \times 10^{-5}} = 2{,}5 \times 10^{13}$. L'activité doit être en becquerels ($1\ \mathrm{MBq} = 10^6\ \mathrm{Bq}$) et la demi-vie en secondes.
+AR:
+Q: عينة من التكنيسيوم 99m (${t_{1/2} = 6\ \mathrm{h}}$) نشاطها ${A_0 = 800\ \mathrm{MBq}}$. نعطي ${\frac{0{,}69}{21\,600} \approx 3{,}2 \times 10^{-5}\ \mathrm{s^{-1}}}$. عدد النوى المشعة التي تحتويها يساوي تقريبًا:
+- $2{,}5 \times 10^{10}$
+- $4{,}0 \times 10^{12}$
+* $2{,}5 \times 10^{13}$
+- $2{,}6 \times 10^{4}$
+- لا يوجد أي اقتراح صحيح
+C: ${N_0 = \frac{A_0}{\lambda} \approx 2{,}5 \times 10^{13}}$ نواة.
+E: ${\lambda = \frac{\ln 2}{t_{1/2}}}$ مع ${t_{1/2} = 6 \times 3\,600 = 21\,600\ \mathrm{s}}$، أي ${\lambda \approx 3{,}2 \times 10^{-5}\ \mathrm{s^{-1}}}$. إذن ${N_0 = \frac{A_0}{\lambda} = \frac{8{,}0 \times 10^{8}}{3{,}2 \times 10^{-5}} = 2{,}5 \times 10^{13}}$. يجب التعبير عن النشاط بالبيكريل (${1\ \mathrm{MBq} = 10^6\ \mathrm{Bq}}$) وعن عمر النصف بالثانية.
+
+[PHY-374] nucleaire | intermediate | keep
+Q: Deux sources ont la même activité à $t = 0$ : l'une contient de l'iode 131 ($t_{1/2} = 8$ jours), l'autre du phosphore 32 ($t_{1/2} = 14$ jours). Au bout de 56 jours, le rapport $\frac{A_{\text{iode}}}{A_{\text{phosphore}}}$ vaut :
+- $8$
+- $\frac{1}{4}$
+- $\frac{1}{2}$
+* $\frac{1}{8}$
+- Aucune des propositions n'est correcte
+C: $\frac{A_{\text{iode}}}{A_{\text{phosphore}}} = \frac{1}{8}$.
+E: En 56 jours, l'iode 131 subit $\frac{56}{8} = 7$ demi-vies (activité divisée par $2^7 = 128$) et le phosphore 32 en subit $\frac{56}{14} = 4$ (activité divisée par $2^4 = 16$). Le rapport vaut $\frac{16}{128} = \frac{1}{8} = 2^{-(7-4)}$ : la source à plus courte demi-vie décroît plus vite.
+AR:
+Q: لمصدرين نفس النشاط عند ${t = 0}$: يحتوي أحدهما على اليود 131 (${t_{1/2} = 8}$ أيام)، والآخر على الفوسفور 32 (${t_{1/2} = 14}$ يومًا). بعد 56 يومًا، تساوي النسبة ${\frac{A_{\text{iode}}}{A_{\text{phosphore}}}}$ (نشاط اليود على نشاط الفوسفور):
+- $8$
+- $\frac{1}{4}$
+- $\frac{1}{2}$
+* $\frac{1}{8}$
+- لا يوجد أي اقتراح صحيح
+C: ${\frac{A_{\text{iode}}}{A_{\text{phosphore}}} = \frac{1}{8}}$.
+E: خلال 56 يومًا، يمر اليود 131 بـ${\frac{56}{8} = 7}$ أعمار نصف (يُقسم نشاطه على ${2^7 = 128}$) ويمر الفوسفور 32 بـ${\frac{56}{14} = 4}$ (يُقسم نشاطه على ${2^4 = 16}$). النسبة إذن ${\frac{16}{128} = \frac{1}{8}}$: المصدر ذو عمر النصف الأقصر يتناقص بسرعة أكبر.
+
+[PHY-375] ondes-lumineuses | intermediate | keep
+Q: Une radiation lumineuse de fréquence $\nu = 6{,}0 \times 10^{14}\ \mathrm{Hz}$ se propage dans le vide, où $c = 3{,}0 \times 10^{8}\ \mathrm{m \cdot s^{-1}}$. Sa longueur d'onde vaut :
+- $2{,}0\ \mathrm{\mu m}$
+* $500\ \mathrm{nm}$
+- $5{,}0\ \mathrm{\mu m}$
+- $200\ \mathrm{nm}$
+- Aucune des propositions n'est correcte
+C: $\lambda_0 = 500\ \mathrm{nm}$.
+E: $\lambda_0 = \frac{c}{\nu} = \frac{3{,}0 \times 10^{8}}{6{,}0 \times 10^{14}} = 5{,}0 \times 10^{-7}\ \mathrm{m} = 500\ \mathrm{nm}$, dans le domaine visible (vert-bleu). La valeur $2{,}0\ \mathrm{\mu m}$ vient du calcul inverse $\frac{\nu}{c}$ mal interprété.
+AR:
+Q: إشعاع ضوئي تردده ${\nu = 6{,}0 \times 10^{14}\ \mathrm{Hz}}$ ينتشر في الفراغ، حيث ${c = 3{,}0 \times 10^{8}\ \mathrm{m \cdot s^{-1}}}$. طول موجته يساوي:
+- $2{,}0\ \mathrm{\mu m}$
+* $500\ \mathrm{nm}$
+- $5{,}0\ \mathrm{\mu m}$
+- $200\ \mathrm{nm}$
+- لا يوجد أي اقتراح صحيح
+C: ${\lambda_0 = 500\ \mathrm{nm}}$.
+E: ${\lambda_0 = \frac{c}{\nu} = \frac{3{,}0 \times 10^{8}}{6{,}0 \times 10^{14}} = 5{,}0 \times 10^{-7}\ \mathrm{m} = 500\ \mathrm{nm}}$، أي في مجال الضوء المرئي. القيمة ${2{,}0\ \mathrm{\mu m}}$ تأتي من حساب مقلوب غير صحيح.
+
+[PHY-376] ondes-lumineuses | advanced | keep
+Q: La radiation de longueur d'onde $\lambda_0 = 500\ \mathrm{nm}$ dans le vide ($\nu = 6{,}0 \times 10^{14}\ \mathrm{Hz}$) pénètre dans un verre d'indice $n = 1{,}5$. Dans ce verre :
+- $\lambda = 750\ \mathrm{nm}$ et la fréquence ne change pas
+- $\lambda = 500\ \mathrm{nm}$ et $\nu = 4{,}0 \times 10^{14}\ \mathrm{Hz}$
+- $\lambda \approx 333\ \mathrm{nm}$ et $\nu = 9{,}0 \times 10^{14}\ \mathrm{Hz}$
+- $\lambda = 500\ \mathrm{nm}$ et la fréquence ne change pas
+* Aucune des propositions n'est correcte
+C: $\lambda \approx 333\ \mathrm{nm}$ et la fréquence reste $6{,}0 \times 10^{14}\ \mathrm{Hz}$ : aucune des propositions A à D.
+E: La fréquence est fixée par la source et ne change pas d'un milieu à l'autre. La célérité devient $v = \frac{c}{n} = 2{,}0 \times 10^{8}\ \mathrm{m \cdot s^{-1}}$, donc $\lambda = \frac{v}{\nu} = \frac{\lambda_0}{n} = \frac{500}{1{,}5} \approx 333\ \mathrm{nm}$. La longueur d'onde diminue dans un milieu plus réfringent ; $750\ \mathrm{nm}$ reviendrait à multiplier par $n$.
+AR:
+Q: ينفذ الإشعاع الذي طول موجته في الفراغ ${\lambda_0 = 500\ \mathrm{nm}}$ (${\nu = 6{,}0 \times 10^{14}\ \mathrm{Hz}}$) إلى زجاج معامل انكساره ${n = 1{,}5}$. في هذا الزجاج:
+- $\lambda = 750\ \mathrm{nm}$ والتردد لا يتغير
+- $\lambda = 500\ \mathrm{nm}$ و$\nu = 4{,}0 \times 10^{14}\ \mathrm{Hz}$
+- $\lambda \approx 333\ \mathrm{nm}$ و$\nu = 9{,}0 \times 10^{14}\ \mathrm{Hz}$
+- $\lambda = 500\ \mathrm{nm}$ والتردد لا يتغير
+* لا يوجد أي اقتراح صحيح
+C: ${\lambda \approx 333\ \mathrm{nm}}$ ويبقى التردد ${6{,}0 \times 10^{14}\ \mathrm{Hz}}$: لا شيء من الاقتراحات من A إلى D.
+E: التردد يحدده المنبع ولا يتغير بتغير وسط الانتشار. تصبح سرعة الانتشار ${v = \frac{c}{n} = 2{,}0 \times 10^{8}\ \mathrm{m \cdot s^{-1}}}$، إذن ${\lambda = \frac{v}{\nu} = \frac{\lambda_0}{n} = \frac{500}{1{,}5} \approx 333\ \mathrm{nm}}$. يتناقص طول الموجة في وسط أكثر انكسارًا؛ والقيمة ${750\ \mathrm{nm}}$ تعني الضرب في $n$.

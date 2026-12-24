@@ -1203,3 +1203,245 @@ Q: L'architecte égyptien Hassan Fathy est célèbre pour avoir défendu :
 - Les constructions en plastique
 C: L'architecture vernaculaire en terre.
 E: Avec le village de New Gourna (années 1940), Hassan Fathy a montré l'intérêt des voûtes et coupoles en briques de terre crue, économiques et confortables en climat chaud. Son œuvre inspire l'architecture durable.
+
+# ---------------------------------------------------------------------------
+# lot-2026-12-annales : questions originales au format du QCM des ENA (quatre
+# propositions, barème +3 / −1 / 0), sur les domaines des sujets 2021 à 2025
+# (Rabat 2024, Fès 2025…) : géométrie et perception (échelles, pentes,
+# polygones, solides, volumes de matériaux, formats de papier), art et
+# architecture. Situations, valeurs et énoncés réécrits ; aucune question reprise.
+@source src-annales-ecoles
+
+[ARC-251] geometrie | beginner
+Q: Combien de diagonales possède un octogone convexe (polygone à 8 côtés) ?
+* 20
+- 16
+- 24
+- 28
+C: 20 diagonales.
+E: Chaque sommet est relié par une diagonale à tous les sommets sauf lui-même et ses deux voisins, soit $n - 3$ diagonales. On compte $\frac{n(n-3)}{2}$ pour ne pas compter chaque diagonale deux fois : $\frac{8 \times 5}{2} = 20$.
+
+[ARC-252] geometrie | intermediate
+Q: Chaque angle intérieur d'un polygone régulier mesure 140°. Combien ce polygone a-t-il de côtés ?
+* 9
+- 7
+- 8
+- 10
+C: 9 côtés (ennéagone).
+E: L'angle extérieur vaut $180° - 140° = 40°$, et la somme des angles extérieurs d'un polygone convexe vaut 360° : $n = \frac{360}{40} = 9$. Vérification : $\frac{(9-2) \times 180°}{9} = 140°$.
+
+[ARC-253] geometrie | beginner
+Q: Dans un repère orthonormé, quelle est la distance entre les points $A(-1 ; 2)$ et $B(5 ; 10)$ ?
+* 10
+- 14
+- 8
+- 6
+C: $AB = 10$.
+E: $AB = \sqrt{(5 - (-1))^2 + (10 - 2)^2} = \sqrt{36 + 64} = \sqrt{100} = 10$. On retrouve le triangle rectangle 6-8-10, multiple du triangle 3-4-5.
+
+[ARC-254] construction | intermediate
+Q: Une rampe d'accès permet de franchir une hauteur de 0,96 m sur une longueur horizontale de 12 m. Quelle est sa pente ?
+* 8 %
+- 12,5 %
+- 0,8 %
+- 80 %
+C: 8 %.
+E: La pente est le rapport de la hauteur gagnée à la longueur horizontale : $\frac{0{,}96}{12} = 0{,}08$, soit 8 %. Une pente de 8 % est déjà forte pour un fauteuil roulant ; les recommandations d'accessibilité visent en général 5 % ou moins sur les longues rampes.
+
+[ARC-255] geometrie | intermediate
+Q: Sur un plan à l'échelle 1/200, un mur mesure 3 cm. Sur un second plan du même bâtiment, ce mur mesure 12 cm. Quelle est l'échelle du second plan ?
+* 1/50
+- 1/800
+- 1/100
+- 1/25
+C: 1/50.
+E: Longueur réelle : $3 \times 200 = 600\ \mathrm{cm} = 6\ \mathrm{m}$. Sur le second plan, $\frac{12}{600} = \frac{1}{50}$. Le dessin est quatre fois plus grand : l'échelle 1/200 devient 1/50.
+
+[ARC-256] urbanisme | intermediate
+Q: Sur un plan cadastral à l'échelle 1/2 500, un terrain rectangulaire mesure 4 cm sur 2 cm. Quelle est sa superficie réelle ?
+* 5 000 m²
+- 500 m²
+- 50 000 m²
+- 2 000 m²
+C: 5 000 m² (un demi-hectare).
+E: Dimensions réelles : $4 \times 2\,500 = 10\,000\ \mathrm{cm} = 100\ \mathrm{m}$ et $2 \times 2\,500 = 5\,000\ \mathrm{cm} = 50\ \mathrm{m}$. Superficie : $100 \times 50 = 5\,000\ \mathrm{m^2}$. Attention : on convertit les longueurs avant de multiplier ; les aires, elles, sont réduites dans le rapport $2\,500^2$.
+
+[ARC-257] construction | intermediate
+Q: On recouvre une façade de 8 m de long et 3 m de haut d'une couche d'enduit de 1,5 cm d'épaisseur (sans ouverture). Quel volume d'enduit faut-il ?
+* 0,36 m³
+- 3,6 m³
+- 0,036 m³
+- 0,72 m³
+C: 0,36 m³.
+E: Volume = surface × épaisseur $= (8 \times 3) \times 0{,}015 = 24 \times 0{,}015 = 0{,}36\ \mathrm{m^3}$, soit 360 litres. L'erreur classique est d'oublier de convertir 1,5 cm en mètres (0,015 m).
+
+[ARC-258] geometrie | advanced
+Q: Un tuyau creux a une longueur de 20 cm, un rayon intérieur de 2 cm et un rayon extérieur de 4 cm. Quel est le volume de matière qui le constitue ? ($\pi \approx 3{,}14$)
+* 753,6 cm³
+- 1 004,8 cm³
+- 251,2 cm³
+- 376,8 cm³
+C: Environ 753,6 cm³.
+E: Volume de matière = volume du grand cylindre − volume du creux $= \pi \times 20 \times (4^2 - 2^2) = 240\pi \approx 753{,}6\ \mathrm{cm^3}$. La valeur 1 004,8 cm³ est le volume du cylindre plein ; 251,2 cm³ celui du creux seul.
+
+[ARC-259] geometrie | intermediate
+Q: Un cercle est inscrit dans un carré d'aire 36 cm². Quelle est l'aire du disque ? ($\pi \approx 3{,}14$)
+* 28,26 cm²
+- 113,04 cm²
+- 18,84 cm²
+- 36 cm²
+C: Environ 28,26 cm².
+E: Le carré a pour côté 6 cm ; le cercle inscrit a pour diamètre le côté, donc un rayon de 3 cm. Aire : $\pi \times 3^2 = 9\pi \approx 28{,}26\ \mathrm{cm^2}$. La valeur 113,04 cm² correspond à un rayon de 6 cm, 18,84 cm au périmètre du cercle.
+
+[ARC-260] dessin | advanced
+Q: Un architecte doit dessiner à l'échelle 1/50 le plan d'une maison rectangulaire de 12 m sur 9 m. Quel est le plus petit format de feuille qui contient le dessin (sans compter les marges) ?
+* A4 (21 cm × 29,7 cm)
+- A5 (14,8 cm × 21 cm)
+- A3 (29,7 cm × 42 cm)
+- A2 (42 cm × 59,4 cm)
+C: Le format A4, placé à l'horizontale.
+E: À l'échelle 1/50, le dessin mesure $\frac{1\,200}{50} = 24\ \mathrm{cm}$ sur $\frac{900}{50} = 18\ \mathrm{cm}$. En plaçant la feuille A4 à l'horizontale (29,7 cm × 21 cm), on a $24 \leq 29{,}7$ et $18 \leq 21$ : le dessin tient. Le format A5 est trop petit dans les deux sens.
+
+[ARC-261] geometrie | intermediate
+Q: Quel est le volume d'une pyramide à base carrée de 6 m de côté et de 5 m de hauteur ?
+* 60 m³
+- 180 m³
+- 90 m³
+- 30 m³
+C: 60 m³.
+E: Volume d'une pyramide : $\frac{1}{3} \times \text{aire de la base} \times \text{hauteur} = \frac{1}{3} \times 36 \times 5 = 60\ \mathrm{m^3}$. La valeur 180 m³ est celle du prisme (pavé) de même base et même hauteur, trois fois plus grand.
+
+[ARC-262] perception | intermediate
+Q: On fait tourner la lettre minuscule « b » d'un demi-tour (180°) dans le plan de la feuille. Quelle lettre obtient-on ?
+* q
+- d
+- p
+- b
+C: La lettre q.
+E: Une rotation de 180° renverse à la fois le haut et le bas, la gauche et la droite : la panse de la lettre b, en bas à droite, passe en haut à gauche et la hampe descend. On obtient q. La lettre d est l'image de b dans un miroir vertical, et p son image dans un miroir horizontal.
+
+[ARC-263] perception | intermediate
+Q: Un cube de 3 cm d'arête, peint en rouge sur toutes ses faces, est découpé en 27 petits cubes de 1 cm d'arête. Combien de petits cubes ont exactement deux faces peintes ?
+* 12
+- 8
+- 6
+- 24
+C: 12 petits cubes.
+E: Les petits cubes à deux faces peintes sont au milieu des arêtes du grand cube : une par arête, et le cube a 12 arêtes. Les 8 cubes des sommets ont trois faces peintes, les 6 du centre des faces une seule, et le cube du centre aucune : $8 + 12 + 6 + 1 = 27$.
+
+[ARC-264] perception | advanced
+Q: Un cube de 4 cm d'arête, peint sur toutes ses faces, est découpé en petits cubes de 1 cm d'arête. Combien de petits cubes n'ont aucune face peinte ?
+* 8
+- 16
+- 24
+- 27
+C: 8 petits cubes.
+E: Les cubes non peints forment le cube intérieur, qui a 2 cm d'arête (on retire une couche de 1 cm de chaque côté) : $2^3 = 8$. Sur les 64 petits cubes, 8 ont trois faces peintes, 24 en ont deux, 24 en ont une et 8 aucune.
+
+[ARC-265] geometrie | advanced
+Q: Quelle est l'aire d'un hexagone régulier de 4 cm de côté ?
+* $24\sqrt{3}\ \mathrm{cm^2}$
+- $48\sqrt{3}\ \mathrm{cm^2}$
+- $16\sqrt{3}\ \mathrm{cm^2}$
+- $12\sqrt{3}\ \mathrm{cm^2}$
+C: $24\sqrt{3} \approx 41{,}6\ \mathrm{cm^2}$.
+E: Un hexagone régulier se découpe en 6 triangles équilatéraux de côté 4 cm, chacun d'aire $\frac{\sqrt{3}}{4} \times 4^2 = 4\sqrt{3}$. L'aire totale vaut $6 \times 4\sqrt{3} = 24\sqrt{3}\ \mathrm{cm^2}$.
+
+[ARC-266] construction | intermediate
+Q: Selon la règle de Blondel, une marche est confortable quand $2h + g \approx 63\ \mathrm{cm}$ ($h$ : hauteur de marche, $g$ : giron). Pour des marches de 17 cm de hauteur, le giron doit mesurer environ :
+* 29 cm
+- 46 cm
+- 34 cm
+- 23 cm
+C: Environ 29 cm.
+E: $g \approx 63 - 2 \times 17 = 63 - 34 = 29\ \mathrm{cm}$. La règle, proposée par l'architecte François Blondel au XVIIᵉ siècle, relie la hauteur et la profondeur des marches au pas moyen d'un adulte (de 60 à 64 cm).
+
+[ARC-267] geometrie | advanced
+Q: À 30 m du pied d'un immeuble, sur un sol horizontal, on voit son sommet sous un angle de 60° par rapport à l'horizontale (on néglige la hauteur des yeux). La hauteur de l'immeuble est environ :
+* 52 m
+- 30 m
+- 17 m
+- 60 m
+C: Environ 52 m.
+E: Dans le triangle rectangle, $\tan 60° = \frac{h}{30}$, donc $h = 30\sqrt{3} \approx 30 \times 1{,}73 \approx 52\ \mathrm{m}$. La valeur 17 m correspond à un angle de 30° ($30 \times \tan 30° \approx 17$), et 30 m à un angle de 45°.
+
+[ARC-268] geometrie | beginner
+Q: Quelle figure obtient-on en coupant une sphère par un plan qui la traverse ?
+* Un cercle
+- Une ellipse
+- Une parabole
+- Un carré
+C: Un cercle (un disque pour la section pleine).
+E: Toute section plane d'une sphère est un cercle, quelle que soit l'orientation du plan ; son rayon est maximal quand le plan passe par le centre (grand cercle). Une ellipse s'obtient en coupant obliquement un cylindre ou un cône.
+
+[ARC-269] elements | beginner
+Q: En construction, l'élément porteur vertical, isolé, qui reçoit les charges des poutres et les transmet aux fondations est :
+* Le poteau
+- La dalle
+- Le linteau
+- La solive
+C: Le poteau.
+E: Le poteau (en béton armé, acier ou bois) est vertical et ponctuel. La dalle est une plaque horizontale, le linteau une petite poutre au-dessus d'une ouverture, et la solive une pièce horizontale d'un plancher qui repose sur les poutres.
+
+[ARC-270] patrimoine-maroc | intermediate
+Q: Les murs des kasbahs et des ksour de la vallée du Drâa et du Dadès sont traditionnellement construits en :
+* Pisé, de la terre crue damée dans un coffrage
+- Briques de terre cuite
+- Pierre de taille calcaire
+- Béton de chaux armé
+C: En pisé.
+E: Le pisé est de la terre humide tassée par couches dans un coffrage en bois. Ce matériau local, très inerte thermiquement, garde la fraîcheur le jour et la chaleur la nuit. Il demande un entretien régulier, car la pluie l'érode.
+
+[ARC-271] histoire-architecture | intermediate
+Q: Le style Art déco, très présent dans le centre-ville de Casablanca, s'est surtout développé :
+* Entre les deux guerres mondiales, dans les années 1920 et 1930
+- À la fin du XIXᵉ siècle
+- Dans les années 1960 et 1970
+- Au début du XXIᵉ siècle
+C: Dans l'entre-deux-guerres.
+E: L'Art déco tire son nom de l'Exposition internationale des arts décoratifs de Paris (1925). À Casablanca, il s'est mêlé à des motifs marocains (zellige, stuc, ferronnerie), donnant ce qu'on appelle parfois l'« Art déco néo-mauresque ».
+
+[ARC-272] histoire-architecture | intermediate
+Q: Le musée Guggenheim de Bilbao, inauguré en 1997 et célèbre pour ses courbes recouvertes de titane, a été conçu par :
+* Frank Gehry
+- Zaha Hadid
+- Renzo Piano
+- Norman Foster
+C: Frank Gehry.
+E: Cet architecte canado-américain est une figure de l'architecture déconstructiviste. Le succès du musée a donné son nom à l'« effet Bilbao » : un bâtiment emblématique qui transforme l'image et l'économie d'une ville.
+
+[ARC-273] histoire-architecture | intermediate
+Q: Le Grand Théâtre de Rabat, aux formes courbes, situé au bord du Bouregreg, a été conçu par l'agence de l'architecte :
+* Zaha Hadid
+- Jean Nouvel
+- Frank Gehry
+- Tadao Ando
+C: Zaha Hadid.
+E: L'architecte irako-britannique Zaha Hadid (1950-2016), premier prix Pritzker attribué à une femme (2004), est connue pour ses formes fluides. Son agence a poursuivi le projet de Rabat après sa disparition.
+
+[ARC-274] art | beginner
+Q: En peinture (synthèse soustractive), quelle est la couleur complémentaire du rouge ?
+* Le vert
+- Le bleu
+- L'orange
+- Le violet
+C: Le vert.
+E: Sur le cercle chromatique des peintres, la complémentaire d'une couleur primaire est le mélange des deux autres primaires : jaune + bleu = vert pour le rouge. Placées côte à côte, deux complémentaires se renforcent mutuellement.
+
+[ARC-275] histoire-architecture | intermediate
+Q: Le « Modulor », système de proportions fondé sur la taille humaine et le nombre d'or, a été créé par :
+* Le Corbusier
+- Ludwig Mies van der Rohe
+- Frank Lloyd Wright
+- Walter Gropius
+C: Le Corbusier.
+E: Le Corbusier l'a publié en 1948 et l'a appliqué notamment à l'Unité d'habitation de Marseille. Ses dimensions de référence partent d'un homme de 1,83 m, le bras levé à 2,26 m.
+
+[ARC-276] histoire-architecture | intermediate
+Q: La formule « Less is more » (« moins, c'est plus »), devise de l'architecture moderne épurée, est associée à :
+* Ludwig Mies van der Rohe
+- Antoni Gaudí
+- Le Corbusier
+- Oscar Niemeyer
+C: Mies van der Rohe.
+E: Directeur du Bauhaus de 1930 à 1933, Mies van der Rohe a défendu une architecture d'acier et de verre réduite à l'essentiel (pavillon de Barcelone, Seagram Building à New York). Gaudí, au contraire, est connu pour une architecture très ornée et organique.

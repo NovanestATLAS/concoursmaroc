@@ -2216,3 +2216,279 @@ Q: في سلسلة اصطدام، يدل وجود غرانيت الأناتيك�
 - التبرد السريع لحمم بازلتية على السطح
 C: انصهار جزئي للقشرة.
 E: يرفع تضخم القشرة أثناء الاصطدام درجة الحرارة. وبعد التحول ذي الدرجة العالية (الميغماتيت)، تنصهر القشرة جزئيًا (الأناتيكسي): فتتبلور الصهارة الغرانيتية المتكونة ببطء في العمق. أما تحول ضغط مرتفع – حرارة منخفضة فيميز بالأحرى مناطق الطمر.
+
+# ---------------------------------------------------------------------------
+# lot-2026-12-annales : un « sujet » complet de SVT (14 questions) au format du
+# concours commun de médecine : 5 propositions, la proposition E « Aucune des
+# propositions n'est correcte » toujours en dernier (drapeau keep). Mêmes
+# chapitres que le sujet de juillet 2025 (consommation de la matière organique
+# et muscle, immunologie, information génétique et mutations, génétique
+# humaine), avec d'autres situations et des calculs ; énoncés et corrections
+# rédigés pour le site.
+@source src-annales-medecine
+
+[SVT-363] respiration | intermediate | keep
+Q: À propos de l'oxydation d'une molécule d'acide pyruvique dans la mitochondrie (décarboxylation oxydative puis cycle de Krebs) :
+- Elle se déroule dans l'espace intermembranaire
+- Elle produit directement 3 ATP par phosphorylation au niveau du substrat
+* Elle libère 3 molécules de CO₂ au total
+- Elle utilise directement le dioxygène comme réactif
+- Aucune des propositions n'est correcte
+C: Elle libère 3 CO₂.
+E: La décarboxylation oxydative (pyruvate → acétyl-CoA) libère 1 CO₂ et le cycle de Krebs 2 CO₂, dans la matrice. Le bilan comprend aussi 4 NADH,H⁺, 1 FADH₂ et 1 seul ATP formé directement. Le dioxygène n'intervient qu'au bout de la chaîne respiratoire, comme accepteur final des électrons.
+AR:
+Q: بخصوص أكسدة جزيئة واحدة من حمض البيروفيك داخل الميتوكوندري (نزع الكربوكسيل المؤكسد ثم حلقة كريبس):
+- تتم في الحيز بين الغشائين
+- تُنتج مباشرة 3 ATP بالفسفرة على مستوى مادة التفاعل
+* تُحرر ما مجموعه 3 جزيئات من CO₂
+- تستعمل ثنائي الأكسجين مباشرة كمتفاعل
+- لا يوجد أي اقتراح صحيح
+C: تُحرر 3 جزيئات CO₂.
+E: يُحرر نزع الكربوكسيل المؤكسد (بيروفات ← أسيتيل CoA) جزيئة CO₂ واحدة، وتحرر حلقة كريبس جزيئتين، داخل الماتريس. وتتضمن الحصيلة أيضًا 4 NADH,H⁺ و1 FADH₂ وATP واحدًا فقط يتكون مباشرة. لا يتدخل ثنائي الأكسجين إلا في نهاية السلسلة التنفسية كمستقبل نهائي للإلكترونات.
+
+[SVT-364] respiration | advanced | keep
+Q: On admet qu'un NADH,H⁺ réoxydé par la chaîne respiratoire permet la synthèse de 3 ATP et un FADH₂ celle de 2 ATP. Le nombre total d'ATP produits dans la mitochondrie à partir d'une molécule d'acide pyruvique (décarboxylation oxydative + cycle de Krebs + chaîne respiratoire) est :
+- 12
+* 15
+- 18
+- 30
+- Aucune des propositions n'est correcte
+C: 15 ATP par acide pyruvique.
+E: Une molécule d'acide pyruvique fournit 4 NADH,H⁺ (1 par la décarboxylation oxydative et 3 par le cycle de Krebs), soit 12 ATP, 1 FADH₂, soit 2 ATP, et 1 ATP formé directement dans le cycle : 12 + 2 + 1 = 15. Pour une molécule de glucose (2 pyruvates), cela donne 30 ATP, auxquels s'ajoute la glycolyse.
+AR:
+Q: نعتبر أن إعادة أكسدة NADH,H⁺ واحد بواسطة السلسلة التنفسية تمكن من تركيب 3 ATP، وأن FADH₂ واحدًا يمكن من تركيب 2 ATP. العدد الإجمالي لجزيئات ATP المنتَجة داخل الميتوكوندري انطلاقًا من جزيئة واحدة من حمض البيروفيك (نزع الكربوكسيل المؤكسد + حلقة كريبس + السلسلة التنفسية) هو:
+- 12
+* 15
+- 18
+- 30
+- لا يوجد أي اقتراح صحيح
+C: 15 ATP لكل جزيئة حمض البيروفيك.
+E: تُعطي جزيئة حمض البيروفيك 4 NADH,H⁺ (واحد من نزع الكربوكسيل المؤكسد و3 من حلقة كريبس)، أي 12 ATP، و1 FADH₂، أي 2 ATP، و1 ATP يتكون مباشرة في الحلقة: 12 + 2 + 1 = 15. وبالنسبة لجزيئة كليكوز (جزيئتا بيروفات) نحصل على 30 ATP، يضاف إليها ناتج انحلال الكليكوز.
+
+[SVT-365] respiration | intermediate | keep
+Q: Concernant l'ATP synthase de la mitochondrie :
+- Elle est située dans la membrane externe de la mitochondrie
+- Elle produit du NADH,H⁺ à partir de NAD⁺
+- Elle transfère les électrons au dioxygène
+- Elle pompe les protons de la matrice vers l'espace intermembranaire
+* Aucune des propositions n'est correcte
+C: Aucune : l'ATP synthase de la membrane interne phosphoryle l'ADP grâce au retour des protons vers la matrice.
+E: L'ATP synthase est une protéine de la membrane interne (sphères pédonculées). Les protons, pompés vers l'espace intermembranaire par les complexes de la chaîne respiratoire, y reviennent vers la matrice en traversant l'ATP synthase : ce flux fournit l'énergie de la synthèse d'ATP. Le transfert des électrons au dioxygène est fait par la chaîne, pas par l'ATP synthase.
+AR:
+Q: بخصوص أنزيم ATP سنتاز في الميتوكوندري:
+- يوجد في الغشاء الخارجي للميتوكوندري
+- يُنتج NADH,H⁺ انطلاقًا من NAD⁺
+- ينقل الإلكترونات إلى ثنائي الأكسجين
+- يضخ البروتونات من الماتريس نحو الحيز بين الغشائين
+* لا يوجد أي اقتراح صحيح
+C: لا شيء منها: أنزيم ATP سنتاز في الغشاء الداخلي يفسفر ADP بفضل رجوع البروتونات نحو الماتريس.
+E: أنزيم ATP سنتاز بروتين في الغشاء الداخلي (الكريات ذات الشمراخ). البروتونات التي تضخها مركبات السلسلة التنفسية نحو الحيز بين الغشائين تعود نحو الماتريس عبر ATP سنتاز: هذا التدفق يوفر طاقة تركيب ATP. أما نقل الإلكترونات إلى ثنائي الأكسجين فتقوم به السلسلة التنفسية وليس ATP سنتاز.
+
+[SVT-366] muscle | intermediate | keep
+Q: Quelques heures après la mort, les muscles deviennent rigides (rigidité cadavérique) parce que l'ATP n'est plus régénéré. En l'absence d'ATP dans une fibre musculaire :
+* Les têtes de myosine restent fixées sur l'actine
+- Les ions Ca²⁺ sont activement repompés dans le réticulum sarcoplasmique
+- Les filaments d'actine raccourcissent
+- La tropomyosine masque les sites de fixation de l'actine et le muscle se relâche
+- Aucune des propositions n'est correcte
+C: Les ponts actine-myosine ne se détachent plus.
+E: La fixation d'une nouvelle molécule d'ATP sur la tête de myosine est nécessaire pour la détacher de l'actine. Sans ATP, les ponts restent formés : le muscle reste contracté et rigide. Le repompage du Ca²⁺ dans le réticulum consomme lui aussi de l'ATP, il ne peut donc pas avoir lieu.
+AR:
+Q: بعد ساعات من الموت، تصبح العضلات متصلبة (التصلب الرمي) لأن ATP لم يعد يتجدد. في غياب ATP داخل ليف عضلي:
+* تبقى رؤوس الميوزين مثبتة على الأكتين
+- تُضخ أيونات Ca²⁺ بشكل نشيط نحو الشبكة الساركوبلازمية
+- تقصر خييطات الأكتين
+- يحجب التروبوميوزين مواقع تثبيت الأكتين فترتخي العضلة
+- لا يوجد أي اقتراح صحيح
+C: لم تعد القناطر بين الأكتين والميوزين تنفصل.
+E: تثبيت جزيئة ATP جديدة على رأس الميوزين ضروري لفصله عن الأكتين. في غياب ATP تبقى القناطر قائمة: تظل العضلة متقلصة ومتصلبة. كما أن إعادة ضخ Ca²⁺ نحو الشبكة تستهلك هي الأخرى ATP، فلا يمكن أن تحدث.
+
+[SVT-367] muscle | advanced | keep
+Q: Au repos, un sarcomère mesure 2,4 µm et sa bande sombre A mesure 1,6 µm. Après contraction, le sarcomère ne mesure plus que 2,0 µm. Après contraction, les longueurs de la bande A et de la bande claire I (somme des deux demi-bandes du sarcomère) sont :
+- A = 1,2 µm et I = 0,8 µm
+- A = 1,6 µm et I = 0,8 µm
+* A = 1,6 µm et I = 0,4 µm
+- A = 1,4 µm et I = 0,6 µm
+- Aucune des propositions n'est correcte
+C: A = 1,6 µm et I = 0,4 µm.
+E: La bande A correspond à la longueur des filaments de myosine, qui ne change pas : elle reste à 1,6 µm. La bande I correspond à la partie du sarcomère sans myosine : I = 2,0 − 1,6 = 0,4 µm (elle valait 2,4 − 1,6 = 0,8 µm au repos). C'est le glissement des filaments d'actine vers le centre qui raccourcit le sarcomère.
+AR:
+Q: في حالة الراحة، يبلغ طول قطعة عضلية (ساركومير) 2,4 µm وطول شريطها القاتم A يساوي 1,6 µm. بعد التقلص، لم يعد طول الساركومير يتجاوز 2,0 µm. بعد التقلص، طولا الشريط A والشريط الفاتح I (مجموع نصفي الشريط في الساركومير) هما:
+- A = 1,2 µm و I = 0,8 µm
+- A = 1,6 µm و I = 0,8 µm
+* A = 1,6 µm و I = 0,4 µm
+- A = 1,4 µm و I = 0,6 µm
+- لا يوجد أي اقتراح صحيح
+C: A = 1,6 µm و I = 0,4 µm.
+E: يوافق الشريط A طول خييطات الميوزين، الذي لا يتغير: يبقى 1,6 µm. ويوافق الشريط I جزء الساركومير الخالي من الميوزين: I = 2,0 − 1,6 = 0,4 µm (وكان 2,4 − 1,6 = 0,8 µm في حالة الراحة). انزلاق خييطات الأكتين نحو المركز هو ما يُقصّر الساركومير.
+
+[SVT-368] immunologie | intermediate | keep
+Q: Les lymphocytes T4 (LT CD4) reconnaissent un antigène :
+- Sous forme libre, dans le plasma
+- Présenté par les molécules du CMH-I de n'importe quelle cellule infectée
+- Fixé sur des anticorps circulants
+* Présenté par les molécules du CMH-II des cellules présentatrices de l'antigène
+- Aucune des propositions n'est correcte
+C: Associé au CMH-II des cellules présentatrices.
+E: Le récepteur T (TCR) du LT4 reconnaît un peptide antigénique associé à une molécule du CMH-II, portée par les cellules présentatrices (macrophages, cellules dendritiques, LB) ; la molécule CD4 se lie au CMH-II. Les LT8 (futurs LTc) reconnaissent au contraire les peptides associés au CMH-I. Seuls les LB et les anticorps reconnaissent l'antigène libre.
+AR:
+Q: تتعرف اللمفاويات T4 (LT CD4) على مولد المضاد:
+- في شكله الحر داخل البلازما
+- معروضًا من طرف جزيئات CMH-I لأي خلية معفنة
+- مثبتًا على مضادات أجسام جائلة
+* معروضًا من طرف جزيئات CMH-II للخلايا العارضة لمولد المضاد
+- لا يوجد أي اقتراح صحيح
+C: مقرونًا بـCMH-II للخلايا العارضة.
+E: يتعرف المستقبل T (TCR) للمفاوية T4 على ببتيد مستضدي مقرون بجزيئة CMH-II تحملها الخلايا العارضة لمولد المضاد (البلعميات الكبيرة، الخلايا المتغصنة، اللمفاويات B)، وترتبط جزيئة CD4 بـCMH-II. أما اللمفاويات T8 فتتعرف على الببتيدات المقرونة بـCMH-I. وحدها اللمفاويات B ومضادات الأجسام تتعرف على مولد المضاد الحر.
+
+[SVT-369] immunologie | beginner | keep
+Q: Parmi les mécanismes suivants, lequel appartient à la réponse immunitaire spécifique ?
+- La phagocytose de bactéries par les polynucléaires neutrophiles
+- La réaction inflammatoire au point de piqûre
+- La destruction de bactéries par le lysozyme des larmes
+* La production d'anticorps par des plasmocytes
+- Aucune des propositions n'est correcte
+C: La production d'anticorps par les plasmocytes.
+E: Les anticorps sont produits par des plasmocytes issus de la sélection, de l'amplification et de la différenciation de lymphocytes B spécifiques d'un antigène : c'est la réponse spécifique à médiation humorale. Phagocytose, inflammation et lysozyme sont des défenses innées, non spécifiques et immédiates.
+AR:
+Q: من بين الآليات التالية، أيها ينتمي إلى الاستجابة المناعية النوعية؟
+- بلعمة البكتيريا من طرف متعددات النوى المحايدة
+- التفاعل الالتهابي في موضع الوخز
+- تخريب البكتيريا بواسطة الليزوزيم الموجود في الدموع
+* إنتاج مضادات الأجسام من طرف البلازميات
+- لا يوجد أي اقتراح صحيح
+C: إنتاج مضادات الأجسام من طرف البلازميات.
+E: تُنتج مضادات الأجسام من طرف بلازميات ناتجة عن انتقاء وتكاثر وتمايز لمفاويات B نوعية لمولد المضاد: إنها الاستجابة النوعية ذات وساطة خلطية. أما البلعمة والالتهاب والليزوزيم فهي دفاعات فطرية غير نوعية وفورية.
+
+[SVT-370] immunologie | intermediate | keep
+Q: On injecte à une souris neuve le sérum d'une souris immunisée contre la toxine tétanique ; quelques jours plus tard, elle survit à une dose mortelle de cette toxine. Cette expérience montre que :
+* La protection est assurée par des anticorps présents dans le sérum
+- La protection est assurée par des lymphocytes T cytotoxiques
+- La souris receveuse est protégée à vie
+- La protection est due aux macrophages du sérum
+- Aucune des propositions n'est correcte
+C: Des anticorps transférés par le sérum.
+E: Le sérum ne contient pas de cellules : la protection transférée est due aux anticorps antitétaniques, qui neutralisent la toxine (immunité à médiation humorale). Cette protection passive est temporaire, car les anticorps reçus sont peu à peu éliminés et la souris receveuse n'a pas de cellules mémoire.
+AR:
+Q: نحقن فأرًا جديدًا بمصل فأر ممنع ضد الذيفان الكزازي؛ بعد بضعة أيام، يقاوم جرعة قاتلة من هذا الذيفان. تبين هذه التجربة أن:
+* الحماية تضمنها مضادات أجسام موجودة في المصل
+- الحماية تضمنها لمفاويات T سامة للخلايا
+- الفأر المتلقي محمي مدى الحياة
+- الحماية راجعة إلى بلعميات كبيرة موجودة في المصل
+- لا يوجد أي اقتراح صحيح
+C: مضادات أجسام نُقلت بواسطة المصل.
+E: لا يحتوي المصل على خلايا: الحماية المنقولة ترجع إلى مضادات الأجسام ضد الكزاز التي تُبطل مفعول الذيفان (مناعة ذات وساطة خلطية). هذه الحماية السلبية مؤقتة لأن مضادات الأجسام المستقبلة تُطرح تدريجيًا، ولا يملك الفأر المتلقي خلايا ذاكرة.
+
+[SVT-371] expression | intermediate | keep
+Q: Un fragment du brin transcrit d'un gène a la séquence 3' TAC GGA TTC 5'. L'ARN messager correspondant est :
+- 5' ATG CCT AAG 3'
+* 5' AUG CCU AAG 3'
+- 5' UAC GGA UUC 3'
+- 3' AUG CCU AAG 5'
+- Aucune des propositions n'est correcte
+C: 5' AUG CCU AAG 3'.
+E: L'ARN polymérase synthétise l'ARNm de 5' vers 3', complémentaire et antiparallèle au brin transcrit, avec U à la place de T : 3' TAC 5' donne 5' AUG 3', et ainsi de suite. La séquence avec T est celle du brin non transcrit de l'ADN. Ce messager commence par le codon d'initiation AUG (méthionine).
+AR:
+Q: لجزء من اللولب المنسوخ لمورثة المتتالية 3' TAC GGA TTC 5'. الـARN الرسول الموافق هو:
+- 5' ATG CCT AAG 3'
+* 5' AUG CCU AAG 3'
+- 5' UAC GGA UUC 3'
+- 3' AUG CCU AAG 5'
+- لا يوجد أي اقتراح صحيح
+C: 5' AUG CCU AAG 3'.
+E: يركب أنزيم ARN بوليميراز الـARNm في الاتجاه 5' نحو 3'، مكملًا ومعاكسًا في الاتجاه للولب المنسوخ، مع U بدل T: يعطي 3' TAC 5' المتتالية 5' AUG 3'، وهكذا. المتتالية التي تحتوي على T هي متتالية اللولب غير المنسوخ في ADN. يبدأ هذا الرسول بوحدة الانطلاق AUG (الميثيونين).
+
+[SVT-372] mutations | advanced | keep
+Q: Dans l'ARN messager d'un gène, une substitution transforme le codon UGG (tryptophane) en UGA. Cette mutation entraîne :
+- La synthèse d'une protéine identique (mutation silencieuse)
+- Le remplacement du tryptophane par un autre acide aminé
+- Un décalage du cadre de lecture
+* La synthèse d'une protéine plus courte
+- Aucune des propositions n'est correcte
+C: Une protéine tronquée (mutation non-sens).
+E: UGA est un codon stop : la traduction s'arrête prématurément à cet endroit, et la protéine obtenue est raccourcie, souvent non fonctionnelle. Une substitution ne décale pas le cadre de lecture ; seuls une insertion ou une délétion d'un nombre de nucléotides non multiple de 3 le font.
+AR:
+Q: في الـARN الرسول لمورثة، يُحوّل استبدالٌ الوحدةَ الرمزية UGG (التريبتوفان) إلى UGA. تؤدي هذه الطفرة إلى:
+- تركيب بروتين مماثل (طفرة صامتة)
+- تعويض التريبتوفان بحمض أميني آخر
+- إزاحة إطار القراءة
+* تركيب بروتين أقصر
+- لا يوجد أي اقتراح صحيح
+C: بروتين مبتور (طفرة عديمة المعنى).
+E: UGA وحدة رمزية للتوقف: تتوقف الترجمة قبل الأوان في هذا الموضع، فيكون البروتين الناتج أقصر وغالبًا غير وظيفي. الاستبدال لا يزيح إطار القراءة؛ وحدهما الإضافة أو الحذف لعدد من النيكليوتيدات غير مضاعف لـ3 يزيحانه.
+
+[SVT-373] genetique-humaine | intermediate | keep
+Q: Le caryotype d'une personne atteinte du syndrome de Turner s'écrit :
+- 47,XXY
+* 45,X
+- 47,XX,+21
+- 46,XY
+- Aucune des propositions n'est correcte
+C: 45,X.
+E: Le syndrome de Turner touche des femmes à qui il manque un chromosome X (monosomie X) : 45 chromosomes au total. 47,XXY correspond au syndrome de Klinefelter (homme) et 47,XX,+21 à une trisomie 21 chez une fille. Ces anomalies du nombre de chromosomes résultent le plus souvent d'une non-disjonction pendant la méiose.
+AR:
+Q: تُكتب الخريطة الصبغية لشخص مصاب بمتلازمة تورنر:
+- 47,XXY
+* 45,X
+- 47,XX,+21
+- 46,XY
+- لا يوجد أي اقتراح صحيح
+C: 45,X.
+E: تصيب متلازمة تورنر إناثًا ينقصهن صبغي X واحد (أحادية الصبغي X): 45 صبغيًا في المجموع. توافق 47,XXY متلازمة كلاينفلتر (ذكر)، وتوافق 47,XX,+21 تثلث الصبغي 21 عند أنثى. تنتج هذه الشذوذات العددية في الغالب عن عدم انفصال الصبغيات أثناء الانقسام الاختزالي.
+
+[SVT-374] genetique-humaine | advanced | keep
+Q: Deux parents sains ont un premier enfant atteint d'une maladie héréditaire autosomique récessive. La probabilité que leur prochain enfant soit une fille atteinte est :
+- $\frac{1}{4}$
+- $\frac{1}{2}$
+- $\frac{3}{8}$
+- $\frac{1}{16}$
+* Aucune des propositions n'est correcte
+C: $\frac{1}{8}$, valeur absente des propositions A à D.
+E: L'enfant malade (a//a) prouve que les deux parents sains sont hétérozygotes (N//a). Chaque enfant a donc une probabilité $\frac{1}{4}$ d'être a//a, et une probabilité $\frac{1}{2}$ d'être une fille, indépendamment : $\frac{1}{4} \times \frac{1}{2} = \frac{1}{8}$. La réponse $\frac{1}{4}$ oublie la condition « fille ».
+AR:
+Q: لأبوين سليمين طفل أول مصاب بمرض وراثي جسمي متنحٍّ. احتمال أن يكون طفلهما الموالي بنتًا مصابة هو:
+- $\frac{1}{4}$
+- $\frac{1}{2}$
+- $\frac{3}{8}$
+- $\frac{1}{16}$
+* لا يوجد أي اقتراح صحيح
+C: $\frac{1}{8}$، وهي قيمة غير واردة في الاقتراحات من A إلى D.
+E: يُثبت الطفل المصاب (a//a) أن الأبوين السليمين مختلفا الاقتران (N//a). لكل طفل إذن احتمال $\frac{1}{4}$ أن يكون a//a، واحتمال $\frac{1}{2}$ أن يكون بنتًا، بشكل مستقل: ${\frac{1}{4} \times \frac{1}{2} = \frac{1}{8}}$. الجواب $\frac{1}{4}$ يُهمل شرط «بنت».
+
+[SVT-375] genetique-humaine | advanced | keep
+Q: Une femme conductrice de l'hémophilie A (allèle récessif porté par le chromosome X) a des enfants avec un homme sain. La probabilité qu'un de leurs fils soit hémophile est :
+- $\frac{1}{4}$
+- $0$
+- $1$
+* $\frac{1}{2}$
+- Aucune des propositions n'est correcte
+C: $\frac{1}{2}$ pour chaque garçon.
+E: La mère est $X^N X^h$ et le père $X^N Y$. Un garçon reçoit le Y de son père et l'un des deux X de sa mère : il est $X^h Y$, donc hémophile, avec une probabilité $\frac{1}{2}$. La valeur $\frac{1}{4}$ est la probabilité qu'un enfant quelconque soit un garçon hémophile, sans savoir son sexe. Les filles de ce couple ne sont jamais malades, mais la moitié sont conductrices.
+AR:
+Q: امرأة ناقلة للهيموفيليا A (حليل متنحٍّ محمول على الصبغي X) تنجب أطفالًا مع رجل سليم. احتمال أن يكون أحد أبنائهما الذكور مصابًا بالهيموفيليا هو:
+- $\frac{1}{4}$
+- $0$
+- $1$
+* $\frac{1}{2}$
+- لا يوجد أي اقتراح صحيح
+C: $\frac{1}{2}$ لكل ذكر.
+E: الأم ${X^N X^h}$ والأب ${X^N Y}$. يتلقى الذكر الصبغي Y من أبيه وأحد الصبغيين X من أمه: فيكون ${X^h Y}$، أي مصابًا، باحتمال $\frac{1}{2}$. القيمة $\frac{1}{4}$ هي احتمال أن يكون طفل ما ذكرًا مصابًا دون معرفة جنسه مسبقًا. بنات هذا الزوج لا يُصبن أبدًا، لكن نصفهن ناقلات.
+
+[SVT-376] genetique-populations | advanced | keep
+Q: Dans une population en équilibre de Hardy-Weinberg, une maladie autosomique récessive touche une naissance sur 2 500. La fréquence des porteurs sains (hétérozygotes) est environ :
+- 2 %
+- 0,04 %
+* 3,9 %
+- 9,6 %
+- Aucune des propositions n'est correcte
+C: 2pq ≈ 3,9 %.
+E: Les malades sont homozygotes récessifs : $q^2 = \frac{1}{2\,500}$, donc $q = \frac{1}{50} = 0{,}02$ et $p = 0{,}98$. La fréquence des hétérozygotes vaut $2pq = 2 \times 0{,}98 \times 0{,}02 \approx 0{,}039$, soit environ un porteur sur 26 personnes. La valeur 2 % est q, la fréquence de l'allèle, et 0,04 % est q², celle des malades.
+AR:
+Q: في ساكنة في حالة توازن هاردي-واينبرغ، يصيب مرض جسمي متنحٍّ ولادة واحدة من كل 2 500. تردد الحاملين الأصحاء (مختلفي الاقتران) يساوي تقريبًا:
+- 2 %
+- 0,04 %
+* 3,9 %
+- 9,6 %
+- لا يوجد أي اقتراح صحيح
+C: 2pq ≈ 3,9 %.
+E: المصابون متماثلو الاقتران متنحّون: ${q^2 = \frac{1}{2\,500}}$، إذن ${q = \frac{1}{50} = 0{,}02}$ و${p = 0{,}98}$. تردد مختلفي الاقتران ${2pq = 2 \times 0{,}98 \times 0{,}02 \approx 0{,}039}$، أي حامل واحد تقريبًا من كل 26 شخصًا. القيمة 2 % هي q، تردد الحليل، و0,04 % هي q²، تردد المصابين.
